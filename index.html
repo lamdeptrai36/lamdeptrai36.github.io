@@ -338,13 +338,13 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-extrabold text-slate-900 truncate leading-tight tracking-tight">QuizLab GDPT 2018</h1>
-            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.0</span>
+            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.1</span>
           </div>
-          <p class="text-[11px] text-slate-500 truncate hidden sm:block">31 đề Toán–Lý–Hóa • Auto 3D • Tự học &amp; Flashcard chuẩn GDPT 2018</p>
+          <p class="text-[11px] text-slate-500 truncate hidden sm:block">31 đề Toán–Lý–Hóa • Auto 3D • Tự học &amp; Gemini AI</p>
         </div>
       </div>
 
-      <!-- Right Toolbar: Font Size + Dark Mode + Desktop Tabs -->
+      <!-- Right Toolbar: Font Size + AI Settings + Dark Mode + Desktop Tabs -->
       <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <!-- Font & Formula Size Control -->
         <div class="flex items-center bg-slate-100 rounded-xl p-0.5 border border-slate-200/80" title="Chỉnh cỡ chữ & công thức">
@@ -352,6 +352,14 @@
           <span id="fontScaleLabel" class="text-[10px] font-bold text-slate-500 px-1 hidden md:inline">100%</span>
           <button id="btnFontInc" type="button" aria-label="Tăng cỡ chữ" class="px-2 py-1 rounded-lg text-xs font-bold text-slate-700 hover:bg-white transition">A+</button>
         </div>
+
+        <!-- Gemini AI Settings Button -->
+        <button id="btnOpenAiSettings" type="button" title="Cài đặt Gemini AI (tự giải đề & gia sư)" aria-label="Cài đặt Gemini AI"
+          class="relative h-9 px-2.5 rounded-xl bg-gradient-to-r from-indigo-50 to-fuchsia-50 hover:from-indigo-100 hover:to-fuchsia-100 border border-indigo-200/80 text-indigo-700 flex items-center gap-1 text-xs font-extrabold transition">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>AI</span>
+          <span id="aiKeyStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+        </button>
 
         <!-- Dark / Light Theme Toggle -->
         <button id="btnToggleTheme" type="button" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối"
@@ -684,17 +692,29 @@
       </div>
 
       <!-- Missing Answer Key Banner (Shown when uploaded file lacks answer keys) -->
-      <div id="missingKeyBanner" class="hidden bg-amber-50 border border-amber-200 rounded-2xl p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 animate-fade">
-        <div class="flex items-start gap-2.5">
-          <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
-          <p id="missingKeyBannerText" class="text-xs sm:text-sm text-amber-900 leading-snug">
-            File đề này chưa có đáp án gốc. Các câu chưa có đáp án sẽ không bị chấm sai bừa.
-          </p>
+      <div id="missingKeyBanner" class="hidden bg-amber-50 border border-amber-200 rounded-2xl p-3.5 sm:p-4 flex flex-col gap-3 animate-fade">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+            <p id="missingKeyBannerText" class="text-xs sm:text-sm text-amber-900 leading-snug">
+              File đề này chưa có đáp án gốc. Các câu chưa có đáp án sẽ không bị chấm sai bừa.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button id="btnAiSolveMissing" type="button" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-fuchsia-600 hover:opacity-95 text-white text-xs font-extrabold shadow-sm transition flex items-center justify-center gap-1.5">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+              <span>AI Tự giải &amp; Tạo đáp án</span>
+            </button>
+            <button id="btnOpenAnswerKeyModal" type="button" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
+              <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+              <span>Nhập bảng đáp án</span>
+            </button>
+          </div>
         </div>
-        <button id="btnOpenAnswerKeyModal" type="button" class="shrink-0 px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
-          <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
-          <span>Nhập bảng đáp án</span>
-        </button>
+        <div id="aiSolveProgressBox" class="hidden text-xs font-semibold text-indigo-800 bg-indigo-50 border border-indigo-200 rounded-xl px-3 py-2 flex items-center gap-2">
+          <i data-lucide="loader-2" class="w-4 h-4 animate-spin-fast shrink-0"></i>
+          <span id="aiSolveProgressText">Đang gọi Gemini AI giải đề...</span>
+        </div>
       </div>
 
       <!-- Pre-Exam Audit Report Banner (GDPT 2018 Checkpoint 4) -->
@@ -978,6 +998,109 @@
       </button>
       <p id="zoomCaption" class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Hình minh họa phóng to</p>
       <div id="zoomSvgHost" class="w-full flex items-center justify-center overflow-auto max-h-[70vh]"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Gemini AI Settings (BYOK - Saved Locally Only) -->
+  <div id="modalAiSettings" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-md rounded-3xl p-5 sm:p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-fuchsia-600 text-white flex items-center justify-center shrink-0">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h3 class="text-sm sm:text-base font-extrabold text-slate-900">Cài đặt Gemini AI (Miễn phí)</h3>
+            <p class="text-[11px] text-slate-500">Tự giải đề thiếu đáp án &amp; Gia sư AI từng câu</p>
+          </div>
+        </div>
+        <button id="btnCloseAiSettings" type="button" class="p-1.5 rounded-xl hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-3 rounded-2xl bg-indigo-50/70 border border-indigo-200/80 text-xs text-slate-700 space-y-1.5">
+        <p class="font-bold text-indigo-800">🔐 An toàn tuyệt đối (BYOK):</p>
+        <p>API Key chỉ lưu trong trình duyệt máy bạn (<code class="px-1 rounded bg-white/80">localStorage</code>), không bao giờ gửi lên GitHub.</p>
+        <p>Chưa có Key? Lấy miễn phí trong 30 giây tại:
+          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="font-bold text-indigo-700 underline">aistudio.google.com/apikey ↗</a>
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        <div>
+          <label for="inputGeminiKey" class="block text-xs font-bold text-slate-700 mb-1">Gemini API Key</label>
+          <div class="relative">
+            <input id="inputGeminiKey" type="password" autocomplete="off" placeholder="Dán key dạng AIzaSy..."
+              class="w-full rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 px-3 py-2.5 pr-10 text-sm text-slate-800 outline-none" />
+            <button id="btnToggleKeyMask" type="button" title="Hiện/Ẩn key" class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1">
+              <i data-lucide="eye" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label for="selectGeminiModel" class="block text-xs font-bold text-slate-700 mb-1">Mô hình Gemini</label>
+          <select id="selectGeminiModel" class="w-full rounded-xl border border-slate-300 focus:border-indigo-500 px-3 py-2.5 text-sm text-slate-800 outline-none bg-white">
+            <option value="gemini-2.5-flash">gemini-2.5-flash (Nhanh, miễn phí rộng rãi — Khuyên dùng)</option>
+            <option value="gemini-2.5-pro">gemini-2.5-pro (Suy luận Toán/Lý/Hóa khó cực mạnh)</option>
+            <option value="gemini-2.0-flash">gemini-2.0-flash (Nhanh, ổn định)</option>
+          </select>
+        </div>
+
+        <div id="aiSettingsFeedback" class="hidden text-xs rounded-xl px-3 py-2 font-medium"></div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+        <button id="btnClearAiKey" type="button" class="px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-bold transition">Xóa Key</button>
+        <div class="flex items-center gap-2">
+          <button id="btnTestAiKey" type="button" class="px-3.5 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold transition">Kiểm tra</button>
+          <button id="btnSaveAiKey" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-sm transition">Lưu cài đặt</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Interactive AI Tutor per Question -->
+  <div id="modalAiTutor" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full sm:max-w-xl rounded-t-3xl sm:rounded-3xl p-4 sm:p-5 shadow-2xl max-h-[88vh] flex flex-col gap-3">
+      <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-100">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-600 to-fuchsia-600 text-white flex items-center justify-center shrink-0">
+            <i data-lucide="bot" class="w-4 h-4"></i>
+          </div>
+          <div class="min-w-0">
+            <h3 id="aiTutorTitle" class="text-sm font-extrabold text-slate-900 truncate">Gia sư AI GDPT 2018</h3>
+            <p class="text-[11px] text-slate-500 truncate">Giải chi tiết từng bước &amp; trả lời thắc mắc</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btnAiTutorConfig" type="button" class="px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold">Key AI</button>
+          <button id="btnCloseAiTutor" type="button" class="p-1.5 rounded-xl hover:bg-slate-100 text-slate-500">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Question Preview -->
+      <div id="aiTutorQuestionBox" class="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 max-h-28 overflow-y-auto leading-relaxed"></div>
+
+      <!-- Quick Prompt Pills -->
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+        <button type="button" data-ai-quick="hint" class="shrink-0 px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 text-xs font-bold transition">💡 Gợi ý (chưa lộ đáp án)</button>
+        <button type="button" data-ai-quick="solve" class="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 text-xs font-bold transition">📝 Giải chi tiết từng bước</button>
+        <button type="button" data-ai-quick="traps" class="shrink-0 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 text-xs font-bold transition">🎯 Phân tích bẫy &amp; loại trừ</button>
+      </div>
+
+      <!-- Chat Thread -->
+      <div id="aiTutorMessages" class="flex-1 overflow-y-auto space-y-2.5 py-1 min-h-[160px] max-h-[42vh]"></div>
+
+      <!-- Input Form -->
+      <form id="aiTutorForm" class="flex items-center gap-2 pt-2 border-t border-slate-100">
+        <input id="aiTutorInput" type="text" placeholder="Hỏi thêm gia sư AI (VD: Sao bước 2 lại nhân 2?)..."
+          class="flex-1 rounded-xl border border-slate-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 px-3 py-2 text-xs sm:text-sm text-slate-800 outline-none" />
+        <button id="btnSendAiTutor" type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-sm transition shrink-0">Gửi</button>
+      </form>
     </div>
   </div>
 
@@ -4296,16 +4419,21 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             </div>`;
         }
 
-        // Progressive Hints (available before & after submission)
+        // Progressive Hints + AI Tutor bar (available before & after submission)
         const hintsArr = q.hints || [];
         let hintHtml = '';
-        if (hintsArr.length > 0 && !state.submitted) {
+        if (!state.submitted) {
           hintHtml = `
             <div class="mt-3 pt-2.5 border-t border-slate-100">
-              <div class="flex items-center justify-between">
-                <button type="button" data-hint-qid="${q.id}" class="text-xs font-semibold text-amber-700 hover:text-amber-800 flex items-center gap-1.5">
-                  <i data-lucide="lightbulb" class="w-3.5 h-3.5"></i>
-                  <span>${hintLevel === 0 ? 'Gợi ý 1 (không lộ đáp án)' : (hintLevel < hintsArr.length ? 'Xem tiếp gợi ý 2' : 'Ẩn gợi ý')}</span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                ${hintsArr.length > 0 ? `
+                  <button type="button" data-hint-qid="${q.id}" class="text-xs font-semibold text-amber-700 hover:text-amber-800 flex items-center gap-1.5">
+                    <i data-lucide="lightbulb" class="w-3.5 h-3.5"></i>
+                    <span>${hintLevel === 0 ? 'Gợi ý 1 (không lộ đáp án)' : (hintLevel < hintsArr.length ? 'Xem tiếp gợi ý 2' : 'Ẩn gợi ý')}</span>
+                  </button>` : '<span></span>'}
+                <button type="button" data-ai-tutor-qid="${q.id}" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 flex items-center gap-1">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                  <span>Hỏi Gia sư AI</span>
                 </button>
               </div>
               ${hintLevel > 0 ? `
@@ -4315,6 +4443,14 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                       <strong>Gợi ý ${i + 1}:</strong> ${formatMath(h)}
                     </div>`).join('')}
                 </div>` : ''}
+            </div>`;
+        } else {
+          hintHtml = `
+            <div class="mt-3 pt-2 border-t border-slate-100 flex justify-end">
+              <button type="button" data-ai-tutor-qid="${q.id}" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 flex items-center gap-1">
+                <i data-lucide="bot" class="w-3.5 h-3.5"></i>
+                <span>Chưa hiểu? Hỏi Gia sư AI câu này</span>
+              </button>
             </div>`;
         }
 
@@ -4326,7 +4462,10 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             rationaleList = `
               <div class="mt-2.5 text-xs bg-amber-50 border border-amber-200 rounded-lg px-3 py-2.5 text-amber-900 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <span><strong>Chưa có đáp án gốc:</strong> File bạn tải lên không ghi đáp án cho câu này nên hệ thống không chấm đúng/sai.</span>
-                <button type="button" data-open-key-modal="true" class="shrink-0 px-2.5 py-1 rounded-lg bg-amber-600 text-white font-bold hover:bg-amber-700">Nhập bảng đáp án</button>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" data-ai-solve-missing="true" class="px-2.5 py-1 rounded-lg bg-indigo-600 text-white font-bold hover:bg-indigo-700">✨ AI tự giải</button>
+                  <button type="button" data-open-key-modal="true" class="px-2.5 py-1 rounded-lg bg-amber-600 text-white font-bold hover:bg-amber-700">Nhập đáp án</button>
+                </div>
               </div>`;
           } else if (q.part === 1) {
             const correctIdx = q.options.findIndex(o => o.isCorrect);
@@ -5562,12 +5701,484 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         applyManualAnswerKey(document.getElementById('inputAnswerKeyText').value);
       });
 
-      // Delegate "Nhập bảng đáp án" button inside ungraded question cards
+      // Delegate "Nhập bảng đáp án", "AI Tự giải", and "Gia sư AI" buttons inside question cards
       qContainer.addEventListener('click', (e) => {
         if (e.target.closest('[data-open-key-modal]')) {
           openAnswerKeyModal();
+          return;
+        }
+        const aiSolveSingle = e.target.closest('[data-ai-solve-missing]');
+        if (aiSolveSingle) {
+          autoSolveMissingQuestionsWithAI();
+          return;
+        }
+        const aiTutorBtn = e.target.closest('[data-ai-tutor-qid]');
+        if (aiTutorBtn) {
+          openAiTutorForQuestion(aiTutorBtn.getAttribute('data-ai-tutor-qid'));
         }
       });
+
+      // ==================== GEMINI AI ENGINE (BYOK - LOCAL STORAGE ONLY) ====================
+      const AI_KEY_STORAGE = 'quizlab_gemini_key_v3';
+      const AI_MODEL_STORAGE = 'quizlab_gemini_model_v3';
+      let aiSolveBusy = false;
+      let aiTutorBusy = false;
+      let aiTutorQuestion = null;
+      let aiTutorHistory = [];
+
+      function getAiConfig() {
+        let apiKey = '';
+        let model = 'gemini-2.5-flash';
+        try {
+          apiKey = (localStorage.getItem(AI_KEY_STORAGE) || '').trim();
+          model = (localStorage.getItem(AI_MODEL_STORAGE) || 'gemini-2.5-flash').trim();
+        } catch (_) {}
+        return { apiKey, model };
+      }
+
+      function updateAiStatusDot() {
+        const { apiKey } = getAiConfig();
+        const dot = document.getElementById('aiKeyStatusDot');
+        if (dot) {
+          dot.className = apiKey
+            ? 'w-2 h-2 rounded-full bg-emerald-500'
+            : 'w-2 h-2 rounded-full bg-amber-400';
+        }
+      }
+
+      function showAiSettingsFeedback(msg, type = 'info') {
+        const box = document.getElementById('aiSettingsFeedback');
+        if (!box) return;
+        box.textContent = msg;
+        box.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800', 'bg-rose-50', 'text-rose-800', 'bg-indigo-50', 'text-indigo-800');
+        if (type === 'success') box.classList.add('bg-emerald-50', 'text-emerald-800');
+        else if (type === 'error') box.classList.add('bg-rose-50', 'text-rose-800');
+        else box.classList.add('bg-indigo-50', 'text-indigo-800');
+      }
+
+      function openAiSettingsModal() {
+        const { apiKey, model } = getAiConfig();
+        const keyInput = document.getElementById('inputGeminiKey');
+        const modelSel = document.getElementById('selectGeminiModel');
+        const fb = document.getElementById('aiSettingsFeedback');
+        if (keyInput) {
+          keyInput.value = apiKey;
+          keyInput.type = 'password';
+        }
+        if (modelSel && [...modelSel.options].some(o => o.value === model)) {
+          modelSel.value = model;
+        }
+        if (fb) fb.classList.add('hidden');
+        document.getElementById('modalAiSettings').classList.remove('hidden');
+        if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+      }
+
+      function closeAiSettingsModal() {
+        document.getElementById('modalAiSettings').classList.add('hidden');
+      }
+
+      async function callGeminiApi({ contents, systemInstruction, responseMimeType, apiKeyOverride, modelOverride }) {
+        const cfg = getAiConfig();
+        const apiKey = (apiKeyOverride !== undefined ? apiKeyOverride : cfg.apiKey).trim();
+        const model = (modelOverride || cfg.model || 'gemini-2.5-flash').trim();
+        if (!apiKey) {
+          throw new Error('NO_KEY');
+        }
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+        const body = {
+          contents,
+          generationConfig: {
+            temperature: responseMimeType === 'application/json' ? 0.15 : 0.35
+          }
+        };
+        if (systemInstruction) {
+          body.systemInstruction = { parts: [{ text: systemInstruction }] };
+        }
+        if (responseMimeType) {
+          body.generationConfig.responseMimeType = responseMimeType;
+        }
+
+        let res;
+        try {
+          res = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body)
+          });
+        } catch (netErr) {
+          throw new Error('Không thể kết nối tới máy chủ Google Gemini. Kiểm tra lại kết nối mạng của bạn.');
+        }
+
+        let data = null;
+        try { data = await res.json(); } catch (_) {}
+
+        if (!res.ok) {
+          const apiMsg = data && data.error && data.error.message ? data.error.message : `HTTP ${res.status}`;
+          if (res.status === 400 || res.status === 401 || /API key not valid/i.test(apiMsg)) {
+            throw new Error('Gemini API Key không hợp lệ. Vui lòng kiểm tra lại key tại aistudio.google.com/apikey.');
+          }
+          if (res.status === 429 || /quota|rate/i.test(apiMsg)) {
+            throw new Error(`Model ${model} đang chạm giới hạn lượt gọi miễn phí (429). Hãy đợi vài giây hoặc đổi sang gemini-2.5-flash.`);
+          }
+          if (res.status === 404) {
+            throw new Error(`Model ${model} hiện không khả dụng với Key này. Hãy đổi sang gemini-2.5-flash trong Cài đặt AI.`);
+          }
+          throw new Error(`Lỗi Gemini API (${res.status}): ${apiMsg}`);
+        }
+
+        const cand = data && data.candidates && data.candidates[0];
+        const text = cand && cand.content && Array.isArray(cand.content.parts)
+          ? cand.content.parts.map(p => p.text || '').join('\n').trim()
+          : '';
+        if (!text) {
+          throw new Error('Gemini không trả về nội dung (có thể bị bộ lọc an toàn hoặc hết token).');
+        }
+        return text;
+      }
+
+      function extractJsonArrayFromAi(rawText) {
+        const cleaned = String(rawText || '').trim()
+          .replace(/^```(?:json)?\s*/i, '')
+          .replace(/\s*```$/i, '')
+          .trim();
+        try {
+          const parsed = JSON.parse(cleaned);
+          return Array.isArray(parsed) ? parsed : (Array.isArray(parsed.answers) ? parsed.answers : [parsed]);
+        } catch (_) {
+          const repaired = parseQuizJsonSafe(cleaned);
+          if (repaired && repaired.data) {
+            return Array.isArray(repaired.data) ? repaired.data : (Array.isArray(repaired.data.answers) ? repaired.data.answers : [repaired.data]);
+          }
+          const start = cleaned.indexOf('[');
+          const end = cleaned.lastIndexOf(']');
+          if (start >= 0 && end > start) {
+            return JSON.parse(cleaned.slice(start, end + 1));
+          }
+          throw new Error('Không phân tích được kết quả JSON từ Gemini AI.');
+        }
+      }
+
+      async function autoSolveMissingQuestionsWithAI() {
+        if (aiSolveBusy) return;
+        const { apiKey, model } = getAiConfig();
+        if (!apiKey) {
+          showToast('Hãy dán Gemini API Key miễn phí trước khi dùng AI tự giải đề!', 'info');
+          openAiSettingsModal();
+          return;
+        }
+        const targets = state.questions.filter(q => q.hasAnswerKey === false);
+        if (targets.length === 0) {
+          showToast('Tất cả câu hỏi trong đề này đều đã có đáp án rồi!', 'info');
+          return;
+        }
+
+        aiSolveBusy = true;
+        const btn = document.getElementById('btnAiSolveMissing');
+        const progBox = document.getElementById('aiSolveProgressBox');
+        const progText = document.getElementById('aiSolveProgressText');
+        if (btn) btn.disabled = true;
+        if (progBox) progBox.classList.remove('hidden');
+
+        const BATCH_SIZE = 5;
+        let solvedCount = 0;
+        const sysPrompt = `Bạn là giáo viên chuyên môn ${state.subject} THPT Việt Nam (chương trình GDPT 2018 / QĐ 764).
+Hãy giải chính xác từng câu hỏi được cung cấp và trả về MỘT MẢNG JSON hợp lệ (không thêm chữ ngoài JSON).
+Quy tắc bắt buộc:
+- Công thức Toán/Lý/Hóa dùng LaTeX trong $...$ (nhớ escape dấu \\ thành \\\\ trong chuỗi JSON).
+- Môn Hóa dùng đúng danh pháp IUPAC mới và điều kiện chuẩn đkc Vm = 24,79 L/mol.
+- Với part=1 (4 lựa chọn): trả { "id": "...", "correctIndex": 0|1|2|3, "optionRationales": ["lý do opt0", "lý do opt1", "lý do opt2", "lý do opt3"], "steps": ["Bước 1: ...", "Bước 2: ..."] }.
+- Với part=2 (Đúng/Sai 4 ý a,b,c,d): trả { "id": "...", "subAnswers": [true|false, ...4], "subExplanations": ["Đúng/Sai. ...", ...4], "steps": ["Bước 1: ...", ...] }.
+- Với part=3 (Trả lời ngắn): trả { "id": "...", "shortAnswer": "giá trị số gọn", "steps": ["Bước 1: ...", ...] }.`;
+
+        try {
+          for (let start = 0; start < targets.length; start += BATCH_SIZE) {
+            const batch = targets.slice(start, start + BATCH_SIZE);
+            const endIdx = Math.min(start + BATCH_SIZE, targets.length);
+            if (progText) {
+              progText.textContent = `Gemini (${model}) đang giải câu ${start + 1}–${endIdx} / ${targets.length} câu chưa có đáp án...`;
+            }
+
+            const payload = batch.map(q => {
+              if (q.part === 1) {
+                return { id: q.id, part: 1, stem: q.stem, options: q.options.map((o, i) => ({ index: i, text: o.text })) };
+              }
+              if (q.part === 2) {
+                return { id: q.id, part: 2, stem: q.stem, subItems: q.subItems.map(s => ({ label: s.label, text: s.text })) };
+              }
+              return { id: q.id, part: 3, stem: q.stem };
+            });
+
+            const aiRaw = await callGeminiApi({
+              systemInstruction: sysPrompt,
+              responseMimeType: 'application/json',
+              contents: [{ role: 'user', parts: [{ text: `Giải chính xác danh sách câu hỏi sau:\n${JSON.stringify(payload)}` }] }]
+            });
+
+            const results = extractJsonArrayFromAi(aiRaw);
+            const resMap = new Map(results.filter(r => r && r.id).map(r => [String(r.id), r]));
+
+            const applyToQuestion = (q, ansObj) => {
+              if (!q || !ansObj) return false;
+              const steps = Array.isArray(ansObj.steps) && ansObj.steps.length
+                ? ansObj.steps.map(String)
+                : (q.steps || []);
+
+              if (q.part === 1 && Number.isInteger(ansObj.correctIndex) && ansObj.correctIndex >= 0 && ansObj.correctIndex < q.options.length) {
+                q.options.forEach((o, i) => {
+                  o.isCorrect = i === ansObj.correctIndex;
+                  if (Array.isArray(ansObj.optionRationales) && ansObj.optionRationales[i]) {
+                    o.rationale = String(ansObj.optionRationales[i]);
+                  }
+                });
+                q.hasAnswerKey = true;
+                q.steps = steps;
+                q.explanation = steps.join('\n');
+                return true;
+              }
+              if (q.part === 2 && Array.isArray(ansObj.subAnswers) && ansObj.subAnswers.length >= 2) {
+                q.subItems.forEach((s, i) => {
+                  if (typeof ansObj.subAnswers[i] === 'boolean') s.answer = ansObj.subAnswers[i];
+                  if (Array.isArray(ansObj.subExplanations) && ansObj.subExplanations[i]) {
+                    s.explanation = String(ansObj.subExplanations[i]);
+                  }
+                });
+                q.hasAnswerKey = true;
+                q.steps = steps;
+                q.explanation = steps.join('\n');
+                return true;
+              }
+              if (q.part === 3 && ansObj.shortAnswer !== undefined && String(ansObj.shortAnswer).trim()) {
+                const clean = String(ansObj.shortAnswer).trim().replace(/−/g, '-').slice(0, 16);
+                q.shortAnswer = clean;
+                q.acceptedAnswers = Array.from(new Set([clean, clean.replace(/,/g, '.'), clean.replace(/\./g, ',')]));
+                q.hasAnswerKey = true;
+                q.steps = steps;
+                q.explanation = steps.join('\n');
+                return true;
+              }
+              return false;
+            };
+
+            batch.forEach(q => {
+              const ansObj = resMap.get(String(q.id));
+              if (!ansObj) return;
+              if (applyToQuestion(q, ansObj)) {
+                solvedCount++;
+                // Also sync back to rawQuestionsBase so re-shuffling preserves AI solutions!
+                const baseQ = state.rawQuestionsBase.find(b => b.id === q.id);
+                if (baseQ) {
+                  if (q.part === 1) {
+                    const correctOptId = (q.options.find(o => o.isCorrect) || {}).id;
+                    baseQ.options.forEach(bo => {
+                      const matchOpt = q.options.find(o => o.id === bo.id);
+                      bo.isCorrect = bo.id === correctOptId;
+                      if (matchOpt) bo.rationale = matchOpt.rationale;
+                    });
+                    baseQ.hasAnswerKey = true;
+                    baseQ.steps = [...q.steps];
+                    baseQ.explanation = q.explanation;
+                  } else {
+                    applyToQuestion(baseQ, ansObj);
+                  }
+                }
+              }
+            });
+          }
+
+          renderExamHeader();
+          if (state.submitted) finalizeSubmission();
+          else renderQuestions();
+          showToast(`Gemini AI đã giải xong và tạo đáp án cho ${solvedCount}/${targets.length} câu!`, 'success');
+        } catch (err) {
+          showToast(err.message || 'Lỗi khi gọi Gemini AI tự giải đề.', 'error');
+        } finally {
+          aiSolveBusy = false;
+          if (btn) btn.disabled = false;
+          if (progBox) progBox.classList.add('hidden');
+        }
+      }
+
+      function renderAiTutorThread() {
+        const host = document.getElementById('aiTutorMessages');
+        if (!host) return;
+        if (aiTutorHistory.length === 0) {
+          host.innerHTML = `
+            <div class="p-3.5 rounded-2xl bg-indigo-50/60 border border-indigo-100 text-xs text-slate-600 leading-relaxed">
+              Chọn 1 trong 3 nút nhanh ở trên (<strong>Gợi ý</strong> / <strong>Giải chi tiết</strong> / <strong>Phân tích bẫy</strong>) hoặc gõ câu hỏi cụ thể của bạn bên dưới để hỏi Gia sư Gemini!
+            </div>`;
+          return;
+        }
+        host.innerHTML = aiTutorHistory.map(m => {
+          if (m.role === 'user') {
+            return `<div class="flex justify-end"><div class="max-w-[85%] rounded-2xl rounded-br-sm bg-indigo-600 text-white px-3.5 py-2 text-xs sm:text-sm">${escapeHtml(m.text)}</div></div>`;
+          }
+          if (m.role === 'loading') {
+            return `<div class="flex justify-start"><div class="rounded-2xl bg-slate-100 text-slate-600 px-3.5 py-2 text-xs flex items-center gap-2"><i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin-fast"></i><span>Gia sư Gemini đang suy nghĩ...</span></div></div>`;
+          }
+          const formatted = m.text.split(/\n+/).map(line => `<p class="leading-relaxed">${formatMath(line)}</p>`).join('');
+          return `<div class="flex justify-start"><div class="max-w-[92%] rounded-2xl rounded-bl-sm bg-slate-100 border border-slate-200/80 text-slate-800 px-3.5 py-2.5 text-xs sm:text-sm space-y-1.5">${formatted}</div></div>`;
+        }).join('');
+        host.scrollTop = host.scrollHeight;
+        if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+        typesetMath(host);
+      }
+
+      function buildQuestionContextForTutor(q) {
+        const letters = ['A', 'B', 'C', 'D'];
+        let txt = `Môn: ${state.subject} (GDPT 2018)\nĐề bài: ${q.stem}\n`;
+        if (q.part === 1 && Array.isArray(q.options)) {
+          txt += q.options.map((o, i) => `${letters[i]}. ${o.text}`).join('\n');
+        } else if (q.part === 2 && Array.isArray(q.subItems)) {
+          txt += q.subItems.map(s => `${s.label}) ${s.text}`).join('\n');
+        }
+        return txt;
+      }
+
+      function openAiTutorForQuestion(qid) {
+        const q = state.questions.find(item => item.id === qid);
+        if (!q) return;
+        aiTutorQuestion = q;
+        aiTutorHistory = [];
+        const qIdx = state.questions.indexOf(q);
+        document.getElementById('aiTutorTitle').textContent = `Gia sư AI · Câu ${qIdx + 1} (${state.subject})`;
+        document.getElementById('aiTutorQuestionBox').innerHTML = formatMath(q.stem || '');
+        document.getElementById('modalAiTutor').classList.remove('hidden');
+        renderAiTutorThread();
+        typesetMath(document.getElementById('aiTutorQuestionBox'));
+        if (!getAiConfig().apiKey) {
+          showToast('Bấm nút "Key AI" để dán Gemini API Key miễn phí trước khi hỏi nhé!', 'info');
+        }
+      }
+
+      async function sendAiTutorMessage(userPrompt) {
+        if (aiTutorBusy || !aiTutorQuestion || !userPrompt.trim()) return;
+        const { apiKey } = getAiConfig();
+        if (!apiKey) {
+          showToast('Chưa có Gemini API Key — hãy dán key miễn phí trước nhé!', 'info');
+          openAiSettingsModal();
+          return;
+        }
+        aiTutorBusy = true;
+        aiTutorHistory.push({ role: 'user', text: userPrompt.trim() });
+        aiTutorHistory.push({ role: 'loading', text: '' });
+        renderAiTutorThread();
+
+        const sysPrompt = `Bạn là gia sư môn ${state.subject} lớp 11/12 chuẩn chương trình GDPT 2018 Việt Nam.
+Giảng giải ngắn gọn, dễ hiểu, từng bước rõ ràng. Dùng LaTeX trong $...$ cho công thức Toán/Lý/Hóa. Dùng danh pháp IUPAC mới và đkc 24,79 L/mol cho Hóa học.
+Ngữ cảnh câu hỏi học sinh đang làm:\n${buildQuestionContextForTutor(aiTutorQuestion)}`;
+
+        const contents = aiTutorHistory
+          .filter(m => m.role === 'user' || m.role === 'model')
+          .map(m => ({ role: m.role, parts: [{ text: m.text }] }));
+
+        try {
+          const reply = await callGeminiApi({ systemInstruction: sysPrompt, contents });
+          aiTutorHistory = aiTutorHistory.filter(m => m.role !== 'loading');
+          aiTutorHistory.push({ role: 'model', text: reply });
+        } catch (err) {
+          aiTutorHistory = aiTutorHistory.filter(m => m.role !== 'loading');
+          aiTutorHistory.push({ role: 'model', text: `⚠️ ${err.message || 'Không gọi được Gemini AI.'}` });
+        } finally {
+          aiTutorBusy = false;
+          renderAiTutorThread();
+        }
+      }
+
+      // Wire AI Settings & AI Tutor modal buttons
+      updateAiStatusDot();
+      const btnOpenAi = document.getElementById('btnOpenAiSettings');
+      if (btnOpenAi) btnOpenAi.addEventListener('click', openAiSettingsModal);
+      const btnCloseAi = document.getElementById('btnCloseAiSettings');
+      if (btnCloseAi) btnCloseAi.addEventListener('click', closeAiSettingsModal);
+      const modalAiSet = document.getElementById('modalAiSettings');
+      if (modalAiSet) modalAiSet.addEventListener('click', (e) => { if (e.target.id === 'modalAiSettings') closeAiSettingsModal(); });
+      const btnMaskKey = document.getElementById('btnToggleKeyMask');
+      if (btnMaskKey) {
+        btnMaskKey.addEventListener('click', () => {
+          const inp = document.getElementById('inputGeminiKey');
+          if (inp) inp.type = inp.type === 'password' ? 'text' : 'password';
+        });
+      }
+      const btnSaveAi = document.getElementById('btnSaveAiKey');
+      if (btnSaveAi) {
+        btnSaveAi.addEventListener('click', () => {
+          const key = (document.getElementById('inputGeminiKey').value || '').trim();
+          const model = document.getElementById('selectGeminiModel').value || 'gemini-2.5-flash';
+          try {
+            if (key) localStorage.setItem(AI_KEY_STORAGE, key);
+            else localStorage.removeItem(AI_KEY_STORAGE);
+            localStorage.setItem(AI_MODEL_STORAGE, model);
+          } catch (_) {}
+          updateAiStatusDot();
+          closeAiSettingsModal();
+          showToast(key ? `Đã lưu Gemini AI (${model}) trên máy bạn!` : 'Đã xóa Gemini API Key.', key ? 'success' : 'info');
+        });
+      }
+      const btnClearAi = document.getElementById('btnClearAiKey');
+      if (btnClearAi) {
+        btnClearAi.addEventListener('click', () => {
+          try { localStorage.removeItem(AI_KEY_STORAGE); } catch (_) {}
+          const inp = document.getElementById('inputGeminiKey');
+          if (inp) inp.value = '';
+          updateAiStatusDot();
+          showAiSettingsFeedback('Đã xóa API Key khỏi trình duyệt.', 'info');
+        });
+      }
+      const btnTestAi = document.getElementById('btnTestAiKey');
+      if (btnTestAi) {
+        btnTestAi.addEventListener('click', async () => {
+          const key = (document.getElementById('inputGeminiKey').value || '').trim();
+          const model = document.getElementById('selectGeminiModel').value || 'gemini-2.5-flash';
+          if (!key) {
+            showAiSettingsFeedback('Bạn chưa dán Gemini API Key.', 'error');
+            return;
+          }
+          showAiSettingsFeedback(`Đang kiểm tra kết nối tới ${model}...`, 'info');
+          try {
+            const pong = await callGeminiApi({
+              apiKeyOverride: key,
+              modelOverride: model,
+              contents: [{ role: 'user', parts: [{ text: 'Trả lời đúng 1 chữ: OK' }] }]
+            });
+            showAiSettingsFeedback(`✓ Kết nối thành công tới ${model}! (Phản hồi: ${pong.slice(0, 20)})`, 'success');
+          } catch (err) {
+            showAiSettingsFeedback(`✕ ${err.message}`, 'error');
+          }
+        });
+      }
+
+      const btnAiSolveMissing = document.getElementById('btnAiSolveMissing');
+      if (btnAiSolveMissing) btnAiSolveMissing.addEventListener('click', autoSolveMissingQuestionsWithAI);
+
+      const btnCloseTutor = document.getElementById('btnCloseAiTutor');
+      if (btnCloseTutor) btnCloseTutor.addEventListener('click', () => document.getElementById('modalAiTutor').classList.add('hidden'));
+      const modalTutor = document.getElementById('modalAiTutor');
+      if (modalTutor) modalTutor.addEventListener('click', (e) => { if (e.target.id === 'modalAiTutor') modalTutor.classList.add('hidden'); });
+      const btnTutorCfg = document.getElementById('btnAiTutorConfig');
+      if (btnTutorCfg) btnTutorCfg.addEventListener('click', openAiSettingsModal);
+
+      document.querySelectorAll('[data-ai-quick]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const kind = btn.getAttribute('data-ai-quick');
+          if (kind === 'hint') sendAiTutorMessage('Hãy gợi ý hướng tư duy và công thức cần dùng cho câu này, KHÔNG tiết lộ đáp án cuối cùng.');
+          else if (kind === 'solve') sendAiTutorMessage('Hãy giải chi tiết từng bước câu này theo chuẩn GDPT 2018 và chốt rõ đáp án đúng.');
+          else sendAiTutorMessage('Hãy phân tích các bẫy dễ sai và giải thích vì sao loại trừ các phương án sai của câu này.');
+        });
+      });
+      const tutorForm = document.getElementById('aiTutorForm');
+      if (tutorForm) {
+        tutorForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const inp = document.getElementById('aiTutorInput');
+          const msg = (inp.value || '').trim();
+          if (!msg) return;
+          inp.value = '';
+          sendAiTutorMessage(msg);
+        });
+      }
+
+      // Expose for automated verification
+      window._quizlabAiTestHooks = { getAiConfig, autoSolveMissingQuestionsWithAI, openAiTutorForQuestion, sendAiTutorMessage };
 
       // Zoom modal close
       document.getElementById('btnCloseZoom').addEventListener('click', () => {
