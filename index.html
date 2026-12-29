@@ -347,7 +347,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-extrabold text-slate-900 truncate leading-tight tracking-tight">QuizLab GDPT 2018</h1>
-            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.3</span>
+            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.4</span>
           </div>
           <p class="text-[11px] text-slate-500 truncate hidden sm:block">33 đề Toán–Lý–Hóa • Auto 3D • Tự học • AI</p>
         </div>
@@ -1051,10 +1051,12 @@
         <div>
           <label for="selectGeminiModel" class="block text-xs font-bold text-slate-700 mb-1">Mô hình Gemini</label>
           <select id="selectGeminiModel" class="w-full rounded-xl border border-slate-300 focus:border-indigo-500 px-3 py-2.5 text-sm text-slate-800 outline-none bg-white">
-            <option value="gemini-2.5-flash">Gemini 2.5 Flash (Nhanh · Khuyên dùng)</option>
-            <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash-Lite (Siêu nhanh · Nhẹ)</option>
-            <option value="gemini-2.5-pro">Gemini 2.5 Pro (Chính xác nhất · Ôn thi)</option>
-            <option value="gemini-2.0-flash">Gemini 2.0 Flash (Ổn định)</option>
+            <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite (Nhanh · Miễn phí · Khuyên dùng)</option>
+            <option value="gemini-3.8-flash">Gemini 3.8 Flash (Thông minh nhất · Miễn phí · Ôn thi)</option>
+            <option value="gemini-3.6-flash">Gemini 3.6 Flash (Ổn định · Miễn phí)</option>
+            <option value="gemini-4-hydrogen">Gemini 4 Hydrogen (Đời mới · Miễn phí)</option>
+            <option value="gemini-helium">Gemini Helium (Mới nhất · Miễn phí)</option>
+            <option value="gemini-2.5-flash-lite">Gemini 2.5 Flash-Lite (Dự phòng)</option>
           </select>
         </div>
 
@@ -5748,17 +5750,44 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       const AI_KEY_STORAGE = 'quizlab_gemini_key_v3';
       const AI_MODEL_STORAGE = 'quizlab_gemini_model_v3';
       const AI_HOST_STORAGE = 'quizlab_gemini_host_v3';
+      const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
+      const ACTIVE_FREE_TIER_MODELS = [
+        'gemini-3.5-flash-lite',
+        'gemini-3.8-flash',
+        'gemini-3.6-flash',
+        'gemini-4-hydrogen',
+        'gemini-helium',
+        'gemini-3.1-flash-lite',
+        'gemini-3-flash-preview',
+        'gemini-2.5-flash-lite'
+      ];
+      const LEGACY_MODEL_MIGRATION = {
+        'gemini-2.0-flash': 'gemini-3.5-flash-lite',
+        'gemini-2.5-flash': 'gemini-3.5-flash-lite',
+        'gemini-2.5-pro': 'gemini-3.8-flash',
+        'gemini-omni-flash-preview': 'gemini-3.5-flash-lite'
+      };
       let aiSolveBusy = false;
       let aiTutorBusy = false;
       let aiTutorQuestion = null;
       let aiTutorHistory = [];
 
+      function normalizeGeminiModelId(rawModel) {
+        const clean = String(rawModel || '').replace(/^models\//i, '').trim();
+        if (!clean) return DEFAULT_GEMINI_MODEL;
+        return LEGACY_MODEL_MIGRATION[clean] || clean;
+      }
+
       function getAiConfig() {
         let apiKey = '';
-        let model = 'gemini-2.5-flash';
+        let model = DEFAULT_GEMINI_MODEL;
         try {
           apiKey = (localStorage.getItem(AI_KEY_STORAGE) || '').trim();
-          model = (localStorage.getItem(AI_MODEL_STORAGE) || 'gemini-2.5-flash').trim();
+          const savedModel = (localStorage.getItem(AI_MODEL_STORAGE) || '').trim();
+          model = normalizeGeminiModelId(savedModel);
+          if (savedModel && model !== savedModel) {
+            localStorage.setItem(AI_MODEL_STORAGE, model);
+          }
         } catch (_) {}
         return { apiKey, model };
       }
@@ -5794,22 +5823,43 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         try { localStorage.removeItem(AI_HOST_STORAGE); } catch (_) {}
       }
 
-      function buildGeminiEndpointUrl(hostType, model, apiKey) {
-        const cleanModel = String(model || 'gemini-2.5-flash').replace(/^models\//i, '').trim();
+      function buildGeminiEndpointUrl(hostType, model, apiKey, useHeaderAuth = false) {
+        const cleanModel = String(model || DEFAULT_GEMINI_MODEL).replace(/^models\//i, '').trim();
+        const keyQuery = useHeaderAuth ? '' : `?key=${encodeURIComponent(apiKey)}`;
         if (hostType === 'vertex') {
-          return `https://aiplatform.googleapis.com/v1/publishers/google/models/${encodeURIComponent(cleanModel)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+          return `https://aiplatform.googleapis.com/v1/publishers/google/models/${encodeURIComponent(cleanModel)}:generateContent${keyQuery}`;
         }
-        return `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cleanModel)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+        return `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cleanModel)}:generateContent${keyQuery}`;
+      }
+
+      function buildGeminiRequestBody({ model, contents, systemInstruction, responseMimeType, temperatureOverride }) {
+        const cleanModel = String(model || DEFAULT_GEMINI_MODEL).replace(/^models\//i, '').trim();
+        const body = { contents };
+        const generationConfig = {};
+        // Gemini 3.5+, 3.6, 3.8, 4, Helium deprecated & removed sampling parameters (temperature/topP/topK)
+        const isLegacy2x = /^gemini-2\./i.test(cleanModel);
+        if (isLegacy2x) {
+          generationConfig.temperature = typeof temperatureOverride === 'number'
+            ? temperatureOverride
+            : (responseMimeType === 'application/json' ? 0.0 : 0.15);
+        }
+        if (responseMimeType) {
+          generationConfig.responseMimeType = responseMimeType;
+        }
+        if (Object.keys(generationConfig).length > 0) {
+          body.generationConfig = generationConfig;
+        }
+        if (systemInstruction) {
+          body.systemInstruction = { parts: [{ text: systemInstruction }] };
+        }
+        return body;
       }
 
       function getHostOrder(apiKey) {
         const cached = getSavedAiHost(apiKey);
         if (cached === 'vertex') return ['vertex', 'studio'];
         if (cached === 'studio') return ['studio', 'vertex'];
-        // Keys starting with AQ. may belong to Vertex AI Express Mode or newer AI Studio keys
-        if (/^AQ\./i.test(String(apiKey || '').trim())) {
-          return ['vertex', 'studio'];
-        }
+        // Since May 2026, Google AI Studio keys also start with AQ. and hit generativelanguage.googleapis.com directly
         return ['studio', 'vertex'];
       }
 
@@ -5829,7 +5879,13 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       async function discoverAvailableGeminiModels(apiKey) {
         try {
           const url = `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}`;
-          const res = await fetch(url, { method: 'GET' });
+          let res = await fetch(url, { method: 'GET' });
+          if (res.status === 401) {
+            res = await fetch('https://generativelanguage.googleapis.com/v1beta/models', {
+              method: 'GET',
+              headers: { 'x-goog-api-key': apiKey }
+            });
+          }
           if (!res.ok) return [];
           const data = await res.json();
           const rawModels = Array.isArray(data && data.models) ? data.models : [];
@@ -5839,20 +5895,22 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
               const methods = Array.isArray(m && m.supportedGenerationMethods) ? m.supportedGenerationMethods : [];
               return /^models\/gemini-/i.test(name)
                 && methods.includes('generateContent')
-                && !/(embedding|imagen|veo|tts|audio|live|robotics|computer-use|aqa)/i.test(name);
+                && !/(embedding|imagen|veo|tts|audio|live|robotics|computer-use|aqa|omni|transcribe|duplex|image|vision|cyber|deep-research|learnlm|neon|carbon|exp-|001$|002$|-2\.0-)/i.test(name);
             })
             .map(m => String(m.name).replace(/^models\//i, '').trim());
 
-          const priority = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.5-pro', 'gemini-2.0-flash', 'gemini-2.0-flash-lite'];
           usable.sort((a, b) => {
-            const ia = priority.indexOf(a);
-            const ib = priority.indexOf(b);
+            const ia = ACTIVE_FREE_TIER_MODELS.indexOf(a);
+            const ib = ACTIVE_FREE_TIER_MODELS.indexOf(b);
             if (ia !== -1 && ib !== -1) return ia - ib;
             if (ia !== -1) return -1;
             if (ib !== -1) return 1;
-            return b.localeCompare(a);
+            // Prefer newer flash/lite/helium/hydrogen text models over older 2.5 models
+            const score = (m) => (/^gemini-(4|helium|3\.8|3\.6|3\.5)/i.test(m) ? 3 : (/^gemini-3/i.test(m) ? 2 : 1));
+            const diff = score(b) - score(a);
+            return diff !== 0 ? diff : b.localeCompare(a);
           });
-          usable.slice(0, 6).forEach(m => ensureModelOptionInDropdown(m));
+          usable.slice(0, 8).forEach(m => ensureModelOptionInDropdown(m));
           return usable;
         } catch (_) {
           return [];
@@ -5901,30 +5959,36 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         document.getElementById('modalAiSettings').classList.add('hidden');
       }
 
-      async function executeGeminiSingleCall({ hostType, model, apiKey, body }) {
-        const url = buildGeminiEndpointUrl(hostType, model, apiKey);
+      async function executeGeminiSingleCall({ hostType, model, apiKey, body, useHeaderAuth = false }) {
+        const url = buildGeminiEndpointUrl(hostType, model, apiKey, useHeaderAuth);
+        const headers = { 'Content-Type': 'application/json' };
+        if (useHeaderAuth) headers['x-goog-api-key'] = apiKey;
         let res;
         try {
           res = await fetch(url, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers,
             body: JSON.stringify(body)
           });
         } catch (netErr) {
-          return { ok: false, hostType, status: 0, isNetworkOrCors: true, apiMsg: (netErr && netErr.message) || 'Network/CORS error' };
+          return { ok: false, hostType, model, status: 0, isNetworkOrCors: true, apiMsg: (netErr && netErr.message) || 'Network/CORS error' };
         }
         let data = null;
         try { data = await res.json(); } catch (_) {}
         if (!res.ok) {
           const apiMsg = data && data.error && data.error.message ? data.error.message : `HTTP ${res.status}`;
-          return { ok: false, hostType, status: res.status, isNetworkOrCors: false, apiMsg };
+          // Retry once with x-goog-api-key header if AI Studio rejects ?key= with 401 ACCESS_TOKEN_TYPE_UNSUPPORTED
+          if (!useHeaderAuth && hostType === 'studio' && res.status === 401 && /ACCESS_TOKEN_TYPE_UNSUPPORTED/i.test(apiMsg)) {
+            return executeGeminiSingleCall({ hostType, model, apiKey, body, useHeaderAuth: true });
+          }
+          return { ok: false, hostType, model, status: res.status, isNetworkOrCors: false, apiMsg };
         }
         const cand = data && data.candidates && data.candidates[0];
         const text = cand && cand.content && Array.isArray(cand.content.parts)
           ? cand.content.parts.map(p => p.text || '').join('\n').trim()
           : '';
         if (!text) {
-          return { ok: false, hostType, status: 200, isEmpty: true, apiMsg: 'Gemini không trả về nội dung (có thể bị bộ lọc an toàn hoặc hết token).' };
+          return { ok: false, hostType, model, status: 200, isEmpty: true, apiMsg: 'Gemini không trả về nội dung (có thể bị bộ lọc an toàn hoặc hết token).' };
         }
         return { ok: true, hostType, model, text };
       }
@@ -5932,28 +5996,16 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       async function callGeminiApi({ contents, systemInstruction, responseMimeType, apiKeyOverride, modelOverride, temperatureOverride, autoFallbackModel = false, returnMeta = false }) {
         const cfg = getAiConfig();
         const apiKey = (apiKeyOverride !== undefined ? apiKeyOverride : cfg.apiKey).trim();
-        const model = (modelOverride || cfg.model || 'gemini-2.5-flash').trim();
+        const model = String(modelOverride || cfg.model || DEFAULT_GEMINI_MODEL).replace(/^models\//i, '').trim();
         if (!apiKey) {
           throw new Error('NO_KEY');
         }
-        const temp = typeof temperatureOverride === 'number' ? temperatureOverride : (responseMimeType === 'application/json' ? 0.0 : 0.15);
-        const body = {
-          contents,
-          generationConfig: {
-            temperature: temp
-          }
-        };
-        if (systemInstruction) {
-          body.systemInstruction = { parts: [{ text: systemInstruction }] };
-        }
-        if (responseMimeType) {
-          body.generationConfig.responseMimeType = responseMimeType;
-        }
 
+        const primaryBody = buildGeminiRequestBody({ model, contents, systemInstruction, responseMimeType, temperatureOverride });
         const hostOrder = getHostOrder(apiKey);
         const attempts = [];
         for (const hostType of hostOrder) {
-          const attempt = await executeGeminiSingleCall({ hostType, model, apiKey, body });
+          const attempt = await executeGeminiSingleCall({ hostType, model, apiKey, body: primaryBody });
           if (attempt.ok) {
             saveAiHost(apiKey, hostType);
             return returnMeta ? { text: attempt.text, host: hostType, model } : attempt.text;
@@ -5962,42 +6014,50 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           if (attempt.isEmpty) {
             throw new Error(attempt.apiMsg);
           }
-          // If 429 rate-limited on a valid endpoint, no need to retry the alternate host
-          if (attempt.status === 429 || /quota|rate|resource_exhausted/i.test(attempt.apiMsg || '')) {
-            const altSuggest = model === 'gemini-2.5-flash-lite' ? 'gemini-2.5-flash' : 'gemini-2.5-flash-lite';
+          // If 429 on requested model and NOT auto-probing multiple models, stop early with helpful suggestion
+          if (!autoFallbackModel && (attempt.status === 429 || /quota|rate|resource_exhausted/i.test(attempt.apiMsg || ''))) {
+            const altSuggest = model === 'gemini-3.5-flash-lite' ? 'gemini-3.8-flash' : 'gemini-3.5-flash-lite';
             throw new Error(`Model ${model} đang chạm giới hạn lượt gọi miễn phí (429). Hãy đợi vài giây hoặc đổi sang ${altSuggest}.`);
           }
         }
 
-        // All hosts failed for this model -> probe AI Studio available models list to avoid blind 404 errors
-        const has404 = attempts.some(a => a.status === 404);
         const studioAttempt = attempts.find(a => a.hostType === 'studio');
         const vertexAttempt = attempts.find(a => a.hostType === 'vertex');
+        const hasModelLevelError = attempts.some(a => a.status === 404 || a.status === 429 || a.status === 400);
 
-        if (has404 || autoFallbackModel) {
+        // Multi-candidate auto-probe: discover real models & try active Free-Tier models until one responds 200 OK
+        if (autoFallbackModel || hasModelLevelError) {
           const discovered = await discoverAvailableGeminiModels(apiKey);
-          if (discovered.length > 0) {
-            const altModel = discovered.find(m => m !== model) || discovered[0];
-            if (autoFallbackModel && altModel) {
-              const fallbackRes = await executeGeminiSingleCall({ hostType: 'studio', model: altModel, apiKey, body });
-              if (fallbackRes.ok) {
-                saveAiHost(apiKey, 'studio');
-                return returnMeta
-                  ? { text: fallbackRes.text, host: 'studio', model: altModel, switchedFrom: altModel !== model ? model : null }
-                  : fallbackRes.text;
-              }
-            }
-            const sampleModels = discovered.slice(0, 3).join(', ');
-            throw new Error(`Model ${model} không khả dụng với Key này. Các model khả dụng đã tự nạp vào danh sách: ${sampleModels}. Hãy chọn model khác rồi thử lại.`);
-          }
-        }
+          const candidatePool = [...new Set([...discovered, ...ACTIVE_FREE_TIER_MODELS])].filter(m => m && m !== model);
+          const maxTries = autoFallbackModel ? 5 : 2;
+          let lastFallbackErr = null;
 
-        const isAqKey = /^AQ\./i.test(apiKey);
-        if (isAqKey) {
-          const vertexDetail = vertexAttempt ? (vertexAttempt.isNetworkOrCors ? 'bị trình duyệt chặn CORS trên Vertex AI' : `Vertex HTTP ${vertexAttempt.status}`) : '';
-          const studioDetail = studioAttempt ? `AI Studio HTTP ${studioAttempt.status}` : '';
-          const detailStr = [vertexDetail, studioDetail].filter(Boolean).join('; ');
-          throw new Error(`Key dạng AQ. của bạn không gọi trực tiếp được từ trình duyệt (${detailStr}). Hãy vào aistudio.google.com/apikey -> bấm "Create API Key" để tạo key miễn phí của Google AI Studio (chạy ngay trên web điện thoại), rồi dán lại vào đây.`);
+          for (const candModel of candidatePool.slice(0, maxTries)) {
+            const candBody = buildGeminiRequestBody({ model: candModel, contents, systemInstruction, responseMimeType, temperatureOverride });
+            const candRes = await executeGeminiSingleCall({ hostType: 'studio', model: candModel, apiKey, body: candBody });
+            if (candRes.ok) {
+              saveAiHost(apiKey, 'studio');
+              ensureModelOptionInDropdown(candModel, 'Tự phát hiện');
+              if (!apiKeyOverride) {
+                try { localStorage.setItem(AI_MODEL_STORAGE, candModel); } catch (_) {}
+              }
+              return returnMeta
+                ? { text: candRes.text, host: 'studio', model: candModel, switchedFrom: model }
+                : candRes.text;
+            }
+            lastFallbackErr = candRes;
+          }
+
+          if (discovered.length > 0) {
+            const primaryErr = studioAttempt || attempts[0];
+            const errCode = primaryErr ? primaryErr.status : 404;
+            const errDetail = ((primaryErr && primaryErr.apiMsg) || (lastFallbackErr && lastFallbackErr.apiMsg) || '').slice(0, 140);
+            const sampleModels = discovered.filter(m => m !== model).slice(0, 3).join(', ') || discovered.slice(0, 3).join(', ');
+            if (errCode === 429 || /quota|rate|resource_exhausted/i.test(errDetail)) {
+              throw new Error(`Tất cả model thử nghiệm đều đang chạm giới hạn miễn phí (429: ${errDetail}). Hãy đợi 1 phút rồi bấm Kiểm tra lại.`);
+            }
+            throw new Error(`Model ${model} lỗi (${errCode}: ${errDetail}). Các model tìm thấy trên Key: ${sampleModels}. Hãy thử chọn gemini-3.5-flash-lite hoặc gemini-3.8-flash.`);
+          }
         }
 
         if (attempts.every(a => a.isNetworkOrCors)) {
@@ -6006,14 +6066,19 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
 
         const primaryErr = studioAttempt || attempts[0];
         const apiMsg = (primaryErr && primaryErr.apiMsg) || 'Lỗi không xác định';
-        if (primaryErr.status === 400 || primaryErr.status === 401 || primaryErr.status === 403 || /API key not valid|API_KEY_INVALID/i.test(apiMsg)) {
-          throw new Error(`Gemini API Key không hợp lệ hoặc chưa bật quyền (${primaryErr.status}: ${apiMsg.slice(0, 120)}). Hãy kiểm tra lại tại aistudio.google.com/apikey.`);
+        if (primaryErr.status === 400 || primaryErr.status === 401 || primaryErr.status === 403 || /API key not valid|API_KEY_INVALID|ACCESS_TOKEN_TYPE_UNSUPPORTED/i.test(apiMsg)) {
+          throw new Error(`Gemini API Key không hợp lệ hoặc chưa được kích hoạt (${primaryErr.status}: ${apiMsg.slice(0, 140)}). Hãy tạo Key mới tại aistudio.google.com/apikey.`);
+        }
+        if (primaryErr.status === 429 || /quota|rate|resource_exhausted/i.test(apiMsg)) {
+          const altSuggest = model === 'gemini-3.5-flash-lite' ? 'gemini-3.8-flash' : 'gemini-3.5-flash-lite';
+          throw new Error(`Model ${model} đang chạm giới hạn lượt gọi miễn phí (429: ${apiMsg.slice(0, 120)}). Hãy đợi vài giây hoặc đổi sang ${altSuggest}.`);
         }
         if (primaryErr.status === 404) {
-          const altSuggest = model === 'gemini-2.5-flash' ? 'gemini-2.5-flash-lite hoặc gemini-2.0-flash' : 'gemini-2.5-flash';
-          throw new Error(`Model ${model} không khả dụng (404: ${apiMsg.slice(0, 120)}). Hãy thử đổi sang ${altSuggest} hoặc kiểm tra lại API Key tại aistudio.google.com/apikey.`);
+          const altSuggest = model === 'gemini-3.5-flash-lite' ? 'gemini-3.8-flash hoặc gemini-3.6-flash' : 'gemini-3.5-flash-lite hoặc gemini-3.8-flash';
+          throw new Error(`Model ${model} không khả dụng (404: ${apiMsg.slice(0, 120)}). Hãy đổi sang ${altSuggest}.`);
         }
-        throw new Error(`Lỗi Gemini API (${primaryErr.status}): ${apiMsg}`);
+        const vertexNote = vertexAttempt && vertexAttempt.status ? ` | Vertex ${vertexAttempt.status}` : '';
+        throw new Error(`Lỗi Gemini API (${primaryErr.status}${vertexNote}): ${apiMsg}`);
       }
 
       function extractJsonArrayFromAi(rawText) {
@@ -6396,9 +6461,8 @@ Ngữ cảnh câu hỏi:\n${buildQuestionContextForTutor(aiTutorQuestion)}`;
       const btnSaveAi = document.getElementById('btnSaveAiKey');
       if (btnSaveAi) {
         btnSaveAi.addEventListener('click', () => {
-          const prevKey = getAiConfig().apiKey;
           const key = (document.getElementById('inputGeminiKey').value || '').trim();
-          const model = document.getElementById('selectGeminiModel').value || 'gemini-2.5-flash';
+          const model = document.getElementById('selectGeminiModel').value || DEFAULT_GEMINI_MODEL;
           try {
             if (!key) clearSavedAiHost();
             if (key) localStorage.setItem(AI_KEY_STORAGE, key);
@@ -6426,12 +6490,12 @@ Ngữ cảnh câu hỏi:\n${buildQuestionContextForTutor(aiTutorQuestion)}`;
         btnTestAi.addEventListener('click', async () => {
           const key = (document.getElementById('inputGeminiKey').value || '').trim();
           const modelSel = document.getElementById('selectGeminiModel');
-          const model = (modelSel && modelSel.value) || 'gemini-2.5-flash';
+          const model = (modelSel && modelSel.value) || DEFAULT_GEMINI_MODEL;
           if (!key) {
             showAiSettingsFeedback('Bạn chưa dán Gemini API Key.', 'error');
             return;
           }
-          showAiSettingsFeedback(`Đang kiểm tra kết nối tới ${model} (tự dò AI Studio & Vertex Express)...`, 'info');
+          showAiSettingsFeedback(`Đang kiểm tra kết nối tới ${model} (tự dò model miễn phí mới nhất)...`, 'info');
           try {
             const res = await callGeminiApi({
               apiKeyOverride: key,
@@ -6441,12 +6505,20 @@ Ngữ cảnh câu hỏi:\n${buildQuestionContextForTutor(aiTutorQuestion)}`;
               contents: [{ role: 'user', parts: [{ text: 'Trả lời đúng 1 chữ: OK' }] }]
             });
             const hostLabel = res.host === 'vertex' ? 'Vertex AI Express' : 'AI Studio';
-            if (res.switchedFrom && modelSel) {
+            if (modelSel) {
               ensureModelOptionInDropdown(res.model, 'Tự phát hiện');
               modelSel.value = res.model;
-              showAiSettingsFeedback(`✓ Kết nối thành công qua ${hostLabel} với ${res.model} (tự chuyển từ ${res.switchedFrom})! Nhớ bấm "Lưu cài đặt".`, 'success');
+            }
+            // Auto-save verified key + working model right away so user can use AI immediately
+            try {
+              localStorage.setItem(AI_KEY_STORAGE, key);
+              localStorage.setItem(AI_MODEL_STORAGE, res.model);
+            } catch (_) {}
+            updateAiStatusDot();
+            if (res.switchedFrom) {
+              showAiSettingsFeedback(`✓ Kết nối thành công & đã tự lưu (${hostLabel} · ${res.model}, tự chuyển từ ${res.switchedFrom})! Bạn có thể đóng bảng này để dùng AI ngay.`, 'success');
             } else {
-              showAiSettingsFeedback(`✓ Kết nối thành công (${hostLabel} · ${res.model})! Phản hồi: ${res.text.slice(0, 20)}`, 'success');
+              showAiSettingsFeedback(`✓ Kết nối thành công & đã tự lưu (${hostLabel} · ${res.model})! Phản hồi: ${res.text.slice(0, 20)}`, 'success');
             }
           } catch (err) {
             showAiSettingsFeedback(`✕ ${err.message}`, 'error');
