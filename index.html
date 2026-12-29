@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M26 14v5M6 14l10-5 10 5-10 5-10-5zm4 2v4c2.5 2.5 9.5 2.5 12 0v-4' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <title>Trình Tạo &amp; Làm Bài Kiểm Tra Chuẩn GDPT 2018</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -187,6 +188,14 @@
       border-color: #818cf8 !important;
       background-color: rgba(79, 70, 229, 0.2) !important;
     }
+    html.dark #btnOpenAiSettings {
+      background-image: linear-gradient(to right, rgba(79, 70, 229, 0.28), rgba(192, 38, 211, 0.25)) !important;
+      border-color: rgba(129, 140, 248, 0.45) !important;
+      color: #e0e7ff !important;
+    }
+    #questionsContainer > article {
+      scroll-margin-top: 144px;
+    }
 
     /* Dynamic Quiz Font & Math Scaler (A- / A+) */
     #questionsContainer .q-stem-text {
@@ -338,9 +347,9 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-extrabold text-slate-900 truncate leading-tight tracking-tight">QuizLab GDPT 2018</h1>
-            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.1</span>
+            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.2</span>
           </div>
-          <p class="text-[11px] text-slate-500 truncate hidden sm:block">31 đề Toán–Lý–Hóa • Auto 3D • Tự học &amp; Gemini AI</p>
+          <p class="text-[11px] text-slate-500 truncate hidden sm:block">33 đề Toán–Lý–Hóa • Auto 3D • Tự học • AI</p>
         </div>
       </div>
 
@@ -801,7 +810,7 @@
           <div class="space-y-1.5">
             <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-xs text-[11px] font-bold tracking-wide border border-white/20">
               <i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-amber-300"></i>
-              <span>KHU VỰC TỰ HỌC · BÁM SÁT PHONG TỎA VẬT LÝ 11 &amp; GDPT 2018</span>
+              <span>TỰ HỌC · PHONG TỎA VL11 &amp; GDPT 2018</span>
             </span>
             <h2 class="text-lg sm:text-xl font-extrabold leading-snug tracking-tight">Học nhanh công thức, lật Flashcard &amp; cày lại câu làm sai</h2>
             <p id="studyProgressSummary" class="text-xs sm:text-sm text-indigo-100/95 leading-relaxed">Đã hoàn thành 0/15 chuyên đề • Thuộc 0/36 flashcard • 0 câu cần ôn lại</p>
@@ -1002,7 +1011,7 @@
   </div>
 
   <!-- Modal: Gemini AI Settings (BYOK - Saved Locally Only) -->
-  <div id="modalAiSettings" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+  <div id="modalAiSettings" role="dialog" aria-modal="true" aria-label="Cài đặt Gemini AI" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
     <div class="bg-white w-full max-w-md rounded-3xl p-5 sm:p-6 shadow-2xl space-y-4">
       <div class="flex items-center justify-between gap-2">
         <div class="flex items-center gap-2">
@@ -1010,8 +1019,8 @@
             <i data-lucide="sparkles" class="w-4 h-4"></i>
           </div>
           <div>
-            <h3 class="text-sm sm:text-base font-extrabold text-slate-900">Cài đặt Gemini AI (Miễn phí)</h3>
-            <p class="text-[11px] text-slate-500">Tự giải đề thiếu đáp án &amp; Gia sư AI từng câu</p>
+            <h3 class="text-sm sm:text-base font-extrabold text-slate-900">Cài đặt Gemini AI (Chống bày sai)</h3>
+            <p class="text-[11px] text-slate-500">Khóa theo đáp án chuẩn &amp; kiểm toán phép tính</p>
           </div>
         </div>
         <button id="btnCloseAiSettings" type="button" class="p-1.5 rounded-xl hover:bg-slate-100 text-slate-500">
@@ -1021,7 +1030,7 @@
 
       <div class="p-3 rounded-2xl bg-indigo-50/70 border border-indigo-200/80 text-xs text-slate-700 space-y-1.5">
         <p class="font-bold text-indigo-800">🔐 An toàn tuyệt đối (BYOK):</p>
-        <p>API Key chỉ lưu trong trình duyệt máy bạn (<code class="px-1 rounded bg-white/80">localStorage</code>), không bao giờ gửi lên GitHub.</p>
+        <p>API Key chỉ lưu trong trình duyệt máy bạn (<code class="px-1 rounded bg-white/80">localStorage</code>), không gửi lên GitHub.</p>
         <p>Chưa có Key? Lấy miễn phí trong 30 giây tại:
           <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="font-bold text-indigo-700 underline">aistudio.google.com/apikey ↗</a>
         </p>
@@ -1042,9 +1051,9 @@
         <div>
           <label for="selectGeminiModel" class="block text-xs font-bold text-slate-700 mb-1">Mô hình Gemini</label>
           <select id="selectGeminiModel" class="w-full rounded-xl border border-slate-300 focus:border-indigo-500 px-3 py-2.5 text-sm text-slate-800 outline-none bg-white">
-            <option value="gemini-2.5-flash">gemini-2.5-flash (Nhanh, miễn phí rộng rãi — Khuyên dùng)</option>
-            <option value="gemini-2.5-pro">gemini-2.5-pro (Suy luận Toán/Lý/Hóa khó cực mạnh)</option>
-            <option value="gemini-2.0-flash">gemini-2.0-flash (Nhanh, ổn định)</option>
+            <option value="gemini-2.5-flash">Gemini 2.5 Flash (Nhanh · Miễn phí)</option>
+            <option value="gemini-2.5-pro">Gemini 2.5 Pro (Chính xác nhất · Ôn thi)</option>
+            <option value="gemini-2.0-flash">Gemini 2.0 Flash (Ổn định)</option>
           </select>
         </div>
 
@@ -1062,8 +1071,8 @@
   </div>
 
   <!-- Modal: Interactive AI Tutor per Question -->
-  <div id="modalAiTutor" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full sm:max-w-xl rounded-t-3xl sm:rounded-3xl p-4 sm:p-5 shadow-2xl max-h-[88vh] flex flex-col gap-3">
+  <div id="modalAiTutor" role="dialog" aria-modal="true" aria-label="Gia sư AI GDPT 2018" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white w-full sm:max-w-xl rounded-t-3xl sm:rounded-3xl p-4 sm:p-5 shadow-2xl max-h-[88vh] flex flex-col gap-2.5">
       <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-100">
         <div class="flex items-center gap-2 min-w-0">
           <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-600 to-fuchsia-600 text-white flex items-center justify-center shrink-0">
@@ -1082,18 +1091,21 @@
         </div>
       </div>
 
-      <!-- Question Preview -->
-      <div id="aiTutorQuestionBox" class="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 max-h-28 overflow-y-auto leading-relaxed"></div>
+      <!-- Exam-Safe Verification Banner -->
+      <div id="aiTutorTrustBanner" class="text-[11px] font-bold px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-center gap-1.5"></div>
 
-      <!-- Quick Prompt Pills -->
-      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar shrink-0">
-        <button type="button" data-ai-quick="hint" class="shrink-0 px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 text-xs font-bold transition">💡 Gợi ý (chưa lộ đáp án)</button>
-        <button type="button" data-ai-quick="solve" class="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 text-xs font-bold transition">📝 Giải chi tiết từng bước</button>
-        <button type="button" data-ai-quick="traps" class="shrink-0 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 text-xs font-bold transition">🎯 Phân tích bẫy &amp; loại trừ</button>
+      <!-- Question Preview -->
+      <div id="aiTutorQuestionBox" class="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 max-h-24 overflow-y-auto leading-relaxed"></div>
+
+      <!-- Quick Prompt Pills (flex-wrap so all 3 buttons stay fully visible without clipping) -->
+      <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+        <button type="button" data-ai-quick="hint" class="px-2.5 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 text-xs font-bold transition">💡 Gợi ý hướng làm</button>
+        <button type="button" data-ai-quick="solve" class="px-2.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 text-xs font-bold transition">📝 Giải từng bước</button>
+        <button type="button" data-ai-quick="traps" class="px-2.5 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 text-xs font-bold transition">🎯 Phân tích bẫy &amp; loại trừ</button>
       </div>
 
       <!-- Chat Thread -->
-      <div id="aiTutorMessages" class="flex-1 overflow-y-auto space-y-2.5 py-1 min-h-[160px] max-h-[42vh]"></div>
+      <div id="aiTutorMessages" class="flex-1 overflow-y-auto space-y-2.5 py-1 min-h-[150px] max-h-[40vh]"></div>
 
       <!-- Input Form -->
       <form id="aiTutorForm" class="flex items-center gap-2 pt-2 border-t border-slate-100">
@@ -4505,6 +4517,18 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             ? q.steps
             : (q.explanation ? String(q.explanation).split(/\n+/).filter(Boolean) : []);
 
+          const aiTrustNotice = q.isAiGenerated
+            ? (q.aiConfidence === 'high' && !q.aiWarning
+                ? `<div class="mb-2 text-[11px] font-semibold px-3 py-1.5 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-800 flex items-center gap-1.5">
+                     <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i>
+                     <span>Đáp án do <strong>${escapeHtml(q.aiModelUsed || 'Gemini AI')}</strong> tự giải từ file trắng (đã tự kiểm tra phép tính) — bạn vẫn nên soát nhanh các bước tính bên dưới.</span>
+                   </div>`
+                : `<div class="mb-2 text-[11px] font-bold px-3 py-2 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 flex items-start gap-1.5">
+                     <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+                     <span><strong>Cảnh báo độ tin cậy AI (${escapeHtml(q.aiConfidence || 'medium')}):</strong> ${escapeHtml(q.aiWarning || 'Câu này do AI tự giải từ file chưa có đáp án — hãy đối chiếu lại từng bước tính trước khi ôn thi!')}</span>
+                   </div>`)
+            : '';
+
           solutionHtml = `
             <div class="mt-4 pt-3 border-t border-slate-200 animate-fade">
               <div class="flex items-center justify-between mb-2">
@@ -4516,6 +4540,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                   ${statusPillText}
                 </span>
               </div>
+              ${aiTrustNotice}
               <div class="space-y-1 q-opt-text text-slate-700 bg-indigo-50/50 border border-indigo-100 rounded-xl p-3">
                 ${stepLines.map(st => `<p class="leading-relaxed">${formatMath(st)}</p>`).join('')}
               </div>
@@ -5777,7 +5802,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         document.getElementById('modalAiSettings').classList.add('hidden');
       }
 
-      async function callGeminiApi({ contents, systemInstruction, responseMimeType, apiKeyOverride, modelOverride }) {
+      async function callGeminiApi({ contents, systemInstruction, responseMimeType, apiKeyOverride, modelOverride, temperatureOverride }) {
         const cfg = getAiConfig();
         const apiKey = (apiKeyOverride !== undefined ? apiKeyOverride : cfg.apiKey).trim();
         const model = (modelOverride || cfg.model || 'gemini-2.5-flash').trim();
@@ -5785,10 +5810,11 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           throw new Error('NO_KEY');
         }
         const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+        const temp = typeof temperatureOverride === 'number' ? temperatureOverride : (responseMimeType === 'application/json' ? 0.0 : 0.15);
         const body = {
           contents,
           generationConfig: {
-            temperature: responseMimeType === 'application/json' ? 0.15 : 0.35
+            temperature: temp
           }
         };
         if (systemInstruction) {
@@ -5858,6 +5884,60 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         }
       }
 
+      function detectMissingVisualReference(q) {
+        const stem = String((q && q.stem) || '');
+        const hasDiagram = Boolean((q && ((q.diagramKey && DIAGRAMS[q.diagramKey]) || (q.diagramId && DIAGRAMS[q.diagramId]) || q.imageUrl || /<img|<svg|\[\[TABLE:/i.test(stem))));
+        if (hasDiagram) return false;
+        return /(?:hình\s+vẽ\s+(?:bên|dưới|sau|trên)|đồ\s+thị\s+(?:bên|dưới|sau|như\s+hình)|như\s+hình\s+(?:bên|vẽ)|quan\s+sát\s+hình|bảng\s+biến\s+thiên\s+sau|hình\s+bên\s+dưới)/i.test(stem);
+      }
+
+      function verifyAiConsistency(q, ansObj) {
+        const warnings = [];
+        let confidence = (ansObj && ['high', 'medium', 'low'].includes(ansObj.confidence)) ? ansObj.confidence : 'medium';
+        if (ansObj && ansObj.warning && String(ansObj.warning).trim()) {
+          warnings.push(String(ansObj.warning).trim());
+        }
+        if (detectMissingVisualReference(q)) {
+          confidence = 'low';
+          warnings.push('Câu hỏi nhắc tới hình vẽ/đồ thị gốc mà file chưa có — AI không nhìn thấy hình nên chỉ mang tính tham khảo.');
+        }
+
+        const stepsText = (Array.isArray(ansObj.steps) ? ansObj.steps.join(' ') : '') + ' ' + String(ansObj.verify || '');
+        if (q.part === 1 && Number.isInteger(ansObj.correctIndex)) {
+          const letters = ['A', 'B', 'C', 'D'];
+          const chosenLetter = letters[ansObj.correctIndex];
+          const chosenRat = Array.isArray(ansObj.optionRationales) ? String(ansObj.optionRationales[ansObj.correctIndex] || '').trim() : '';
+          if (/^Sai\b/i.test(chosenRat)) {
+            confidence = 'low';
+            warnings.push('Lời giải phương án được chọn có dấu hiệu mâu thuẫn ("Sai..."). Hãy kiểm tra lại bằng tay!');
+          }
+          const explicitPick = stepsText.match(/(?:Chọn|Đáp án đúng là)\s*(?:phương án\s*)?([ABCD])\b/i);
+          if (explicitPick && chosenLetter && explicitPick[1].toUpperCase() !== chosenLetter) {
+            confidence = 'low';
+            warnings.push(`Cảnh báo lệch chỉ số: bước giải ghi chọn ${explicitPick[1].toUpperCase()} nhưng chỉ số JSON trỏ vào ${chosenLetter}. Hãy đối chiếu kỹ!`);
+          }
+        } else if (q.part === 2 && Array.isArray(ansObj.subAnswers)) {
+          for (let i = 0; i < Math.min(4, ansObj.subAnswers.length); i++) {
+            const exp = Array.isArray(ansObj.subExplanations) ? String(ansObj.subExplanations[i] || '').trim() : '';
+            if (ansObj.subAnswers[i] === true && /^Sai\b/i.test(exp)) {
+              confidence = 'low';
+              warnings.push(`Ý ${['a','b','c','d'][i]}) có dấu hiệu lệch giữa đáp án Đúng và giải thích.`);
+            } else if (ansObj.subAnswers[i] === false && /^Đúng\b/i.test(exp)) {
+              confidence = 'low';
+              warnings.push(`Ý ${['a','b','c','d'][i]}) có dấu hiệu lệch giữa đáp án Sai và giải thích.`);
+            }
+          }
+        } else if (q.part === 3 && ansObj.shortAnswer !== undefined) {
+          const clean = String(ansObj.shortAnswer).trim();
+          const alt = clean.includes(',') ? clean.replace(/,/g, '.') : clean.replace(/\./g, ',');
+          if (stepsText.trim() && !stepsText.includes(clean) && !stepsText.includes(alt)) {
+            if (confidence === 'high') confidence = 'medium';
+            warnings.push('Đáp số cuối chưa khớp trực tiếp với chữ số trong bước tính — hãy kiểm tra lại phép làm tròn.');
+          }
+        }
+        return { confidence, warning: warnings.join(' ') };
+      }
+
       async function autoSolveMissingQuestionsWithAI() {
         if (aiSolveBusy) return;
         const { apiKey, model } = getAiConfig();
@@ -5879,50 +5959,65 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         if (btn) btn.disabled = true;
         if (progBox) progBox.classList.remove('hidden');
 
-        const BATCH_SIZE = 5;
+        // Small batch (3 questions) + temperature 0.0 + reasoning-FIRST schema to minimize calculation mistakes!
+        const BATCH_SIZE = 3;
         let solvedCount = 0;
-        const sysPrompt = `Bạn là giáo viên chuyên môn ${state.subject} THPT Việt Nam (chương trình GDPT 2018 / QĐ 764).
-Hãy giải chính xác từng câu hỏi được cung cấp và trả về MỘT MẢNG JSON hợp lệ (không thêm chữ ngoài JSON).
-Quy tắc bắt buộc:
-- Công thức Toán/Lý/Hóa dùng LaTeX trong $...$ (nhớ escape dấu \\ thành \\\\ trong chuỗi JSON).
-- Môn Hóa dùng đúng danh pháp IUPAC mới và điều kiện chuẩn đkc Vm = 24,79 L/mol.
-- Với part=1 (4 lựa chọn): trả { "id": "...", "correctIndex": 0|1|2|3, "optionRationales": ["lý do opt0", "lý do opt1", "lý do opt2", "lý do opt3"], "steps": ["Bước 1: ...", "Bước 2: ..."] }.
-- Với part=2 (Đúng/Sai 4 ý a,b,c,d): trả { "id": "...", "subAnswers": [true|false, ...4], "subExplanations": ["Đúng/Sai. ...", ...4], "steps": ["Bước 1: ...", ...] }.
-- Với part=3 (Trả lời ngắn): trả { "id": "...", "shortAnswer": "giá trị số gọn", "steps": ["Bước 1: ...", ...] }.`;
+        let lowConfidenceCount = 0;
+        const sysPrompt = `Bạn là giáo viên giỏi môn ${state.subject} THPT Việt Nam (chương trình GDPT 2018 / QĐ 764).
+ĐỘ CHÍNH XÁC LÀ ƯU TIÊN SỐ 1 — TUYỆT ĐỐI KHÔNG ĐƯỢC ĐOÁN BỪA HAY BÀY SAI CHO HỌC SINH SẮP THI CUỐI KÌ!
+
+QUY TẮC BẮT BUỘC:
+1. Giải từng bước cẩn thận TRƯỚC (điền trường "steps" và tự kiểm lại phép tính trong trường "verify" TRƯỚC khi chốt chỉ số đáp án!).
+2. Kiểm tra nghiêm ngặt đơn vị & kiến thức GDPT 2018:
+   - Toán 11: kiểm tra điều kiện xác định (tan/cot, mẫu ≠ 0, căn ≥ 0), dấu trừ khi x → -∞ (√(x²) = -x), đếm nghiệm đúng khoảng/đoạn.
+   - Vật lí 11: đổi chuẩn hệ SI (cm → m, ms → s, μC → C, mm → m, kHz → Hz) trước khi tính năng lượng/lực/điện trường.
+   - Hóa học 11: BẮT BUỘC dùng thể tích mol khí ở đkc Vm = 24,79 L/mol (TUYỆT ĐỐI KHÔNG dùng 22,4), cân bằng PTHH, bảo toàn electron & khối lượng, danh pháp IUPAC mới.
+3. Nếu câu hỏi nhắc tới hình vẽ/đồ thị/bảng gốc không có trong đề (missingVisualRef = true) hoặc dữ kiện bị cắt thiếu không đủ giải chắc chắn: đặt "confidence": "low" và ghi rõ vào "warning" để cảnh báo học sinh, không bịa số liệu!
+4. Công thức Toán/Lý/Hóa đặt trong $...$ (nhớ escape \\ thành \\\\ trong chuỗi JSON).
+5. Trả về MỘT MẢNG JSON hợp lệ duy nhất (không chữ ngoài JSON) theo ĐÚNG THỨ TỰ TRƯỜNG (giải trước, chốt đáp án sau):
+   - part=1: { "id": "...", "steps": ["Bước 1: ...", "Bước 2: ..."], "verify": "Kiểm tra lại phép tính & đơn vị: ...", "correctIndex": 0|1|2|3, "optionRationales": ["lý do opt0", "lý do opt1", "lý do opt2", "lý do opt3"], "confidence": "high"|"medium"|"low", "warning": "" }
+   - part=2: { "id": "...", "steps": ["Bước 1: ...", ...], "verify": "Kiểm tra lại 4 ý a,b,c,d: ...", "subAnswers": [true|false, ...4], "subExplanations": ["Đúng/Sai. ...", ...4], "confidence": "high"|"medium"|"low", "warning": "" }
+   - part=3: { "id": "...", "steps": ["Bước 1: ...", ...], "verify": "Kiểm tra lại phép tính & làm tròn: ...", "shortAnswer": "giá trị số gọn", "confidence": "high"|"medium"|"low", "warning": "" }`;
 
         try {
           for (let start = 0; start < targets.length; start += BATCH_SIZE) {
             const batch = targets.slice(start, start + BATCH_SIZE);
             const endIdx = Math.min(start + BATCH_SIZE, targets.length);
             if (progText) {
-              progText.textContent = `Gemini (${model}) đang giải câu ${start + 1}–${endIdx} / ${targets.length} câu chưa có đáp án...`;
+              progText.textContent = `Gemini (${model}) đang giải & kiểm toán câu ${start + 1}–${endIdx} / ${targets.length}...`;
             }
 
             const payload = batch.map(q => {
+              const missingVisualRef = detectMissingVisualReference(q);
               if (q.part === 1) {
-                return { id: q.id, part: 1, stem: q.stem, options: q.options.map((o, i) => ({ index: i, text: o.text })) };
+                return { id: q.id, part: 1, missingVisualRef, stem: q.stem, options: q.options.map((o, i) => ({ index: i, text: o.text })) };
               }
               if (q.part === 2) {
-                return { id: q.id, part: 2, stem: q.stem, subItems: q.subItems.map(s => ({ label: s.label, text: s.text })) };
+                return { id: q.id, part: 2, missingVisualRef, stem: q.stem, subItems: q.subItems.map(s => ({ label: s.label, text: s.text })) };
               }
-              return { id: q.id, part: 3, stem: q.stem };
+              return { id: q.id, part: 3, missingVisualRef, stem: q.stem };
             });
 
             const aiRaw = await callGeminiApi({
               systemInstruction: sysPrompt,
               responseMimeType: 'application/json',
-              contents: [{ role: 'user', parts: [{ text: `Giải chính xác danh sách câu hỏi sau:\n${JSON.stringify(payload)}` }] }]
+              temperatureOverride: 0.0,
+              contents: [{ role: 'user', parts: [{ text: `Giải chi tiết từng bước, tự kiểm tra phép tính rồi chốt đáp án chuẩn cho các câu sau:\n${JSON.stringify(payload)}` }] }]
             });
 
             const results = extractJsonArrayFromAi(aiRaw);
             const resMap = new Map(results.filter(r => r && r.id).map(r => [String(r.id), r]));
 
-            const applyToQuestion = (q, ansObj) => {
+            const applyToQuestion = (q, ansObj, audit) => {
               if (!q || !ansObj) return false;
               const steps = Array.isArray(ansObj.steps) && ansObj.steps.length
                 ? ansObj.steps.map(String)
                 : (q.steps || []);
+              if (ansObj.verify && String(ansObj.verify).trim()) {
+                steps.push(`Kiểm tra lại: ${String(ansObj.verify).trim()}`);
+              }
 
+              let applied = false;
               if (q.part === 1 && Number.isInteger(ansObj.correctIndex) && ansObj.correctIndex >= 0 && ansObj.correctIndex < q.options.length) {
                 q.options.forEach((o, i) => {
                   o.isCorrect = i === ansObj.correctIndex;
@@ -5930,41 +6025,42 @@ Quy tắc bắt buộc:
                     o.rationale = String(ansObj.optionRationales[i]);
                   }
                 });
-                q.hasAnswerKey = true;
-                q.steps = steps;
-                q.explanation = steps.join('\n');
-                return true;
-              }
-              if (q.part === 2 && Array.isArray(ansObj.subAnswers) && ansObj.subAnswers.length >= 2) {
+                applied = true;
+              } else if (q.part === 2 && Array.isArray(ansObj.subAnswers) && ansObj.subAnswers.length >= 2) {
                 q.subItems.forEach((s, i) => {
                   if (typeof ansObj.subAnswers[i] === 'boolean') s.answer = ansObj.subAnswers[i];
                   if (Array.isArray(ansObj.subExplanations) && ansObj.subExplanations[i]) {
                     s.explanation = String(ansObj.subExplanations[i]);
                   }
                 });
-                q.hasAnswerKey = true;
-                q.steps = steps;
-                q.explanation = steps.join('\n');
-                return true;
-              }
-              if (q.part === 3 && ansObj.shortAnswer !== undefined && String(ansObj.shortAnswer).trim()) {
+                applied = true;
+              } else if (q.part === 3 && ansObj.shortAnswer !== undefined && String(ansObj.shortAnswer).trim()) {
                 const clean = String(ansObj.shortAnswer).trim().replace(/−/g, '-').slice(0, 16);
                 q.shortAnswer = clean;
                 q.acceptedAnswers = Array.from(new Set([clean, clean.replace(/,/g, '.'), clean.replace(/\./g, ',')]));
+                applied = true;
+              }
+
+              if (applied) {
                 q.hasAnswerKey = true;
+                q.isAiGenerated = true;
+                q.aiModelUsed = model;
+                q.aiConfidence = audit.confidence;
+                q.aiWarning = audit.warning;
                 q.steps = steps;
                 q.explanation = steps.join('\n');
-                return true;
               }
-              return false;
+              return applied;
             };
 
             batch.forEach(q => {
               const ansObj = resMap.get(String(q.id));
               if (!ansObj) return;
-              if (applyToQuestion(q, ansObj)) {
+              const audit = verifyAiConsistency(q, ansObj);
+              if (applyToQuestion(q, ansObj, audit)) {
                 solvedCount++;
-                // Also sync back to rawQuestionsBase so re-shuffling preserves AI solutions!
+                if (audit.confidence !== 'high') lowConfidenceCount++;
+                // Sync back to rawQuestionsBase so re-shuffling preserves AI solutions & warnings!
                 const baseQ = state.rawQuestionsBase.find(b => b.id === q.id);
                 if (baseQ) {
                   if (q.part === 1) {
@@ -5975,10 +6071,14 @@ Quy tắc bắt buộc:
                       if (matchOpt) bo.rationale = matchOpt.rationale;
                     });
                     baseQ.hasAnswerKey = true;
+                    baseQ.isAiGenerated = true;
+                    baseQ.aiModelUsed = model;
+                    baseQ.aiConfidence = audit.confidence;
+                    baseQ.aiWarning = audit.warning;
                     baseQ.steps = [...q.steps];
                     baseQ.explanation = q.explanation;
                   } else {
-                    applyToQuestion(baseQ, ansObj);
+                    applyToQuestion(baseQ, ansObj, audit);
                   }
                 }
               }
@@ -5988,7 +6088,8 @@ Quy tắc bắt buộc:
           renderExamHeader();
           if (state.submitted) finalizeSubmission();
           else renderQuestions();
-          showToast(`Gemini AI đã giải xong và tạo đáp án cho ${solvedCount}/${targets.length} câu!`, 'success');
+          const warnNote = lowConfidenceCount > 0 ? ` (${lowConfidenceCount} câu có cảnh báo cần đối chiếu lại!)` : '';
+          showToast(`Gemini (${model}) đã giải xong ${solvedCount}/${targets.length} câu${warnNote}`, lowConfidenceCount > 0 ? 'info' : 'success');
         } catch (err) {
           showToast(err.message || 'Lỗi khi gọi Gemini AI tự giải đề.', 'error');
         } finally {
@@ -6013,7 +6114,7 @@ Quy tắc bắt buộc:
             return `<div class="flex justify-end"><div class="max-w-[85%] rounded-2xl rounded-br-sm bg-indigo-600 text-white px-3.5 py-2 text-xs sm:text-sm">${escapeHtml(m.text)}</div></div>`;
           }
           if (m.role === 'loading') {
-            return `<div class="flex justify-start"><div class="rounded-2xl bg-slate-100 text-slate-600 px-3.5 py-2 text-xs flex items-center gap-2"><i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin-fast"></i><span>Gia sư Gemini đang suy nghĩ...</span></div></div>`;
+            return `<div class="flex justify-start"><div class="rounded-2xl bg-slate-100 text-slate-600 px-3.5 py-2 text-xs flex items-center gap-2"><i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin-fast"></i><span>Gia sư Gemini đang tính &amp; kiểm tra lại...</span></div></div>`;
           }
           const formatted = m.text.split(/\n+/).map(line => `<p class="leading-relaxed">${formatMath(line)}</p>`).join('');
           return `<div class="flex justify-start"><div class="max-w-[92%] rounded-2xl rounded-bl-sm bg-slate-100 border border-slate-200/80 text-slate-800 px-3.5 py-2.5 text-xs sm:text-sm space-y-1.5">${formatted}</div></div>`;
@@ -6023,13 +6124,37 @@ Quy tắc bắt buộc:
         typesetMath(host);
       }
 
+      // Ground-Truth Context Builder: Locks AI Tutor to verified official answer keys when present so AI NEVER contradicts verified exams!
       function buildQuestionContextForTutor(q) {
         const letters = ['A', 'B', 'C', 'D'];
         let txt = `Môn: ${state.subject} (GDPT 2018)\nĐề bài: ${q.stem}\n`;
         if (q.part === 1 && Array.isArray(q.options)) {
-          txt += q.options.map((o, i) => `${letters[i]}. ${o.text}`).join('\n');
+          txt += q.options.map((o, i) => `${letters[i]}. ${o.text}`).join('\n') + '\n';
         } else if (q.part === 2 && Array.isArray(q.subItems)) {
-          txt += q.subItems.map(s => `${s.label}) ${s.text}`).join('\n');
+          txt += q.subItems.map(s => `${s.label}) ${s.text}`).join('\n') + '\n';
+        }
+
+        const hasVerifiedKey = q.hasAnswerKey !== false && !q.isAiGenerated;
+        if (hasVerifiedKey) {
+          txt += `\n[ĐÁP ÁN CHUẨN ĐÃ KIỂM CHỨNG — TUYỆT ĐỐI BÁM SÁT, KHÔNG ĐƯỢC BÀY TRÁI ĐÁP ÁN NÀY]\n`;
+          if (q.part === 1 && Array.isArray(q.options)) {
+            const cIdx = q.options.findIndex(o => o.isCorrect);
+            if (cIdx >= 0) txt += `Đáp án đúng: ${letters[cIdx]} (${q.options[cIdx].text})\n`;
+            q.options.forEach((o, i) => {
+              if (o.rationale) txt += `- Phương án ${letters[i]} (${o.isCorrect ? 'Đúng' : 'Sai'}): ${o.rationale}\n`;
+            });
+          } else if (q.part === 2 && Array.isArray(q.subItems)) {
+            q.subItems.forEach(s => {
+              txt += `- Ý ${s.label}) [${s.answer ? 'Đúng' : 'Sai'}]: ${s.explanation || ''}\n`;
+            });
+          } else if (q.part === 3 && q.shortAnswer) {
+            txt += `Đáp số chuẩn: ${q.shortAnswer}\n`;
+          }
+          if (Array.isArray(q.steps) && q.steps.length) {
+            txt += `Lời giải chuẩn:\n${q.steps.join('\n')}\n`;
+          }
+        } else {
+          txt += `\n[LƯU Ý QUAN TRỌNG: Câu này từ file gốc chưa có đáp án kiểm chứng — hãy giải từng bước thật chậm, kiểm tra lại đơn vị & phép tính 2 lần. Nếu thiếu hình vẽ/dữ kiện thì NÓI RÕ là thiếu dữ kiện, tuyệt đối KHÔNG đoán bừa!]\n`;
         }
         return txt;
       }
@@ -6042,6 +6167,18 @@ Quy tắc bắt buộc:
         const qIdx = state.questions.indexOf(q);
         document.getElementById('aiTutorTitle').textContent = `Gia sư AI · Câu ${qIdx + 1} (${state.subject})`;
         document.getElementById('aiTutorQuestionBox').innerHTML = formatMath(q.stem || '');
+
+        const trustEl = document.getElementById('aiTutorTrustBanner');
+        if (trustEl) {
+          const isVerified = q.hasAnswerKey !== false && !q.isAiGenerated;
+          trustEl.className = isVerified
+            ? 'text-[11px] font-bold px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 flex items-center gap-1.5'
+            : 'text-[11px] font-bold px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 flex items-center gap-1.5';
+          trustEl.innerHTML = isVerified
+            ? '<i data-lucide="shield-check" class="w-3.5 h-3.5 shrink-0"></i><span>Chế độ An toàn Ôn thi: Gia sư AI đã được khóa theo Đáp án chuẩn đã kiểm chứng (không bày lệch đề).</span>'
+            : '<i data-lucide="alert-triangle" class="w-3.5 h-3.5 shrink-0"></i><span>Câu từ file chưa có đáp án gốc: Hãy kiểm tra lại bước tính của AI trước khi ghi nhớ!</span>';
+        }
+
         document.getElementById('modalAiTutor').classList.remove('hidden');
         renderAiTutorThread();
         typesetMath(document.getElementById('aiTutorQuestionBox'));
@@ -6063,16 +6200,19 @@ Quy tắc bắt buộc:
         aiTutorHistory.push({ role: 'loading', text: '' });
         renderAiTutorThread();
 
-        const sysPrompt = `Bạn là gia sư môn ${state.subject} lớp 11/12 chuẩn chương trình GDPT 2018 Việt Nam.
-Giảng giải ngắn gọn, dễ hiểu, từng bước rõ ràng. Dùng LaTeX trong $...$ cho công thức Toán/Lý/Hóa. Dùng danh pháp IUPAC mới và đkc 24,79 L/mol cho Hóa học.
-Ngữ cảnh câu hỏi học sinh đang làm:\n${buildQuestionContextForTutor(aiTutorQuestion)}`;
+        const sysPrompt = `Bạn là gia sư giỏi môn ${state.subject} THPT Việt Nam chuẩn chương trình GDPT 2018.
+QUY TẮC CHỐNG BÀY SAI (CỰC KÌ QUAN TRỌNG VÌ HỌC SINH SẮP THI CUỐI KÌ):
+- Nếu ngữ cảnh có [ĐÁP ÁN CHUẨN ĐÃ KIỂM CHỨNG], mọi lời giải thích và kết luận PHẢI KHỚP 100% với đáp án chuẩn đó (tuyệt đối không tự sửa sang đáp án khác). Nếu học sinh yêu cầu "gợi ý chưa lộ đáp án", chỉ hướng dẫn công thức và bước biến đổi dẫn tới đúng đáp án chuẩn mà KHÔNG nói chữ cái/số đáp án cuối.
+- Nếu câu hỏi chưa có đáp án gốc: tự kiểm tra lại phép tính 2 lần; dùng đkc Vm = 24,79 L/mol & danh pháp IUPAC mới cho Hóa học; đổi chuẩn SI cho Vật lí; nếu thiếu hình vẽ/dữ kiện thì báo thẳng là thiếu dữ kiện chứ tuyệt đối không bịa.
+- Trình bày ngắn gọn, rõ từng bước, công thức đặt trong $...$.
+Ngữ cảnh câu hỏi:\n${buildQuestionContextForTutor(aiTutorQuestion)}`;
 
         const contents = aiTutorHistory
           .filter(m => m.role === 'user' || m.role === 'model')
           .map(m => ({ role: m.role, parts: [{ text: m.text }] }));
 
         try {
-          const reply = await callGeminiApi({ systemInstruction: sysPrompt, contents });
+          const reply = await callGeminiApi({ systemInstruction: sysPrompt, contents, temperatureOverride: 0.15 });
           aiTutorHistory = aiTutorHistory.filter(m => m.role !== 'loading');
           aiTutorHistory.push({ role: 'model', text: reply });
         } catch (err) {
