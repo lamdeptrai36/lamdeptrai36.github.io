@@ -447,6 +447,13 @@
           <button id="btnFontInc" type="button" aria-label="Tăng cỡ chữ" class="px-2 py-1 rounded-lg text-xs font-bold text-slate-700 hover:bg-white transition">A+</button>
         </div>
 
+        <!-- Exam Quota Pill (hidden for Owner VIP) -->
+        <button id="btnOpenQuotaModal" type="button" title="Số lượt làm đề còn lại — bấm để nhập mã 6 số hoặc mua thêm +40 đề"
+          class="h-9 px-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200/90 text-amber-800 flex items-center gap-1 text-xs font-extrabold transition shrink-0">
+          <span>🎫</span>
+          <span id="quotaPillText">20 đề</span>
+        </button>
+
         <!-- Gemini AI Settings Button -->
         <button id="btnOpenAiSettings" type="button" title="Cài đặt Gemini AI (tự giải đề & gia sư)" aria-label="Cài đặt Gemini AI"
           class="relative h-9 px-2.5 rounded-xl bg-gradient-to-r from-indigo-50 to-fuchsia-50 hover:from-indigo-100 hover:to-fuchsia-100 border border-indigo-200/80 text-indigo-700 flex items-center gap-1 text-xs font-extrabold transition">
@@ -1215,6 +1222,72 @@
           <i data-lucide="unlock" class="w-4 h-4"></i>
           <span>Xác nhận &amp; Bắt đầu làm bài</span>
         </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Bank QR Paywall & 6-Digit Code Unlock (+40 exams / 5.000đ) -->
+  <div id="modalQrPaywall" class="hidden fixed inset-0 z-[95] bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div id="qrPaywallCard" class="bg-white dark:bg-slate-900 w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border border-amber-200/90 dark:border-slate-700 animate-fade my-auto">
+      <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 px-5 py-4 text-white relative">
+        <button id="btnCloseQrPaywall" type="button" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 flex items-center justify-center transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-extrabold mb-1.5">
+          <span>🎫</span>
+          <span>5.000Đ = MỞ KHÓA THÊM +40 ĐỀ</span>
+        </div>
+        <h3 id="qrPaywallHeading" class="text-base sm:text-lg font-extrabold leading-snug">Hết lượt miễn phí — Mở khóa +40 đề!</h3>
+        <p id="qrPaywallStatusText" class="text-xs text-white/95 mt-0.5">Đã dùng 20/20 đề · Quét QR chuyển 5.000đ để nhận mã 6 số.</p>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-4">
+        <!-- Clean Bank QR Code ONLY -->
+        <div class="flex flex-col items-center justify-center p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2">
+          <div class="p-2.5 rounded-2xl bg-white shadow-md border border-slate-200">
+            <img src="qr-pay.png" alt="Mã QR chuyển khoản 5.000đ" class="w-44 h-44 sm:w-48 sm:h-48 object-contain rounded-lg" />
+          </div>
+          <div class="text-center space-y-0.5">
+            <div class="text-xs font-extrabold text-slate-900 dark:text-slate-100">Quét QR chuyển đúng <span class="text-rose-600 dark:text-rose-400">5.000đ</span> (+40 đề)</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">Nội dung CK: ghi tên / Zalo của bạn để Lâm gửi mã 6 số</div>
+          </div>
+        </div>
+
+        <!-- 6-Digit Code Redemption Form -->
+        <form id="qrCodeRedeemForm" class="space-y-2">
+          <label for="qrUnlockCodeInput" class="block text-xs font-extrabold text-slate-800 dark:text-slate-200">
+            🔑 Đã có mã 6 số? Nhập để cộng ngay +40 đề:
+          </label>
+          <div class="flex gap-2">
+            <input id="qrUnlockCodeInput" type="text" inputmode="numeric" maxlength="6" autocomplete="off"
+              placeholder="Nhập mã 6 số..."
+              class="flex-1 px-3.5 py-2.5 rounded-xl border-2 border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 text-center text-base font-extrabold tracking-[0.28em] text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none" />
+            <button type="submit"
+              class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-emerald-600 hover:opacity-95 text-white text-xs sm:text-sm font-extrabold shadow-sm transition shrink-0">
+              Mở +40 đề
+            </button>
+          </div>
+          <p id="qrCodeFeedback" class="hidden text-xs font-bold pt-0.5"></p>
+        </form>
+
+        <!-- Notify Lâm after transferring 5k -->
+        <details class="rounded-2xl bg-indigo-50/70 dark:bg-slate-800/80 border border-indigo-200/80 dark:border-slate-700 p-3">
+          <summary class="cursor-pointer text-xs font-extrabold text-indigo-700 dark:text-indigo-300 select-none flex items-center justify-between">
+            <span>📩 Đã chuyển 5.000đ? Báo Lâm gửi mã 6 số ngay</span>
+            <span class="text-[10px] font-bold text-indigo-500">Mở form</span>
+          </summary>
+          <form id="qrPaidNotifyForm" class="mt-2.5 space-y-2">
+            <input id="qrBuyerName" type="text" maxlength="50" required placeholder="Tên của bạn (vd: Minh 11A)"
+              class="w-full px-3 py-2 rounded-xl border border-indigo-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <input id="qrBuyerContact" type="text" maxlength="80" required placeholder="Zalo / SĐT / Link FB để Lâm gửi mã 6 số"
+              class="w-full px-3 py-2 rounded-xl border border-indigo-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <button id="btnSendPaidNotify" type="submit"
+              class="w-full py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-xs transition">
+              Gửi xác nhận đã chuyển 5.000đ cho Lâm
+            </button>
+            <p id="qrPaidFeedback" class="hidden text-[11px] font-bold text-emerald-700 dark:text-emerald-400"></p>
+          </form>
+        </details>
       </div>
     </div>
   </div>
@@ -6296,6 +6369,13 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       }
 
       const examName = title || 'Bài kiểm tra GDPT 2018';
+      if (!(opts && opts._bypassQuota) && typeof window._quizlabCheckAndConsumeQuota === 'function') {
+        const quotaOk = window._quizlabCheckAndConsumeQuota(examName, () => {
+          loadExamData(title, subject, durationMin, baseQuestions, { ...(opts || {}), _bypassQuota: true });
+        });
+        if (!quotaOk) return false;
+      }
+
       const normalized = normalizeImportedQuestions(baseQuestions);
       const audit = auditExamQuestions(normalized);
       state.lastAudit = audit;
@@ -7781,6 +7861,224 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           }, 1500);
         });
       }
+
+      // ==================== 20-EXAM QUOTA & 5.000Đ QR PAYWALL (+40 EXAMS / 6-DIGIT HASHED CODE) ====================
+      const QUOTA_STORAGE_KEY = 'quizlab_exam_quota_v1';
+      const FREE_EXAM_LIMIT = 20;
+      const PACK_BONUS_EXAMS = 40;
+      const VALID_UNLOCK_HASHES = new Set(["bcf8165241006995", "770b0b19830a4c72", "c46a3c79dbb7083e", "2aa961b6e2d87ef5", "5164d059057af1f6", "d806dfd7d00eab3c", "6201aecae5f460ed", "6e6fe4295984bd76", "feac617ab58b2d31", "c6b264d42726a097", "9a7b11059d31d35e", "8bdc558bc8cc4a9c", "282086d27d7e013d", "37add2d37f7ddbd8", "2e87bb687057251b", "0c7c3e170d66b114", "c55b8496ba3ccdf1", "4bcbadf599dd997a", "daea6b27510515d0", "ae407f0dd3925982", "f356d39a1b156d51", "ad9baeefb864718c", "613f6993b377c674", "4885701d7cc6046a", "387af4d37a33a0d0", "d49144860bb35c11", "dd59795478d2e39f", "d8a4f0ce17b3a63d", "9c3d089325d56ee4", "1e85b0af35dba3f0", "c76e80df232b8304", "50829abe83d936b9", "73009ebc5526a827", "a5183d2e8a8cba45", "2a366a56cac37609", "7ecaca517261a036", "2e3269fc10a3896b", "d956d13b558fb204", "6ada7ac8cf94517b", "923beb08bcdab7f3", "daea6d4c80e0281b", "77efb2bbeaf8a0dc", "d8427bc02aa2e4cb", "dd4417972e1572ac", "b999c115082a5fd2", "b3d0123b76305dfc", "18a515d126ae77da", "e0398f897f3fb512", "0e6a1294efbe2367", "154a7f3bbc5a7000", "d90a8b8ecb8c1c69", "3c7c5fd50798db2a", "34052c1e4deedec5", "735d44c30fe9ea24", "dd4cc566ed4962ed", "de1e5a7899c77277", "a85a7f9bf794acb8", "01a07b3b2c0698fc", "67da45f6e317a681", "12623abaf3ff2859", "020aece5f68a69f6", "ccfb1ef4ed4d2bc3", "e5f408c755e5d0c4", "51a70c7308da21b8", "69571cef30bccf00", "56569dfd1a2fa13a", "e173cfdd7713c392", "98c0786a9edb1395", "2bc8bba6d2d4734d", "72ce7baefbd67829", "b1f983ceae4459f1", "655c43e04a8ecd0f", "65450041f14defaa", "ddcc80ae74f1848d", "16751ccdd6a706ea", "7f0196dc73184697", "95be51f9321408ea", "b5d4cbc245cd983d", "2197a76fb4ee12fc", "b02064f7a498f124", "9328832a9a36d6ed", "ec5961b8ecfb468f", "4cc3e78a4ad4c1a9", "98f01a7febd96110", "45dfaf7c87cae40f", "ccd01c6c12eb0a63", "81a41def35c709e8", "0d321511d165e30a", "863a7dfb4d178ad4", "59c43b7d23f643c2", "76a3dc5adc9f3a55", "a1b8e2194f446726", "aec12d66c752f961", "8acede18e3491743", "7b3c878c327d28cb", "2ec8a24091a7f2c7", "fc8892d6c93c931d", "81843bd27c534e71", "0254faacd4399113", "0073db40736ba02f", "08eca0479d5b89e0", "9cbe646340d8ee70", "09268ecdc4c4a87a", "b866a4d400fdb3d3", "72cd064003fa6fdb", "3dd89a6996d1e83a", "cc3e1f196a5511de", "4c8c32694ade70ea", "7f6785a793ef017c", "b244370c127fb237", "2db596b3eb52498c", "47b57247525c99e8", "d7d9b0a43481e673", "2581b90d65764e4a", "809e6c0cc2fc241f", "397e9eef64c94bac", "748f43fd4800f6be", "84efb3d96d3db1d2", "d372b462b0ad76f1", "7982f98b59478f00"]);
+
+      function hashUnlockCode(codeStr) {
+        const clean = String(codeStr || '').trim();
+        const salt = 'QL2018_LAM36_PAYWALL_V1::';
+        const s1 = salt + clean + '::A';
+        const s2 = 'B::' + clean + '::' + salt;
+        let h1 = 0x811c9dc5;
+        for (let i = 0; i < s1.length; i++) {
+          h1 ^= s1.charCodeAt(i);
+          h1 = Math.imul(h1, 0x01000193) >>> 0;
+        }
+        let h2 = 0x811c9dc5;
+        for (let i = 0; i < s2.length; i++) {
+          h2 ^= s2.charCodeAt(i);
+          h2 = Math.imul(h2, 0x01000193) >>> 0;
+        }
+        return h1.toString(16).padStart(8, '0') + h2.toString(16).padStart(8, '0');
+      }
+
+      function loadQuotaState() {
+        try {
+          const raw = localStorage.getItem(QUOTA_STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            return {
+              used: Math.max(0, parseInt(parsed.used, 10) || 0),
+              limit: Math.max(FREE_EXAM_LIMIT, parseInt(parsed.limit, 10) || FREE_EXAM_LIMIT),
+              redeemed: Array.isArray(parsed.redeemed) ? parsed.redeemed : []
+            };
+          }
+        } catch (_) {}
+        return { used: 0, limit: FREE_EXAM_LIMIT, redeemed: [] };
+      }
+
+      function saveQuotaState(q) {
+        try { localStorage.setItem(QUOTA_STORAGE_KEY, JSON.stringify(q)); } catch (_) {}
+      }
+
+      const qrPaywallModal = document.getElementById('modalQrPaywall');
+      const qrPaywallCard = document.getElementById('qrPaywallCard');
+      const qrPaywallHeading = document.getElementById('qrPaywallHeading');
+      const qrPaywallStatusText = document.getElementById('qrPaywallStatusText');
+      const qrUnlockCodeInput = document.getElementById('qrUnlockCodeInput');
+      const qrCodeFeedback = document.getElementById('qrCodeFeedback');
+      const qrCodeRedeemForm = document.getElementById('qrCodeRedeemForm');
+      const qrPaidNotifyForm = document.getElementById('qrPaidNotifyForm');
+      const qrPaidFeedback = document.getElementById('qrPaidFeedback');
+      const btnOpenQuotaModal = document.getElementById('btnOpenQuotaModal');
+      const quotaPillText = document.getElementById('quotaPillText');
+      let pendingQuotaRetry = null;
+
+      function updateQuotaUI() {
+        if (!btnOpenQuotaModal || !quotaPillText) return;
+        if (isOwnerVip()) {
+          btnOpenQuotaModal.classList.add('hidden');
+          return;
+        }
+        btnOpenQuotaModal.classList.remove('hidden');
+        const q = loadQuotaState();
+        const rem = Math.max(0, q.limit - q.used);
+        quotaPillText.textContent = `${rem} đề`;
+        btnOpenQuotaModal.className = rem <= 3
+          ? 'h-9 px-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-300 text-rose-700 flex items-center gap-1 text-xs font-extrabold transition shrink-0'
+          : 'h-9 px-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200/90 text-amber-800 flex items-center gap-1 text-xs font-extrabold transition shrink-0';
+      }
+
+      function openQrPaywallModal(isLimitReached = false, onUnlocked = null) {
+        if (!qrPaywallModal) return;
+        pendingQuotaRetry = typeof onUnlocked === 'function' ? onUnlocked : null;
+        const q = loadQuotaState();
+        const rem = Math.max(0, q.limit - q.used);
+        if (qrPaywallHeading) {
+          qrPaywallHeading.textContent = isLimitReached
+            ? 'Đã hết lượt làm đề — Mở khóa +40 đề!'
+            : `Còn ${rem}/${q.limit} lượt — Mua thêm +40 đề`;
+        }
+        if (qrPaywallStatusText) {
+          qrPaywallStatusText.textContent = isLimitReached
+            ? `Bạn đã dùng hết ${q.used}/${q.limit} đề · Quét QR chuyển 5.000đ để nhận mã 6 số (+40 đề).`
+            : `Đã dùng ${q.used}/${q.limit} đề · Chuyển 5.000đ hoặc nhập mã 6 số để cộng thêm +40 đề.`;
+        }
+        if (qrUnlockCodeInput) qrUnlockCodeInput.value = '';
+        if (qrCodeFeedback) { qrCodeFeedback.textContent = ''; qrCodeFeedback.classList.add('hidden'); }
+        if (qrPaidFeedback) { qrPaidFeedback.textContent = ''; qrPaidFeedback.classList.add('hidden'); }
+        qrPaywallModal.classList.remove('hidden');
+        if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+      }
+
+      function closeQrPaywallModal() {
+        if (qrPaywallModal) qrPaywallModal.classList.add('hidden');
+        pendingQuotaRetry = null;
+      }
+
+      window._quizlabCheckAndConsumeQuota = function checkAndConsumeQuota(examName, retryFn) {
+        if (isOwnerVip()) return true;
+        const q = loadQuotaState();
+        if (q.used >= q.limit) {
+          openQrPaywallModal(true, retryFn);
+          return false;
+        }
+        q.used += 1;
+        saveQuotaState(q);
+        updateQuotaUI();
+        return true;
+      };
+
+      if (btnOpenQuotaModal) {
+        btnOpenQuotaModal.addEventListener('click', () => openQrPaywallModal(false, null));
+      }
+      const btnCloseQrPaywall = document.getElementById('btnCloseQrPaywall');
+      if (btnCloseQrPaywall) btnCloseQrPaywall.addEventListener('click', closeQrPaywallModal);
+      if (qrPaywallModal) {
+        qrPaywallModal.addEventListener('click', (e) => {
+          if (e.target.id === 'modalQrPaywall') closeQrPaywallModal();
+        });
+      }
+
+      if (qrCodeRedeemForm) {
+        qrCodeRedeemForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const code = (qrUnlockCodeInput ? qrUnlockCodeInput.value : '').replace(/\D/g, '').trim();
+          const showErr = (msg) => {
+            if (qrCodeFeedback) {
+              qrCodeFeedback.className = 'text-xs font-extrabold text-rose-600 dark:text-rose-400 pt-0.5';
+              qrCodeFeedback.textContent = msg;
+              qrCodeFeedback.classList.remove('hidden');
+            }
+            if (qrPaywallCard) {
+              qrPaywallCard.classList.remove('gate-shake');
+              void qrPaywallCard.offsetWidth;
+              qrPaywallCard.classList.add('gate-shake');
+            }
+          };
+
+          if (!/^\d{6}$/.test(code)) {
+            showErr('⚠️ Mã mở khóa phải gồm đúng 6 chữ số!');
+            return;
+          }
+          const h = hashUnlockCode(code);
+          if (!VALID_UNLOCK_HASHES.has(h)) {
+            showErr('❌ Mã 6 số không đúng! Kiểm tra lại hoặc quét QR 5.000đ để nhận mã từ Lâm.');
+            return;
+          }
+          const q = loadQuotaState();
+          if (q.redeemed.includes(h)) {
+            showErr('⚠️ Mã này đã được sử dụng trên thiết bị này rồi! Hãy dùng mã 6 số mới.');
+            return;
+          }
+
+          q.limit += PACK_BONUS_EXAMS;
+          q.redeemed.push(h);
+          saveQuotaState(q);
+          updateQuotaUI();
+
+          if (typeof window.confetti === 'function') {
+            try { window.confetti({ particleCount: 55, spread: 70, origin: { y: 0.6 }, zIndex: 9999 }); } catch (_) {}
+          }
+          showToast(`🎉 Kích hoạt thành công! Đã cộng +${PACK_BONUS_EXAMS} đề (tổng hạn mức: ${q.limit} đề).`, 'success');
+
+          const retry = pendingQuotaRetry;
+          closeQrPaywallModal();
+          if (typeof retry === 'function') {
+            // Consume 1 exam for the pending launch and open it immediately!
+            const q2 = loadQuotaState();
+            q2.used += 1;
+            saveQuotaState(q2);
+            updateQuotaUI();
+            retry();
+          }
+        });
+      }
+
+      if (qrPaidNotifyForm) {
+        qrPaidNotifyForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const buyerName = (document.getElementById('qrBuyerName')?.value || '').trim() || 'Khách mua mã';
+          const buyerContact = (document.getElementById('qrBuyerContact')?.value || '').trim();
+          const nowStr = new Date().toLocaleString('vi-VN', { hour12: false });
+          const btnSend = document.getElementById('btnSendPaidNotify');
+          if (btnSend) btnSend.disabled = true;
+
+          fetch(LAM_EMAIL_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              _subject: `💳 [MUA MÃ 6 SỐ · 5.000Đ] ${buyerName} vừa báo chuyển khoản!`,
+              _captcha: 'false',
+              _template: 'table',
+              Nguoi_mua: buyerName,
+              Lien_he_gui_ma: buyerContact,
+              Goi_mua: '5.000đ -> +40 đề (cần gửi 1 mã 6 số)',
+              Thoi_gian: nowStr
+            })
+          }).catch(() => {});
+
+          if (qrPaidFeedback) {
+            qrPaidFeedback.textContent = '✅ Đã báo cho anh Lâm! Lâm kiểm tra giao dịch 5.000đ xong sẽ gửi mã 6 số qua liên hệ của bạn ngay.';
+            qrPaidFeedback.classList.remove('hidden');
+          }
+          showToast('Đã gửi thông báo chuyển khoản 5.000đ cho Lâm!', 'success');
+          setTimeout(() => { if (btnSend) btnSend.disabled = false; }, 4000);
+        });
+      }
+
+      // Sync quota pill on startup & whenever Owner VIP changes
+      updateQuotaUI();
+      const _origUpdateOwnerBadge = updateOwnerBadgeUI;
+      updateOwnerBadgeUI = function() {
+        _origUpdateOwnerBadge();
+        updateQuotaUI();
+      };
+      updateOwnerBadgeUI();
 
       // Desktop & Mobile Nav tabs (ambush with Verification Overlay right when entering an exam!)
       const openExamView = () => {
