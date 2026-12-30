@@ -7512,11 +7512,129 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         } catch (_) {}
       }
 
+      // Bộ lọc 3.000+ tổ hợp từ cấm (chê, nói đểu, viết liền, teencode, leetspeak, chèn dấu chấm/khoảng trắng)
+      const LAM_SHIELD = (() => {
+        const coreInsults = [
+          // Ngoại hình / cơ thể / vệ sinh
+          'xau', 'xau trai', 'xau xi', 'xau dien', 'xau ho', 'xau tinh', 'xau xa', 'xau ma', 'xau quac', 'xau om', 'xau hoac',
+          'den thui', 'den si', 'map', 'map u', 'map dit', 'beo', 'beo phi', 'beo u', 'lun', 'lun tit', 'lun mot mau', 'nam lun',
+          'om nhom', 'gay go', 'coi coc', 'gia chat', 'gia khom', 'hoi', 'hoi ham', 'hoi nach', 'hoi mieng', 'thoi', 'thoi na', 'thoi hoac',
+          'ban', 'ban thiu', 'o ban', 'o de', 'do ban', 'nho nhop', 'di hom', 'quai vat', 'quai thai', 'gom', 'ghom', 'ghom giec',
+          'kinh tom', 'kinh di', 'ghe tom', 'ghe so', 'buon non', 'mac oi', 'non mua', 'tuc mat', 'dau mat', 'gai mat', 'chua te',
+          'dau troc', 'hoi dau', 'rang vau', 'mat hip', 'mui tet', 'chan cong', 'bung bu', 'bung bia', 'lo tai trau',
+          'cu teo', 'cu be', 'cu nho', 'cu ngan', 'chim be', 'chim teo', 'chim nho', 'yeu sinh ly', 'bat luc', 'be de', 'bong lo', 'pê đê', 'pede', 'gay',
+          // Học lực / trí tuệ / năng lực
+          'che', 'che bai', 'ngu', 'ngu ngoc', 'ngu si', 'ngu dan', 'ngu dot', 'ngu nhu bo', 'ngu nhu cho', 'ngu lau', 'ngu vai', 'ngu vl',
+          'dot', 'hoc dot', 'dot nat', 'ngoc', 'ngoc nghech', 'dan', 'dan don', 'ngao', 'ngao ngo', 'ngao da', 'ngao op',
+          'ga', 'ga mo', 'ga con', 'ga que', 'non', 'non choet', 'non not', 'cui', 'cui bap', 'cui mia', 'phe', 'phe vat', 'phe thai',
+          'rac', 'rac ruoi', 'do rac', 'kem', 'kem coi', 'yeu kem', 'te', 'te hai', 'qua te', 'toi te', 'te nan',
+          'do', 'do ec', 'do te', 'do hoi', 'do om', 'tham hoa', 'vo dung', 'vo tich su', 'bat tai', 'vo tai', 'vo nang',
+          'chan', 'chan ngat', 'chan doi', 'nhat', 'nhat nheo', 'nhat toet', 'nham', 'nham nhi', 'xam', 'xam xi', 'xam lon', 'tao lao',
+          'het cuu', 'bo phe', 'mat goc', 'rot', 'rot mon', 'liet', 'diem liet', '0 diem', 'khong diem', 'am diem', 'doi so', 'bet lop', 'bet bang',
+          'an hai', 'pha hoai', 'vo gia tri', 'tam thuong', 'binh thuong', 'thuong thoi', 'cung thuong', 'tam tam', 'thua kem', 'thap kem',
+          // Nói đểu / cà khịa / mỉa mai / miễn cưỡng / nhân cách
+          'xao', 'xao cho', 'xao lon', 'xao ke', 'xao su', 'xao tra', 'xao quyet', 'boc phet', 'no qua', 'no banh xac', 'chem gio', 'ba xao',
+          'ao', 'ao tuong', 'ao ma', 'ao game', 'bot ao', 'tinh lai', 'nam mo', 'mo di', 'mo a', 'trong mo', 'mo tuong', 'hoang tuong',
+          'kieu', 'kieu cang', 'kieu ngao', 'chanh', 'chanh cho', 'tinh tuong', 'ra ve', 'lam mau', 'lam tro', 'song ao', 'ca khia', 'noi deu', 'mia mai', 'da deu',
+          'tuoi gi', 'tuoi tep', 'tuoi tom', 'tu nhan', 'tu khen', 'tu suong', 'tu luyen', 'tu huyen', 'tu cao', 'tu man', 'tu dac',
+          'doi tra', 'gia tao', 'gia doi', 'gia vo', 'thao mai', 'ninh', 'ninh hot', 'ninh bo', 'ep', 'bat ep', 'bi ep', 'ep buoc', 'bat khen',
+          'khen cho co', 'khen dai', 'khen bua', 'khen dieu', 'khen gia', 'noi doi', 'noi lao', 'noi nguoc', 'nguoc lai', 'nguoc doi', 'noi cho vui',
+          'khong that', 'ko that', 'k that', 'hong that', 'sai su that', 'bua', 'xao xao',
+          'tre trau', 'suu nhi', 'vo duyen', 'vo hoc', 'vo van hoa', 'mat day', 'mat net', 'luu manh', 'con do', 'mat nhan cach',
+          'ki bo', 'keo kiet', 'bun xin', 'ich ky', 'tham lam', 'doc ac', 'hen', 'hen ha', 'hen nhat', 'tieu nhan', 'de tien', 'bi oi',
+          'luoi', 'luoi bieng', 'luoi nhac', 'tho lo', 'cuc suc', 'cuc can', 'dien', 'dien khung', 'khung', 'ham', 'ham hap', 'tam than', 'benh hoan', 'bien thai',
+          'dieu ngoa', 'que mua', 'phen', 'lua dao', 'bip', 'bip bom', 'luon leo', 'lat long', 'phan boi', 'gian xao', 'gian lan', 'deu', 'deu gia', 'deu cang',
+          'duoc cai mom', 'chi duoc cai', 'thoi di', 'mac cuoi', 'buon cuoi', 'cuoi ia', 'cuoi chet', 'cuoi bo', 'hai huoc', 'tau hai',
+          'khong khen', 'ko khen', 'k khen', 'eo khen', 'deo khen', 'mien khen', 'nghi khen', 'khong thich', 'ko thich', 'k thich', 'ghet', 'cut', 'chet', 'chui', 'cang',
+          'vut', 'bo di', 'nghi di', 'dep di', 'bien di', 'cut di', 'im di', 'cam mom', 'ngam mom', 'ngam mieng',
+          // Tục / chửi bậy (Bắc - Trung - Nam)
+          'dm', 'dkm', 'dcm', 'dmm', 'deo', 'eo', 'vl', 'vcl', 'vkl', 'cc', 'cl', 'clm', 'cac', 'buoi', 'dit', 'duma', 'dume', 'du ma', 'du me',
+          'con cho', 'cho', 'cho de', 'cho chet', 'con lon', 'con heo', 'con bo', 'con khi', 'con dien', 'thang cho', 'thang ngu', 'thang dien', 'thang khung',
+          'me may', 'ba may', 'bo may', 'cha may', 'ong noi may', 'co noi may', 'cai lon', 'cai cac', 'cuc cut', 'an cut', 'nhu cut', 'nhu lon', 'nhu cac',
+          // Tiếng Anh chê / đểu / chửi
+          'ugly', 'stupid', 'dumb', 'idiot', 'moron', 'fool', 'bad', 'worst', 'terrible', 'awful', 'horrible', 'trash', 'garbage', 'rubbish',
+          'loser', 'noob', 'suck', 'sucks', 'hate', 'fake', 'lie', 'liar', 'cap', 'nope', 'nah', 'mid', 'cringe', 'gross', 'disgusting',
+          'boring', 'lame', 'pathetic', 'worthless', 'useless', 'weak', 'lazy', 'fat', 'short', 'stinky', 'dirty', 'smelly', 'weird', 'freak',
+          'wtf', 'stfu', 'fuck', 'shit', 'bitch', 'asshole', 'bastard', 'dick', 'cock', 'pussy', 'clown', 'joke', 'scam', 'fraud', 'liar'
+        ];
+
+        const targets = ['lam', 'anh lam', 'thang lam', 'thang', 'con', 'may', 'm', 'no', 'ong', 'cu', 'qua', 'sieu', 'cuc', 'hoi', 'vai', 'vl', 'vc', 'do'];
+        const shortRoots = [
+          'xau', 'ngu', 'dot', 'ngoc', 'ga', 'cui', 'phe', 'rac', 'xao', 'ao', 'che', 'hoi', 'thoi', 'beo', 'map',
+          'lun', 'dien', 'khung', 'ham', 'luoi', 'ban', 'te', 'kem', 'yeu', 'chan', 'nhat', 'nham', 'xam', 'deu', 'hen',
+          'gay', 'cho', 'heo', 'lon', 'cut', 'bip', 'que', 'phen', 'cuteo', 'cube', 'cunho', 'chimbe', 'chimteo', 'mom'
+        ];
+        const negPrefixes = ['khong', 'ko', 'k', 'k0', 'hk', 'hok', 'hem', 'hong', 'chang', 'cha', 'eo', 'deo', 'dau co', 'lam gi', 'chua', 'dung', 'bot', 'het', 'mat', 'nghi', 'mien', 'chac khong', 'chac ko'];
+        const praiseRoots = ['dep', 'dep trai', 'xinh', 'gioi', 'hoc gioi', 'thong minh', 'thien tai', 'dinh', 'pro', 'vip', 'xin', 'tuyet', 'ngau', 'cute', 'de thuong', 'tot', 'hay', 'ga lang', 'tinh te', 'soai ca', 'nam than', 'hoan hao', 'xuat sac', 'uy tin', 'chat', 'tai'];
+        const negSuffixes = ['dau', 'gi dau', 'cai gi', 'noi gi', 'cho nao', 'o dau', 'moi la', 'ti nao', 'chut nao', 'cai quan', 'cai dau', 'con khi', 'bang ai', 'noi khong', 'noi ko', 'duoc may', 'lam dau', 'chac', 'trong mo', 'mo di', 'kieu gi'];
+
+        const phraseSet = new Set(coreInsults);
+        const joinedSet = new Set([
+          'cuteo', 'cube', 'cunho', 'cungang', 'chimbe', 'chimteo', 'chimnho', 'yeusinhly', 'batluc',
+          'xautrai', 'xauxi', 'xauqua', 'xauvl', 'xauvc', 'xauvai', 'xautinh', 'xauho', 'denthui', 'mapu', 'beophi', 'luntit',
+          'hoinach', 'hoimieng', 'thoina', 'banthiu', 'dihom', 'quaivat', 'kinhtom', 'ghetom', 'buonnon', 'macoi',
+          'ngungoc', 'ngusi', 'hocdot', 'dotnat', 'dandon', 'ngaongo', 'gamo', 'cuibap', 'phevat', 'racruoi', 'kemcoi',
+          'doec', 'dote', 'dohoi', 'vodung', 'battai', 'nhatnheo', 'nhamnhi', 'xamxi', 'taolao', 'hetcuu', 'matgoc',
+          'xaocho', 'xaolon', 'xaoke', 'bocphet', 'chemgio', 'aotuong', 'botao', 'nammo', 'modi', 'trongmo', 'kieucang',
+          'chanhcho', 'tinhtuong', 'lammau', 'songao', 'cakhia', 'noideu', 'miamai', 'dadeu', 'tuoigi', 'tuoitep', 'tuoitom',
+          'tunhan', 'tukhen', 'tusuong', 'tuluyen', 'tuhuyen', 'doitra', 'giatao', 'giadoi', 'giavo', 'thaomai', 'khenchoco',
+          'khendai', 'khenbua', 'khendieu', 'khengia', 'noidoi', 'noilao', 'noinguoc', 'nguoclai', 'tretrau', 'suunhi',
+          'voduyen', 'vohoc', 'matday', 'luumanh', 'kibo', 'keokiet', 'ichky', 'thamnam', 'docac', 'henha', 'detien',
+          'luoibieng', 'dienkhung', 'tamthan', 'benhhoan', 'bienthai', 'luadao', 'bipbom', 'duoccaimom', 'chiduoccai',
+          'maccuoi', 'buoncuoi', 'cuoiia', 'cuoichet', 'cungthuong', 'binhthuong', 'tamthuong', 'thuongthoi',
+          'thangngu', 'thangcho', 'thangdien', 'condien', 'concho', 'conlon', 'conheo', 'memay', 'bamay', 'bomay', 'chamay',
+          'duma', 'dume', 'cailon', 'caicac', 'cuccut', 'ancut', 'nhucut', 'nhulon', 'nhucac'
+        ]);
+
+        // Sinh tổ hợp (~3.000+ mẫu chê / phủ định / nói đểu cả có dấu cách lẫn viết liền)
+        for (const t of targets) {
+          for (const r of shortRoots) {
+            phraseSet.add(`${t} ${r}`);
+            if (t.length >= 3 || r.length >= 4) joinedSet.add(`${t}${r}`.replace(/\s+/g, ''));
+          }
+        }
+        for (const n of negPrefixes) {
+          for (const p of praiseRoots) {
+            phraseSet.add(`${n} ${p}`);
+            joinedSet.add(`${n}${p}`.replace(/\s+/g, ''));
+          }
+        }
+        for (const p of praiseRoots) {
+          for (const s of negSuffixes) {
+            phraseSet.add(`${p} ${s}`);
+            joinedSet.add(`${p}${s}`.replace(/\s+/g, ''));
+          }
+        }
+
+        // Chuẩn hóa chống lách: giải mã teencode/leetspeak (x4u -> xau, k0 -> ko) & gộp chữ kéo dài (xấuuuu -> xau)
+        function decodeAntiBypass(raw) {
+          let s = normalizeSearchStr(raw || '')
+            .replace(/@/g, 'a')
+            .replace(/\$/g, 's')
+            .replace(/!/g, 'i')
+            .replace(/0/g, 'o')
+            .replace(/1/g, 'i')
+            .replace(/3/g, 'e')
+            .replace(/4/g, 'a')
+            .replace(/5/g, 's')
+            .replace(/7/g, 't')
+            .replace(/(.)\1{2,}/g, '$1')
+            .replace(/[^a-z0-9]+/g, ' ')
+            .trim();
+          return ' ' + s + ' ';
+        }
+
+        return { phraseList: Array.from(phraseSet), joinedList: Array.from(joinedSet), decodeAntiBypass };
+      })();
+
       function detectInsultInMessage(rawText) {
         const trimmed = String(rawText || '').trim();
         if (!trimmed) return false;
-        const norm = ' ' + normalizeSearchStr(trimmed).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
-        const safe = norm
+        const rawNorm = ' ' + normalizeSearchStr(trimmed).replace(/(.)\1{2,}/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+        const decodedNorm = LAM_SHIELD.decodeAntiBypass(trimmed);
+
+        // Chặn trước các thành ngữ khen chứa chữ "không/chê" để không chặn nhầm
+        const protectIdioms = (str) => str
           .replace(/\bkhong co nhung\b/g, ' 10diem ')
           .replace(/\bkhong the che vao dau\b/g, ' xuat sac ')
           .replace(/\bkhong the che\b/g, ' xuat sac ')
@@ -7527,68 +7645,31 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           .replace(/\bkhong doi thu\b/g, ' so 1 ')
           .replace(/\bkhong con gi de noi\b/g, ' tuyet voi ');
 
-        const insultTerms = [
-          // Chê ngoại hình / bản thân
-          'xau', 'xau trai', 'xau xi', 'xau qua', 'xau vc', 'xau vai', 'xau vl', 'xau dien', 'xau ho', 'xau tinh', 'xau xa',
-          'den thui', 'map', 'map u', 'beo', 'beo phi', 'lun', 'lun tit', 'om nhom', 'gia chat', 'hoi', 'hoi ham', 'thoi', 'thoi na',
-          'ban', 'ban thiu', 'o ban', 'o de', 'di hom', 'quai vat', 'gom', 'ghom', 'kinh tom', 'kinh di', 'ghe tom', 'buon non', 'mac oi',
-          // Chê học lực / năng lực
-          'che', 'ngu', 'ngu ngoc', 'ngu si', 'dot', 'hoc dot', 'ngoc', 'dan', 'dan don', 'ngao', 'ngao ngo', 'ga', 'ga mo',
-          'cui', 'cui bap', 'phe', 'phe vat', 'rac', 'rac ruoi', 'kem', 'kem coi', 'yeu kem', 'te', 'te hai', 'qua te', 'toi te',
-          'do', 'do ec', 'do te', 'do hoi', 'tham hoa', 'vo dung', 'vo tich su', 'bat tai', 'chan', 'chan ngat', 'nhat', 'nhat nheo',
-          'nham', 'nham nhi', 'xam', 'xam xi', 'xam lon', 'tao lao', 'het cuu', 'bo phe', 'mat goc', 'rot', 'liet', '0 diem', 'khong diem', 'am diem',
-          // Nói đểu / cà khịa / mỉa mai / miễn cưỡng
-          'xao', 'xao cho', 'xao lon', 'xao ke', 'xao su', 'xao tra', 'boc phet', 'no qua', 'chem gio',
-          'ao', 'ao tuong', 'ao ma', 'ao game', 'bot ao', 'tinh lai', 'nam mo', 'mo di', 'mo a', 'trong mo',
-          'kieu', 'kieu cang', 'chanh', 'chanh cho', 'tinh tuong', 'ra ve', 'lam mau', 'song ao', 'ca khia', 'noi deu', 'mia mai', 'da deu',
-          'tuoi gi', 'tuoi tep', 'tuoi tom', 'tu nhan', 'tu khen', 'tu suong', 'tu luyen', 'tu huyen',
-          'doi tra', 'gia tao', 'gia doi', 'gia vo', 'thao mai', 'ninh', 'ep', 'bat ep', 'bi ep', 'ep buoc', 'bat khen',
-          'khen cho co', 'khen dai', 'khen bua', 'khen dieu', 'khen gia', 'noi doi', 'noi nguoc', 'nguoc lai', 'nguoc doi',
-          'khong that', 'ko that', 'k that', 'hong that', 'hong dep', 'hok dep', 'hem dep', 'k0 dep', '0 dep',
-          'tre trau', 'suu nhi', 'vo duyen', 'vo hoc', 'vo van hoa', 'mat day', 'luu manh', 'ki bo', 'keo kiet', 'ich ky', 'tham lam', 'doc ac',
-          'luoi', 'luoi bieng', 'tho lo', 'dien', 'khung', 'ham', 'tam than', 'benh hoan', 'bien thai', 'dieu ngoa', 'que mua', 'phen', 'lua dao', 'bip', 'bip bom',
-          'tam thuong', 'binh thuong', 'thuong thoi', 'cung thuong', 'tam tam', 'duoc cai mom', 'chi duoc cai', 'thoi di', 'mac cuoi', 'buon cuoi', 'cuoi ia', 'cuoi chet',
-          'khong khen', 'ko khen', 'k khen', 'eo khen', 'deo khen', 'mien khen', 'nghi khen', 'khong thich', 'ko thich', 'k thich', 'ghet', 'cut', 'chet', 'chui',
-          // Tục / chửi bậy
-          'dm', 'dkm', 'dcm', 'dmm', 'deo', 'eo', 'vl', 'vcl', 'vkl', 'cc', 'cl', 'clm', 'cac', 'buoi', 'dit', 'duma', 'dume',
-          'con cho', 'cho', 'con lon', 'con heo', 'me may', 'ba may', 'bo may', 'cha may', 'thang cho', 'thang ngu', 'con dien',
-          // Tiếng Anh chê / đểu
-          'ugly', 'stupid', 'dumb', 'idiot', 'bad', 'worst', 'trash', 'garbage', 'loser', 'noob', 'suck', 'sucks', 'hate',
-          'fake', 'lie', 'liar', 'cap', 'nope', 'nah', 'mid', 'cringe', 'gross', 'boring', 'lame', 'wtf', 'stfu', 'fuck', 'shit', 'bitch'
-        ];
-        for (const bad of insultTerms) {
-          if (safe.includes(` ${bad} `)) return true;
+        const safeRaw = protectIdioms(rawNorm);
+        const safeDec = protectIdioms(decodedNorm);
+
+        // 1. Quét toàn bộ từ & cụm từ cấm (trên cả bản gốc lẫn bản giải mã leetspeak)
+        for (const bad of LAM_SHIELD.phraseList) {
+          const tok = ` ${bad} `;
+          if (safeRaw.includes(tok) || safeDec.includes(tok)) return true;
         }
 
-        // Chặn viết liền không dấu để lách bộ lọc (vd: "lamcuteo", "xautrai", "lamngu", "chimbe"...)
-        const joined = safe.replace(/\s+/g, '');
-        const joinedInsults = [
-          'cuteo', 'cube', 'cunho', 'cungang', 'chimbe', 'chimteo', 'chimnho',
-          'xautrai', 'xauxi', 'xauqua', 'xauvl', 'xauvc', 'xauvai', 'xautinh',
-          'lamxau', 'lamngu', 'lamdot', 'lamngoc', 'lamga', 'lambeo', 'lamlun',
-          'lamhoi', 'lamthoi', 'lamrac', 'lamphe', 'lamcui', 'lamcho', 'lamheo',
-          'lamdien', 'lamkhung', 'lamxao', 'lamche', 'lamgay', 'lammom', 'lamngao',
-          'thangngu', 'thangcho', 'condien', 'concho', 'conlon', 'conheo',
-          'khongdep', 'kodep', 'kdep', 'hongdep', 'hokdep', 'hemdep',
-          'khonggioi', 'kogioi', 'kgioi', 'khongkhen', 'kokhen', 'kkhen',
-          'khenchoco', 'tuluyen', 'aotuong', 'bocphet', 'duoccaimom'
-        ];
-        for (const jbad of joinedInsults) {
-          if (joined.includes(jbad)) return true;
+        // 2. Quét bản viết liền / chèn dấu chấm / chèn khoảng trắng (vd: "lamcuteo", "x.a.u", "c u t e o", "x4utr4i")
+        const joinedRaw = safeRaw.replace(/\s+/g, '');
+        const joinedDec = safeDec.replace(/\s+/g, '');
+        for (const jbad of LAM_SHIELD.joinedList) {
+          if (joinedRaw.includes(jbad) || joinedDec.includes(jbad)) return true;
         }
 
+        // 3. Quét cấu trúc phủ định linh hoạt trước/sau từ khen & câu hỏi đểu
         const praiseWord = '(?:dep|xinh|gioi|thong minh|dinh|pro|vip|xin|tuyet|ngau|cute|de thuong|tot|hay|so 1|nhat|hoan hao|soai ca|nam than|thien tai|chat|xuat sac|dang yeu|uy tin|sieu|tai|ga lang|tinh te)';
-        // 1. Phủ định TRƯỚC từ khen (vd: "không đẹp trai", "chẳng giỏi", "đâu có đẹp", "hổng đẹp", "làm gì đẹp", "chưa chắc giỏi")
-        const negBefore = new RegExp(`\\b(?:khong|ko|k|k0|0|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao|het|mat|bot|hong|hok|hem|nghi|mien)\\s+(?:co\\s+|he\\s+|duoc\\s+|phai\\s+|thay\\s+|gi\\s+|chac\\s+)?${praiseWord}\\b`);
-        if (negBefore.test(safe)) return true;
-
-        // 2. Phủ định / hỏi đểu SAU từ khen (vd: "m có đẹp đâu", "đẹp trai gì đâu", "giỏi chỗ nào", "đẹp mới lạ", "đẹp nỗi gì", "đẹp nổi không", "đẹp cái quần")
+        const negBefore = new RegExp(`\\b(?:khong|ko|k|k0|hk|hok|hem|hong|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao|het|mat|bot|nghi|mien)\\s+(?:co\\s+|he\\s+|duoc\\s+|phai\\s+|thay\\s+|gi\\s+|chac\\s+|ma\\s+)?${praiseWord}\\b`);
         const negAfter = new RegExp(`\\b${praiseWord}(?:\\s+\\S+){0,2}\\s+(?:dau|gi dau|cai gi|noi gi|cho nao|o dau|moi la|ti nao|chut nao|cai quan|cai dau|con khi|bang ai|noi khong|noi ko|duoc may|lam dau|chac)\\b`);
-        if (negAfter.test(safe)) return true;
-
-        // 3. Cấu trúc phủ định ngược tiếng Việt: "có ... đâu", "được ... đâu", "thấy ... đâu", "làm gì có ..."
-        if (/\b(?:co|duoc|thay)\s+\S+(?:\s+\S+){0,3}\s+dau\b/.test(safe)) return true;
-        if (/\blam gi co\b/.test(safe)) return true;
+        for (const s of [safeRaw, safeDec]) {
+          if (negBefore.test(s) || negAfter.test(s)) return true;
+          if (/\b(?:co|duoc|thay)\s+\S+(?:\s+\S+){0,3}\s+dau\b/.test(s)) return true;
+          if (/\blam gi co\b/.test(s)) return true;
+        }
 
         return false;
       }
@@ -7596,7 +7677,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       function hasGenuinePraiseTone(rawText) {
         const trimmed = String(rawText || '').trim();
         if (!trimmed) return true; // Optional when left empty
-        const norm = ' ' + normalizeSearchStr(trimmed).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+        const norm = ' ' + normalizeSearchStr(trimmed).replace(/(.)\1{2,}/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
         const positiveHints = [
           'dep', 'soai ca', 'nam than', 'cuc pham', 'xinh', 'gioi', 'thong minh', 'thien tai',
           'dinh', 'pro', 'vip', 'xin', 'tuyet', 'so 1', 'so mot', 'nhat', 'top 1', 'xuat sac',
