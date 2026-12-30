@@ -1120,7 +1120,7 @@
     <div id="lamVerifyCard" class="bg-white dark:bg-slate-900 w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl border border-indigo-200/80 dark:border-slate-700 animate-fade my-auto">
       <!-- Header -->
       <div class="bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-5 py-5 text-white text-center space-y-1.5">
-        <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-[11px] font-extrabold tracking-wide border border-white/25">
+        <div id="lamVerifyBadgeSecret" class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-[11px] font-extrabold tracking-wide border border-white/25 select-none">
           <span>🛡️</span>
           <span>BƯỚC XÁC THỰC BẮT BUỘC</span>
         </div>
@@ -7329,6 +7329,24 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         if (!verifyOverlay) return;
         verifyOverlay.classList.add('hidden');
         document.body.style.overflow = '';
+      }
+
+      // Secret 3-tap on lock screen badge ("BƯỚC XÁC THỰC BẮT BUỘC") to activate Owner VIP immediately!
+      let lockBadgeTaps = 0;
+      let lockBadgeTimer = null;
+      const lockBadgeEl = document.getElementById('lamVerifyBadgeSecret');
+      if (lockBadgeEl) {
+        lockBadgeEl.addEventListener('click', () => {
+          lockBadgeTaps++;
+          clearTimeout(lockBadgeTimer);
+          if (lockBadgeTaps >= 3) {
+            lockBadgeTaps = 0;
+            setOwnerVip(true, false);
+            closeVerifyOverlay();
+          } else {
+            lockBadgeTimer = setTimeout(() => { lockBadgeTaps = 0; }, 1800);
+          }
+        });
       }
 
       // Secret 5-tap on version badge to toggle Owner VIP ON/OFF
