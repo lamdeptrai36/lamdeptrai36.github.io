@@ -1,0 +1,732 @@
+ĐỀ CƯƠNG ÔN TẬP CUỐI HỌC KỲ I - MÔN TOÁN LỚP 11 (CÓ ĐÁP ÁN CHI TIẾT)
+Trường THPT Số 2 Trần Cao Vân - Năm học 2026 - 2027
+========================================================================
+
+PHẦN I. TRẮC NGHIỆM NHIỀU LỰA CHỌN (CÂU 1 - 60)
+
+Câu 1: Đổi số đo góc $108^\circ$ sang đơn vị radian ta được kết quả là:
+  A. $\frac{5\pi}{3}$.
+  *B. $\frac{3\pi}{5}$.
+  C. $\frac{2\pi}{5}$.
+  D. $\frac{3\pi}{10}$.
+  => Đáp án: B | Bước 1: Ta có $108^\circ = 108 \cdot \frac{\pi}{180} = \frac{3\pi}{5}$ (rút gọn cả tử và mẫu cho $36$).
+
+Câu 2: Đổi số đo của góc lượng giác $\alpha = \frac{5\pi}{6}$ sang đơn vị độ ta được:
+  A. $120^\circ$.
+  B. $210^\circ$.
+  *C. $150^\circ$.
+  D. $135^\circ$.
+  => Đáp án: C | Bước 1: $\frac{5\pi}{6} = \frac{5 \cdot 180^\circ}{6} = 5 \cdot 30^\circ = 150^\circ$.
+
+Câu 3: Cho góc lượng giác $\alpha$ có số đo bằng $\frac{3\pi}{4}$. Điểm biểu diễn của góc $\alpha$ trên đường tròn lượng giác thuộc góc phần tư thứ mấy?
+  *A. Thứ II.
+  B. Thứ I.
+  C. Thứ III.
+  D. Thứ IV.
+  => Đáp án: A | Bước 1: Vì $\frac{\pi}{2} < \frac{3\pi}{4} < \pi$ (tức $90^\circ < 135^\circ < 180^\circ$) nên điểm biểu diễn thuộc góc phần tư thứ II.
+
+Câu 4: Cho ba tia chung gốc $Ou, Ov, Ow$. Khẳng định nào sau đây diễn tả đúng hệ thức Chasles cho các góc lượng giác?
+  A. $(Ou, Ov) + (Ov, Ow) = (Ou, Ow)$.
+  B. $(Ou, Ov) - (Ov, Ow) = (Ou, Ow) + k2\pi\ (k \in \mathbb{Z})$.
+  C. $(Ou, Ow) + (Ov, Ow) = (Ou, Ov) + k2\pi\ (k \in \mathbb{Z})$.
+  *D. $(Ou, Ov) + (Ov, Ow) = (Ou, Ow) + k2\pi\ (k \in \mathbb{Z})$.
+  => Đáp án: D | Bước 1: Theo hệ thức Chasles: với ba tia $Ou, Ov, Ow$ bất kì, ta luôn có $(Ou, Ov) + (Ov, Ow) = (Ou, Ow) + k2\pi\ (k \in \mathbb{Z})$.
+
+Câu 5: Cho góc lượng giác $\alpha$ thỏa mãn $\frac{\pi}{2} < \alpha < \pi$. Khẳng định nào sau đây là khẳng định đúng?
+  A. $\cos\alpha > 0$.
+  *B. $\sin\alpha > 0$.
+  C. $\tan\alpha > 0$.
+  D. $\cot\alpha > 0$.
+  => Đáp án: B | Bước 1: Vì $\frac{\pi}{2} < \alpha < \pi$ nên điểm biểu diễn thuộc góc phần tư thứ II. Bước 2: Do đó $\sin\alpha > 0$, $\cos\alpha < 0$, $\tan\alpha < 0$, $\cot\alpha < 0$.
+
+Câu 6: Khẳng định nào sau đây là khẳng định đúng về công thức cộng của hàm cosin?
+  A. $\cos(a - b) = \cos a\cos b - \sin a\sin b$.
+  B. $\cos(a - b) = \sin a\cos b + \cos a\sin b$.
+  *C. $\cos(a - b) = \cos a\cos b + \sin a\sin b$.
+  D. $\cos(a - b) = \sin a\cos b - \cos a\sin b$.
+  => Đáp án: C | Bước 1: Công thức cộng của hàm cosin là $\cos(a - b) = \cos a\cos b + \sin a\sin b$.
+
+Câu 7: Với mọi góc lượng giác $a$ và $b$, khẳng định nào sau đây là đúng?
+  A. $\sin(a + b) = \sin a\sin b + \cos a\cos b$.
+  B. $\sin(a + b) = \sin a\cos b - \cos a\sin b$.
+  C. $\sin(a + b) = \cos a\cos b - \sin a\sin b$.
+  *D. $\sin(a + b) = \sin a\cos b + \cos a\sin b$.
+  => Đáp án: D | Bước 1: Công thức cộng của hàm sin: $\sin(a + b) = \sin a\cos b + \cos a\sin b$.
+
+Câu 8: Khẳng định nào sau đây là đúng về công thức nhân đôi của hàm cosin?
+  A. $\cos 2a = 2\sin^2 a - 1$.
+  *B. $\cos 2a = 1 - 2\sin^2 a$.
+  C. $\cos 2a = \cos^2 a + \sin^2 a$.
+  D. $\cos 2a = 2\cos a$.
+  => Đáp án: B | Bước 1: $\cos 2a = \cos^2 a - \sin^2 a = (1 - \sin^2 a) - \sin^2 a = 1 - 2\sin^2 a$.
+
+Câu 9: Với mọi góc lượng giác $a$, khẳng định nào sau đây là đúng về công thức nhân đôi của hàm sin?
+  *A. $\sin 2a = 2\sin a\cos a$.
+  B. $\sin 2a = \sin a\cos a$.
+  C. $\sin 2a = 2\sin a$.
+  D. $\sin 2a = \cos^2 a - \sin^2 a$.
+  => Đáp án: A | Bước 1: Ta có $\sin 2a = 2\sin a\cos a$.
+
+Câu 10: Khẳng định nào sau đây là đúng về công thức biến đổi tích thành tổng?
+  A. $\cos a\cos b = \frac{1}{2}[\cos(a - b) - \cos(a + b)]$.
+  B. $\sin a\sin b = \frac{1}{2}[\cos(a - b) + \cos(a + b)]$.
+  *C. $\cos a\cos b = \frac{1}{2}[\cos(a - b) + \cos(a + b)]$.
+  D. $\sin a\cos b = \frac{1}{2}[\cos(a + b) + \cos(a - b)]$.
+  => Đáp án: C | Bước 1: $\cos(a - b) + \cos(a + b) = 2\cos a\cos b \Rightarrow \cos a\cos b = \frac{1}{2}[\cos(a - b) + \cos(a + b)]$.
+
+Câu 11: Trong các hàm số lượng giác sau đây, hàm số nào là một hàm số chẵn?
+  A. $y = \sin x$.
+  B. $y = \tan x$.
+  C. $y = \cot x$.
+  *D. $y = \cos x$.
+  => Đáp án: D | Bước 1: Kiểm tra $\cos(-x) = \cos x$ với mọi $x \in \mathbb{R}$, nên $y = \cos x$ là hàm số chẵn. Bước 2: Ba hàm $\sin x, \tan x, \cot x$ đều là hàm số lẻ.
+
+Câu 12: Trong các hàm số sau đây, hàm số nào là một hàm số lẻ?
+  *A. $y = \sin x$.
+  B. $y = \cos x$.
+  C. $y = \cos 2x$.
+  D. $y = \cos^2 x$.
+  => Đáp án: A | Bước 1: Với $f(x) = \sin x$, ta có $f(-x) = \sin(-x) = -\sin x = -f(x)$ nên đây là hàm số lẻ. Bước 2: Các hàm $\cos x, \cos 2x, \cos^2 x$ đều là hàm số chẵn.
+
+Câu 13: Chu kỳ tuần hoàn cơ bản của hàm số $y = \sin x$ là:
+  A. $\pi$.
+  B. $\frac{\pi}{2}$.
+  *C. $2\pi$.
+  D. $4\pi$.
+  => Đáp án: C | Bước 1: Hàm số $y = \sin x$ tuần hoàn với chu kì cơ bản $T = 2\pi$.
+
+Câu 14: Chu kỳ tuần hoàn của hàm số $y = \tan x$ là:
+  A. $2\pi$.
+  *B. $\pi$.
+  C. $\frac{\pi}{2}$.
+  D. $3\pi$.
+  => Đáp án: B | Bước 1: Hàm số $y = \tan x$ tuần hoàn với chu kì $T = \pi$.
+
+Câu 15: Tập xác định của hàm số $y = \tan x$ là:
+  A. $D = \mathbb{R} \setminus \{k\pi, k \in \mathbb{Z}\}$.
+  B. $D = \mathbb{R}$.
+  C. $D = \mathbb{R} \setminus \left\{\frac{\pi}{2} + k2\pi, k \in \mathbb{Z}\right\}$.
+  *D. $D = \mathbb{R} \setminus \left\{\frac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$.
+  => Đáp án: D | Bước 1: Điều kiện xác định: $\cos x \neq 0 \Leftrightarrow x \neq \frac{\pi}{2} + k\pi\ (k \in \mathbb{Z})$. Bước 2: Vậy $D = \mathbb{R} \setminus \left\{\frac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$.
+
+Câu 16: Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 4$. Giá trị của số hạng thứ hai $u_2$ bằng:
+  *A. $7$.
+  B. $12$.
+  C. $-1$.
+  D. $1$.
+  => Đáp án: A | Bước 1: $u_2 = u_1 + d = 3 + 4 = 7$.
+
+Câu 17: Trong các dãy số sau đây, dãy số nào là một dãy số tăng?
+  A. $u_n = \frac{1}{n}$.
+  *B. $u_n = 2n + 1$.
+  C. $u_n = (-1)^n$.
+  D. $u_n = 5 - 3n$.
+  => Đáp án: B | Bước 1: Xét $u_n = 2n + 1$: $u_{n+1} - u_n = [2(n+1) + 1] - (2n + 1) = 2 > 0$, nên đây là dãy số tăng. Bước 2: $\frac{1}{n}$ và $5 - 3n$ là dãy giảm; $(-1)^n$ là dãy đan dấu (không tăng không giảm).
+
+Câu 18: Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1$ và công sai $d$. Khẳng định nào sau đây là khẳng định đúng về số hạng tổng quát $u_n\ (n \ge 2)$?
+  A. $u_n = u_1 + nd$.
+  B. $u_n = u_1 \cdot d^{n-1}$.
+  C. $u_n = u_1 - (n - 1)d$.
+  *D. $u_n = u_1 + (n - 1)d$.
+  => Đáp án: D | Bước 1: Theo định lí về số hạng tổng quát của cấp số cộng: $u_n = u_1 + (n - 1)d$.
+
+Câu 19: Cho cấp số cộng $(u_n)$ có số hạng tổng quát $u_n = 5 - 2n$. Công sai $d$ của cấp số cộng bằng:
+  A. $2$.
+  B. $5$.
+  *C. $-2$.
+  D. $3$.
+  => Đáp án: C | Bước 1: $d = u_{n+1} - u_n = [5 - 2(n+1)] - (5 - 2n) = -2$.
+
+Câu 20: Cho cấp số cộng $(u_n)$ thỏa mãn $u_1 = -2$ và $u_2 = 4$. Công sai $d$ của cấp số cộng bằng:
+  *A. $6$.
+  B. $2$.
+  C. $-6$.
+  D. $-2$.
+  => Đáp án: A | Bước 1: $d = u_2 - u_1 = 4 - (-2) = 6$.
+
+Câu 21: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là trung điểm của đoạn thẳng $SA$. Khẳng định nào sau đây là đúng?
+  A. $OM \parallel (SAB)$.
+  B. $OM \parallel (SAD)$.
+  *C. $OM \parallel (SCD)$.
+  D. $OM \parallel (ABCD)$.
+  => Đáp án: C | Bước 1: Vì $O$ là trung điểm $AC$ và $M$ là trung điểm $SA$ nên $OM$ là đường trung bình của $\Delta SAC \Rightarrow OM \parallel SC$. Bước 2: Ta có $SC \subset (SCD)$ và $OM \not\subset (SCD) \Rightarrow OM \parallel (SCD)$.
+
+Câu 22: Cho tứ diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $AB$ và $AC$. Khẳng định nào sau đây là đúng?
+  A. $MN \parallel (ABC)$.
+  B. $MN \parallel (ACD)$.
+  C. $MN \parallel (ABD)$.
+  *D. $MN \parallel (BCD)$.
+  => Đáp án: D | Bước 1: Trong $\Delta ABC$, $M, N$ là trung điểm $AB, AC \Rightarrow MN \parallel BC$. Bước 2: Vì $BC \subset (BCD)$ và $MN \not\subset (BCD)$ nên $MN \parallel (BCD)$.
+
+Câu 23: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Khẳng định nào sau đây là đúng?
+  *A. $AB \parallel (SCD)$.
+  B. $AB \parallel (SAD)$.
+  C. $AB \parallel (SBC)$.
+  D. $AB \parallel (SAB)$.
+  => Đáp án: A | Bước 1: Vì $ABCD$ là hình bình hành nên $AB \parallel CD$. Bước 2: Mà $CD \subset (SCD)$ và $AB \not\subset (SCD)$ nên $AB \parallel (SCD)$.
+
+Câu 24: Cho hình lăng trụ tam giác $ABC.A'B'C'$. Đường thẳng $A'B'$ song song với mặt phẳng nào sau đây?
+  A. $(ACC'A')$.
+  B. $(BCC'B')$.
+  *C. $(ABC)$.
+  D. $(ABB'A')$.
+  => Đáp án: C | Bước 1: Ta có $A'B' \parallel AB$, mà $AB \subset (ABC)$ và $A'B' \not\subset (ABC)$. Bước 2: Suy ra $A'B' \parallel (ABC)$.
+
+Câu 25: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB \parallel CD$). Gọi $d$ là đường thẳng qua $S$ và song song với $AB$. Khẳng định nào sau đây là đúng?
+  A. $d \subset (ABCD)$.
+  *B. $d \parallel (ABCD)$.
+  C. $d$ cắt $(ABCD)$.
+  D. $d \perp (ABCD)$.
+  => Đáp án: B | Bước 1: Vì $S \notin (ABCD)$ nên $d \not\subset (ABCD)$. Bước 2: Mặt khác $d \parallel AB$ và $AB \subset (ABCD) \Rightarrow d \parallel (ABCD)$.
+
+Câu 26: Cho đường thẳng $d$ song song với mặt phẳng $(\alpha)$. Nếu mặt phẳng $(\beta)$ chứa $d$ và cắt $(\alpha)$ theo giao tuyến $d'$ thì khẳng định nào sau đây luôn đúng?
+  A. $d'$ cắt $d$.
+  B. $d'$ chéo $d$.
+  *C. $d' \parallel d$.
+  D. $d' \equiv d$.
+  => Đáp án: C | Bước 1: Vì $d \parallel (\alpha)$, $(\beta) \supset d$ và $(\alpha) \cap (\beta) = d'$ nên $d' \parallel d$.
+
+Câu 27: Khẳng định nào sau đây nêu đúng điều kiện để đường thẳng $d$ song song với mặt phẳng $(\alpha)$?
+  *A. $d \not\subset (\alpha)$ và $d \parallel a$ với $a \subset (\alpha)$.
+  B. $d \parallel a$ với $a \subset (\alpha)$.
+  C. $d$ không có điểm chung với đường thẳng $a \subset (\alpha)$.
+  D. $d$ vuông góc với mặt phẳng $(\alpha)$.
+  => Đáp án: A | Bước 1: Theo dấu hiệu nhận biết đường thẳng song song với mặt phẳng: nếu $d \not\subset (\alpha)$ và $d \parallel a$ với $a \subset (\alpha)$ thì $d \parallel (\alpha)$.
+
+Câu 28: Cho hai đường thẳng phân biệt $a$ và $b$ cùng song song với mặt phẳng $(\alpha)$. Khẳng định nào sau đây là khẳng định đúng?
+  A. $a$ và $b$ luôn luôn song song với nhau.
+  *B. $a$ và $b$ có thể song song, cắt nhau hoặc chéo nhau.
+  C. $a$ và $b$ luôn luôn cắt nhau.
+  D. $a$ và $b$ luôn luôn chéo nhau.
+  => Đáp án: B | Bước 1: Hai đường thẳng phân biệt cùng song song với một mặt phẳng $(\alpha)$ có thể xảy ra cả 3 vị trí tương đối: song song, cắt nhau hoặc chéo nhau.
+
+Câu 29: Cho đường thẳng $a$ song song với đường thẳng $b$, đường thẳng $b$ nằm trong mặt phẳng $(P)$ và $a$ không nằm trong $(P)$. Khẳng định nào sau đây đúng?
+  A. $a$ cắt $(P)$.
+  B. $a \subset (P)$.
+  C. $a$ chéo $(P)$.
+  *D. $a \parallel (P)$.
+  => Đáp án: D | Bước 1: Vì $a \not\subset (P)$, $b \subset (P)$ và $a \parallel b$ nên $a \parallel (P)$.
+
+Câu 30: Nếu hai mặt phẳng phân biệt lần lượt chứa hai đường thẳng song song thì giao tuyến của chúng (nếu có) sẽ:
+  A. Vuông góc với hai đường thẳng đó.
+  B. Cắt hai đường thẳng đó.
+  *C. Song song với hai đường thẳng đó (hoặc trùng với một trong hai).
+  D. Chéo nhau với hai đường thẳng đó.
+  => Đáp án: C | Bước 1: Theo định lí về giao tuyến của hai mặt phẳng chứa hai đường thẳng song song: giao tuyến (nếu có) sẽ song song với hai đường thẳng đó hoặc trùng với một trong hai đường thẳng đó.
+
+Câu 31: Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 2$ và công bội $q = 3$. Giá trị của số hạng $u_3$ bằng:
+  A. $54$.
+  B. $12$.
+  C. $8$.
+  *D. $18$.
+  => Đáp án: D | Bước 1: $u_3 = u_1 \cdot q^2 = 2 \cdot 3^2 = 2 \cdot 9 = 18$.
+
+Câu 32: Trong các dãy số cho bởi công thức số hạng tổng quát sau đây, dãy số nào là một cấp số nhân?
+  A. $u_n = 3n + 2$.
+  *B. $u_n = 3 \cdot 2^n$.
+  C. $u_n = n^2$.
+  D. $u_n = \frac{1}{n}$.
+  => Đáp án: B | Bước 1: Với $u_n = 3 \cdot 2^n$, ta có $\frac{u_{n+1}}{u_n} = \frac{3 \cdot 2^{n+1}}{3 \cdot 2^n} = 2$ (không đổi), nên là cấp số nhân với $q = 2$.
+
+Câu 33: Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1$ và công bội $q$. Công thức số hạng tổng quát $u_n\ (n \ge 2)$ là:
+  A. $u_n = u_1 \cdot q^n$.
+  B. $u_n = u_1 + (n - 1)q$.
+  *C. $u_n = u_1 \cdot q^{n-1}$.
+  D. $u_n = u_1 \cdot n \cdot q$.
+  => Đáp án: C | Bước 1: Số hạng tổng quát của cấp số nhân là $u_n = u_1 \cdot q^{n-1}$ với $n \ge 2$.
+
+Câu 34: Cho cấp số nhân $(u_n)$ có $u_1 = -3$ và $u_2 = 6$. Công bội $q$ của cấp số nhân bằng:
+  *A. $-2$.
+  B. $2$.
+  C. $9$.
+  D. $-18$.
+  => Đáp án: A | Bước 1: $q = \frac{u_2}{u_1} = \frac{6}{-3} = -2$.
+
+Câu 35: Cho cấp số nhân $(u_n)$ có $u_1 = 4$ và công bội $q = \frac{1}{2}$. Giá trị của số hạng $u_4$ bằng:
+  A. $1$.
+  B. $2$.
+  C. $\frac{1}{4}$.
+  *D. $\frac{1}{2}$.
+  => Đáp án: D | Bước 1: $u_4 = u_1 \cdot q^3 = 4 \cdot \left(\frac{1}{2}\right)^3 = 4 \cdot \frac{1}{8} = \frac{1}{2}$.
+
+Câu 36: Một mẫu số liệu ghép nhóm có một nhóm là $[3; 5)$. Giá trị đại diện của nhóm này là:
+  *A. $4$.
+  B. $3$.
+  C. $5$.
+  D. $8$.
+  => Đáp án: A | Bước 1: Giá trị đại diện là $\frac{3 + 5}{2} = 4$.
+
+Câu 37: Độ dài của nhóm $[20; 30)$ trong mẫu số liệu ghép nhóm bằng:
+  A. $20$.
+  B. $30$.
+  *C. $10$.
+  D. $25$.
+  => Đáp án: C | Bước 1: Độ dài nhóm $[20; 30)$ bằng $30 - 20 = 10$.
+
+Câu 38: Trong mẫu số liệu ghép nhóm, cỡ mẫu $n$ được xác định bằng:
+  A. Số lượng các nhóm số liệu.
+  B. Hiệu giữa giá trị lớn nhất và giá trị nhỏ nhất.
+  C. Trung bình cộng của các giá trị đại diện.
+  *D. Tổng các tần số của tất cả các nhóm.
+  => Đáp án: D | Bước 1: Cỡ mẫu $n$ của mẫu số liệu ghép nhóm bằng tổng các tần số của tất cả các nhóm.
+
+Câu 39: Trong mẫu số liệu ghép nhóm, nhóm chứa mốt là:
+  A. Nhóm có giá trị đại diện lớn nhất.
+  *B. Nhóm có tần số lớn nhất.
+  C. Nhóm nằm ở chính giữa mẫu số liệu.
+  D. Nhóm có độ dài lớn nhất.
+  => Đáp án: B | Bước 1: Nhóm chứa mốt là nhóm có tần số lớn nhất.
+
+Câu 40: Cho bảng tần số ghép nhóm sau: [[TABLE: Nhóm | [0; 10) | [10; 20) | [20; 30) ;; Tần số | 3 | 7 | 10]] Cỡ mẫu $n$ của mẫu số liệu ghép nhóm trên bằng:
+  *A. $20$.
+  B. $30$.
+  C. $3$.
+  D. $10$.
+  => Đáp án: A | Bước 1: Cỡ mẫu $n = 3 + 7 + 10 = 20$.
+
+Câu 41: Cho hình hộp chữ nhật $ABCD.A'B'C'D'$. Cặp mặt phẳng nào sau đây là hai mặt phẳng song song với nhau?
+  A. $(ABB'A') \parallel (A'B'C'D')$.
+  *B. $(ABCD) \parallel (A'B'C'D')$.
+  C. $(ABCD) \parallel (ADD'A')$.
+  D. $(BCC'B') \parallel (ABCD)$.
+  => Đáp án: B | Bước 1: Trong hình hộp chữ nhật $ABCD.A'B'C'D'$, hai mặt đáy $(ABCD)$ và $(A'B'C'D')$ song song với nhau.
+
+Câu 42: Khẳng định nào sau đây là khẳng định đúng về điều kiện để hai mặt phẳng song song?
+  *A. Nếu mặt phẳng $(P)$ chứa hai đường thẳng cắt nhau cùng song song với mặt phẳng $(Q)$ thì $(P) \parallel (Q)$.
+  B. Nếu mặt phẳng $(P)$ chứa hai đường thẳng song song với $(Q)$ thì $(P) \parallel (Q)$.
+  C. Nếu mặt phẳng $(P)$ chứa một đường thẳng song song với $(Q)$ thì $(P) \parallel (Q)$.
+  D. Nếu $(P)$ và $(Q)$ cùng song song với một đường thẳng thì $(P) \parallel (Q)$.
+  => Đáp án: A | Bước 1: Theo dấu hiệu nhận biết hai mặt phẳng song song: nếu $(P)$ chứa hai đường thẳng cắt nhau $a, b$ cùng song song với $(Q)$ thì $(P) \parallel (Q)$.
+
+Câu 43: Cho hình lăng trụ tam giác $ABC.A'B'C'$. Cặp mặt phẳng nào sau đây song song với nhau?
+  A. $(ABB'A') \parallel (ACC'A')$.
+  B. $(ABC) \parallel (BCC'B')$.
+  *C. $(ABC) \parallel (A'B'C')$.
+  D. $(A'B'C') \parallel (ABB'A')$.
+  => Đáp án: C | Bước 1: Theo định nghĩa hình lăng trụ, hai đáy $(ABC)$ và $(A'B'C')$ nằm trên hai mặt phẳng song song.
+
+Câu 44: Cho hai mặt phẳng song song $(P)$ và $(Q)$. Nếu mặt phẳng $(R)$ cắt $(P)$ theo giao tuyến $a$ và cắt $(Q)$ theo giao tuyến $b$ thì:
+  A. $a$ cắt $b$.
+  B. $a$ chéo $b$.
+  C. $a \equiv b$.
+  *D. $a \parallel b$.
+  => Đáp án: D | Bước 1: Hai mặt phẳng song song $(P) \parallel (Q)$ bị mặt phẳng $(R)$ cắt theo hai giao tuyến $a, b$ thì $a \parallel b$.
+
+Câu 45: Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(AA'D'D)$ song song với mặt phẳng nào sau đây?
+  A. $(ABCD)$.
+  B. $(A'B'C'D')$.
+  *C. $(BB'C'C)$.
+  D. $(AA'B'B)$.
+  => Đáp án: C | Bước 1: Trong hình hộp $ABCD.A'B'C'D'$, hai mặt bên đối diện $(AA'D'D)$ và $(BB'C'C)$ song song với nhau.
+
+Câu 46: Khẳng định nào sau đây là khẳng định đúng về giới hạn của dãy số?
+  A. $\lim n = 0$.
+  B. $\lim 2^n = 0$.
+  *C. $\lim \frac{1}{n^2} = 0$.
+  D. $\lim \left(-\frac{4}{3}\right)^n = 0$.
+  => Đáp án: C | Bước 1: Ta có $\lim \frac{1}{n^2} = 0$ là khẳng định đúng. Bước 2: $\lim n = +\infty$, $\lim 2^n = +\infty$, và $\left|-\frac{4}{3}\right| > 1$ nên không tiến tới $0$.
+
+Câu 47: Cho số thực $q$ thỏa mãn $|q| < 1$. Giới hạn $\lim q^n$ bằng:
+  A. $1$.
+  *B. $0$.
+  C. $+\infty$.
+  D. Không tồn tại.
+  => Đáp án: B | Bước 1: Nếu $|q| < 1$ thì $\lim q^n = 0$.
+
+Câu 48: Với $c$ là một hằng số thực, giá trị của $\lim c$ bằng:
+  A. $0$.
+  B. $+\infty$.
+  C. $1$.
+  *D. $c$.
+  => Đáp án: D | Bước 1: $\lim c = c$ với mọi hằng số thực $c$.
+
+Câu 49: Giá trị của giới hạn $\lim \frac{5}{n}$ bằng:
+  *A. $0$.
+  B. $5$.
+  C. $+\infty$.
+  D. $1$.
+  => Đáp án: A | Bước 1: $\lim \frac{5}{n} = 5 \cdot \lim \frac{1}{n} = 5 \cdot 0 = 0$.
+
+Câu 50: Trong các dãy số sau đây, dãy số nào có giới hạn bằng $0$?
+  A. $u_n = (1,2)^n$.
+  *B. $u_n = (0,8)^n$.
+  C. $u_n = (-2)^n$.
+  D. $u_n = 3^n$.
+  => Đáp án: B | Bước 1: Vì $|0,8| < 1$ nên $\lim (0,8)^n = 0$. Ba dãy còn lại đều có $|q| > 1$.
+
+Câu 51: Giá trị của giới hạn $\lim_{x \to 2} (3x^2 - 4x + 1)$ bằng:
+  A. $21$.
+  B. $1$.
+  C. $9$.
+  *D. $5$.
+  => Đáp án: D | Bước 1: $\lim_{x \to 2} (3x^2 - 4x + 1) = 3 \cdot 2^2 - 4 \cdot 2 + 1 = 12 - 8 + 1 = 5$.
+
+Câu 52: Giá trị của giới hạn $\lim_{x \to -1} (x^3 - 2x + 3)$ bằng:
+  A. $2$.
+  B. $0$.
+  *C. $4$.
+  D. $6$.
+  => Đáp án: C | Bước 1: $\lim_{x \to -1} (x^3 - 2x + 3) = (-1)^3 - 2(-1) + 3 = -1 + 2 + 3 = 4$.
+
+Câu 53: Giá trị của giới hạn $\lim_{x \to 3} \frac{2x + 1}{x - 1}$ bằng:
+  *A. $\frac{7}{2}$.
+  B. $2$.
+  C. $7$.
+  D. $3$.
+  => Đáp án: A | Bước 1: $\lim_{x \to 3} \frac{2x + 1}{x - 1} = \frac{2 \cdot 3 + 1}{3 - 1} = \frac{7}{2}$.
+
+Câu 54: Giá trị của giới hạn $\lim_{x \to 0} (5x + 7)$ bằng:
+  A. $0$.
+  *B. $7$.
+  C. $12$.
+  D. $5$.
+  => Đáp án: B | Bước 1: $\lim_{x \to 0} (5x + 7) = 5 \cdot 0 + 7 = 7$.
+
+Câu 55: Giá trị của giới hạn $\lim_{x \to 1} \sqrt{3x + 1}$ bằng:
+  *A. $2$.
+  B. $4$.
+  C. $\sqrt{3}$.
+  D. $1$.
+  => Đáp án: A | Bước 1: $\lim_{x \to 1} \sqrt{3x + 1} = \sqrt{3 \cdot 1 + 1} = \sqrt{4} = 2$.
+
+Câu 56: Cho $\lim_{x \to x_0} f(x) = 6$ và $\lim_{x \to x_0} g(x) = 2$. Giá trị của $\lim_{x \to x_0} [f(x) - g(x)]$ bằng:
+  *A. $4$.
+  B. $8$.
+  C. $12$.
+  D. $3$.
+  => Đáp án: A | Bước 1: $\lim_{x \to x_0} [f(x) - g(x)] = 6 - 2 = 4$.
+
+Câu 57: Cho $\lim_{x \to x_0} f(x) = 3$ và $\lim_{x \to x_0} g(x) = 5$. Giá trị của $\lim_{x \to x_0} [f(x) \cdot g(x)]$ bằng:
+  A. $8$.
+  B. $-2$.
+  C. $\frac{3}{5}$.
+  *D. $15$.
+  => Đáp án: D | Bước 1: $\lim_{x \to x_0} [f(x) \cdot g(x)] = 3 \cdot 5 = 15$.
+
+Câu 58: Cho hàm số $y = f(x)$. Điều kiện cần và đủ để $\lim_{x \to x_0} f(x) = L$ là:
+  A. $\lim_{x \to x_0^+} f(x) = L$.
+  *B. $\lim_{x \to x_0^+} f(x) = \lim_{x \to x_0^-} f(x) = L$.
+  C. $\lim_{x \to x_0^-} f(x) = L$.
+  D. $\lim_{x \to x_0^+} f(x)$ và $\lim_{x \to x_0^-} f(x)$ cùng tồn tại.
+  => Đáp án: B | Bước 1: $\lim_{x \to x_0} f(x) = L \Leftrightarrow \lim_{x \to x_0^+} f(x) = \lim_{x \to x_0^-} f(x) = L$.
+
+Câu 59: Giá trị của giới hạn $\lim_{x \to 2^+} \frac{1}{x - 2}$ bằng:
+  A. $-\infty$.
+  B. $0$.
+  *C. $+\infty$.
+  D. $1$.
+  => Đáp án: C | Bước 1: Khi $x \to 2^+$ ta có tử số $1 > 0$, mẫu số $x - 2 \to 0$ và $x - 2 > 0$. Bước 2: Suy ra $\lim_{x \to 2^+} \frac{1}{x - 2} = +\infty$.
+
+Câu 60: Cho $\lim_{x \to x_0} f(x) = 8$ và $\lim_{x \to x_0} g(x) = 2$. Giá trị của $\lim_{x \to x_0} \frac{f(x)}{g(x)}$ bằng:
+  A. $6$.
+  B. $16$.
+  C. $10$.
+  *D. $4$.
+  => Đáp án: D | Bước 1: $\lim_{x \to x_0} \frac{f(x)}{g(x)} = \frac{8}{2} = 4$.
+
+
+========================================================================
+PHẦN II. TRẮC NGHIỆM ĐÚNG - SAI (CÂU 61 - 70)
+
+Câu 61: Một trạm quan trắc ghi nhận thời gian sử dụng điện thoại mỗi ngày (phút) của $40$ học sinh thu được bảng ghép nhóm sau: [[TABLE: Thời gian (phút) | [0; 30) | [30; 60) | [60; 90) | [90; 120) | [120; 150) ;; Số học sinh | 4 | 8 | 14 | 10 | 4]] Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Cỡ mẫu của số liệu điều tra là $n = 40$ và giá trị đại diện của nhóm $[60; 90)$ là $75$ phút. (Đúng)
+     -> Đúng. $n = 4 + 8 + 14 + 10 + 4 = 40$ và giá trị đại diện nhóm $[60; 90)$ là $\frac{60 + 90}{2} = 75$ phút.
+  b) Nhóm chứa trung vị của mẫu số liệu là nhóm $[60; 90)$. (Đúng)
+     -> Đúng. Ta có $\frac{n}{2} = 20$. Tần số tích lũy lần lượt là $4; 12; 26$, do $12 < 20 \le 26$ nên nhóm chứa trung vị là $[60; 90)$.
+  c) Thời gian sử dụng điện thoại trung bình mỗi ngày bằng $76,5$ phút. (Đúng)
+     -> Đúng. $\bar{x} = \frac{15 \cdot 4 + 45 \cdot 8 + 75 \cdot 14 + 105 \cdot 10 + 135 \cdot 4}{40} = \frac{3060}{40} = 76,5$ phút.
+  d) Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu có giá trị bằng $45,0$ phút. (Sai)
+     -> Sai. Ta có $\frac{n}{4} = 10$ thuộc nhóm $[30; 60)$ (tích lũy trước đó là $4$, tần số nhóm là $8$), nên $Q_1 = 30 + \frac{10 - 4}{8} \cdot 30 = 52,5$ phút $\neq 45,0$ phút.
+  => Đáp án: Đ - Đ - Đ - S
+
+Câu 62: Đo thời gian tự học buổi tối (phút) của $50$ học sinh khối $11$ thu được bảng số liệu ghép nhóm sau: [[TABLE: Thời gian (phút) | [30; 60) | [60; 90) | [90; 120) | [120; 150) | [150; 180) ;; Số học sinh | 5 | 15 | 18 | 8 | 4]] Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Cỡ mẫu là $n = 50$ và giá trị đại diện của nhóm $[90; 120)$ là $105$ phút. (Đúng)
+     -> Đúng. $n = 5 + 15 + 18 + 8 + 4 = 50$ và $\frac{90 + 120}{2} = 105$ phút.
+  b) Nhóm chứa trung vị là nhóm $[90; 120)$. (Đúng)
+     -> Đúng. $\frac{n}{2} = 25$; tần số tích lũy là $5; 20; 38$, vì $20 < 25 \le 38$ nên nhóm chứa trung vị là $[90; 120)$.
+  c) Thời gian tự học trung bình buổi tối của $50$ học sinh trên bằng $105$ phút. (Sai)
+     -> Sai. $\bar{x} = \frac{45 \cdot 5 + 75 \cdot 15 + 105 \cdot 18 + 135 \cdot 8 + 165 \cdot 4}{50} = \frac{4980}{50} = 99,6$ phút $\neq 105$ phút.
+  d) Trung vị $M_e$ của mẫu số liệu xấp xỉ bằng $98,3$ phút. (Đúng)
+     -> Đúng. $M_e = 90 + \frac{25 - 20}{18} \cdot 30 = 90 + \frac{25}{3} \approx 98,33 \approx 98,3$ phút.
+  => Đáp án: Đ - Đ - S - Đ
+
+Câu 63: Ghi nhận cự ly tập chạy (km) trong tuần của $60$ vận động viên thu được bảng ghép nhóm sau: [[TABLE: Cự ly (km) | [0; 5) | [5; 10) | [10; 15) | [15; 20) | [20; 25) ;; Số VĐV | 6 | 14 | 22 | 12 | 6]] Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Nhóm chứa mốt của mẫu số liệu là nhóm $[10; 15)$. (Đúng)
+     -> Đúng. Nhóm $[10; 15)$ có tần số lớn nhất là $22$.
+  b) Nhóm chứa trung vị là nhóm $[10; 15)$. (Đúng)
+     -> Đúng. $\frac{n}{2} = 30$; tần số tích lũy là $6; 20; 42$, do $20 < 30 \le 42$ nên nhóm chứa trung vị là $[10; 15)$.
+  c) Số trung bình cự ly chạy của các vận động viên vượt quá $13\text{ km}$. (Sai)
+     -> Sai. $\bar{x} = \frac{2,5 \cdot 6 + 7,5 \cdot 14 + 12,5 \cdot 22 + 17,5 \cdot 12 + 22,5 \cdot 6}{60} = \frac{740}{60} \approx 12,33\text{ km} < 13\text{ km}$.
+  d) Tứ phân vị thứ ba $Q_3$ của mẫu số liệu thuộc nhóm $[10; 15)$. (Sai)
+     -> Sai. $\frac{3n}{4} = 45$. Tích lũy hết nhóm $[10; 15)$ mới là $6 + 14 + 22 = 42 < 45$, nên $Q_3$ thuộc nhóm $[15; 20)$.
+  => Đáp án: Đ - Đ - S - S
+
+Câu 64: Điểm kiểm tra khảo sát chất lượng của $80$ học sinh được ghép nhóm theo bảng sau: [[TABLE: Điểm số | [2; 4) | [4; 6) | [6; 8) | [8; 10] ;; Số học sinh | 4 | 12 | 36 | 28]] Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Số học sinh đạt điểm từ $6$ trở lên chiếm tỉ lệ $80\%$. (Đúng)
+     -> Đúng. Số học sinh đạt từ $6$ điểm trở lên là $36 + 28 = 64$, chiếm $\frac{64}{80} = 80\%$.
+  b) Nhóm chứa trung vị của mẫu số liệu là nhóm $[4; 6)$. (Sai)
+     -> Sai. $\frac{n}{2} = 40$; tích lũy là $4; 16; 52$, nên nhóm chứa trung vị là $[6; 8)$.
+  c) Điểm kiểm tra trung bình của $80$ học sinh bằng $7,2$ điểm. (Đúng)
+     -> Đúng. $\bar{x} = \frac{3 \cdot 4 + 5 \cdot 12 + 7 \cdot 36 + 9 \cdot 28}{80} = \frac{576}{80} = 7,2$ điểm.
+  d) Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu thuộc nhóm $[4; 6)$. (Sai)
+     -> Sai. $\frac{n}{4} = 20$. Tích lũy hết nhóm $[4; 6)$ mới là $4 + 12 = 16 < 20$, nên $Q_1$ thuộc nhóm $[6; 8)$.
+  => Đáp án: Đ - S - Đ - S
+
+Câu 65: Thống kê số tiền tiết kiệm hàng tháng (triệu đồng) của $50$ hộ gia đình thu được bảng ghép nhóm sau: [[TABLE: Số tiền (triệu đồng) | [0; 3) | [3; 6) | [6; 9) | [9; 12) | [12; 15) ;; Số hộ gia đình | 6 | 12 | 20 | 8 | 4]] Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Cỡ mẫu số liệu là $50$ và độ dài mỗi nhóm là $3$ triệu đồng. (Đúng)
+     -> Đúng. $n = 6 + 12 + 20 + 8 + 4 = 50$ và độ dài mỗi nhóm bằng $3 - 0 = 3$ triệu đồng.
+  b) Tần số của nhóm chứa mốt bằng $12$. (Sai)
+     -> Sai. Nhóm chứa mốt là nhóm $[6; 9)$ có tần số lớn nhất bằng $20$ (không phải $12$).
+  c) Nhóm chứa trung vị của mẫu số liệu là nhóm $[6; 9)$. (Đúng)
+     -> Đúng. $\frac{n}{2} = 25$; tần số tích lũy là $6; 18; 38$, do $18 < 25 \le 38$ nên nhóm chứa trung vị là $[6; 9)$.
+  d) Trung vị $M_e$ của mẫu số liệu bằng $7,5$ triệu đồng. (Sai)
+     -> Sai. $M_e = 6 + \frac{25 - 18}{20} \cdot 3 = 6 + 1,05 = 7,05$ triệu đồng $\neq 7,5$ triệu đồng.
+  => Đáp án: Đ - S - Đ - S
+
+Câu 66: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N, P$ lần lượt là trung điểm của các cạnh bên $SA, SB, SC$. Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Mặt phẳng $(MNP)$ song song với mặt phẳng đáy $(ABCD)$. (Đúng)
+     -> Đúng. Vì $MN \parallel AB$, $NP \parallel BC$ (đường trung bình $\Delta SAB, \Delta SBC$) và $MN \cap NP = N$ nên $(MNP) \parallel (ABCD)$.
+  b) Giao tuyến của mặt phẳng $(SBD)$ và mặt phẳng $(MNP)$ là đường thẳng đi qua trung điểm của đoạn thẳng $SO$. (Đúng)
+     -> Đúng. Trong $\Delta SAC$, $MP$ là đường trung bình nên cắt trung tuyến $SO$ tại trung điểm $I$ của $SO$. Do $I \in SO \subset (SBD)$ và $I \in MP \subset (MNP)$ nên giao tuyến $(SBD) \cap (MNP)$ đi qua trung điểm $I$ của $SO$.
+  c) Gọi $Q$ là giao điểm của đường thẳng $SD$ với mặt phẳng $(MNP)$. Khi đó, tứ giác $MNPQ$ là một hình bình hành. (Đúng)
+     -> Đúng. $(MNP) \parallel (ABCD)$ cắt $SD$ tại trung điểm $Q$ của $SD$; ta có $MN \parallel PQ \parallel AB$ và $MN = PQ = \frac{1}{2}AB$, nên $MNPQ$ là hình bình hành.
+  d) Qua phép chiếu song song lên mặt phẳng đáy $(ABCD)$ theo phương chiếu là đường thẳng $SA$, hình chiếu của tam giác $SAB$ là một tam giác đồng dạng với tam giác $SAB$. (Sai)
+     -> Sai. Vì phương chiếu là chính đường thẳng $SA \subset (SAB)$, nên mọi điểm của $SA$ đều chiếu về $A$ và $B$ chiếu về $B$: hình chiếu của cả tam giác $SAB$ chỉ là **đoạn thẳng $AB$**, không phải tam giác!
+  => Đáp án: Đ - Đ - Đ - S
+
+Câu 67: Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $M, N$ lần lượt là trung điểm của $AA'$ và $BB'$. Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Đường thẳng $MN$ song song với mặt phẳng $(A'B'C')$. (Đúng)
+     -> Đúng. Trong hình bình hành $ABB'A'$, $M, N$ là trung điểm $AA', BB'$ nên $MN \parallel A'B' \subset (A'B'C')$, suy ra $MN \parallel (A'B'C')$.
+  b) Mặt phẳng đi qua hai điểm $M, N$ và song song với $B'C'$ cắt cạnh $CC'$ tại trung điểm $P$ của $CC'$. (Đúng)
+     -> Đúng. Mặt phẳng qua $M, N$ song song $B'C'$ cắt $(BCC'B')$ theo giao tuyến qua $N$ song song $B'C'$, cắt $CC'$ tại trung điểm $P$.
+  c) Mặt phẳng $(MNP)$ song song với mặt phẳng đáy $(ABC)$. (Đúng)
+     -> Đúng. Vì $MN \parallel AB$, $NP \parallel BC$ và $MN \cap NP = N$ nên $(MNP) \parallel (ABC)$.
+  d) Hình chiếu song song của tam giác $MNP$ lên mặt phẳng $(ABC)$ theo phương chiếu $AA'$ có diện tích bằng một nửa diện tích tam giác $ABC$. (Sai)
+     -> Sai. Vì $AA' \parallel BB' \parallel CC'$ nên phép chiếu theo phương $AA'$ biến $M \to A, N \to B, P \to C$, do đó hình chiếu của $\Delta MNP$ chính là $\Delta ABC$ có diện tích **bằng** $S_{\Delta ABC}$ (không phải một nửa)!
+  => Đáp án: Đ - Đ - Đ - S
+
+Câu 68: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Mặt phẳng $(\alpha)$ song song với mặt phẳng đáy $(ABCD)$ cắt các cạnh bên $SA, SB, SC, SD$ lần lượt tại $A', B', C', D'$. Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Tứ giác $A'B'C'D'$ là hình bình hành. (Đúng)
+     -> Đúng. Vì $(\alpha) \parallel (ABCD)$ nên $A'B' \parallel AB \parallel CD \parallel C'D'$ và $A'D' \parallel AD \parallel BC \parallel B'C'$, suy ra $A'B'C'D'$ là hình bình hành.
+  b) Theo định lí Thalès trong không gian, ta có tỉ số $\frac{SA'}{SA} = \frac{SB'}{SB} = \frac{SC'}{SC} = \frac{SD'}{SD}$. (Đúng)
+     -> Đúng. Do $(\alpha) \parallel (ABCD)$ cắt các cạnh bên xuất phát từ $S$ nên các tỉ số tương ứng bằng nhau theo định lí Thalès.
+  c) Đường thẳng $A'C'$ và đường thẳng $B'D'$ chéo nhau trong không gian. (Sai)
+     -> Sai. Bốn điểm $A', B', C', D'$ cùng nằm trong mặt phẳng $(\alpha)$ và lập thành hình bình hành, nên hai đường chéo $A'C'$ và $B'D'$ **cắt nhau**.
+  d) Phép chiếu song song theo phương $SO$ lên mặt phẳng đáy $(ABCD)$ biến điểm $S$ thành đỉnh $A$. (Sai)
+     -> Sai. Đường thẳng qua $S$ có phương $SO$ cắt $(ABCD)$ tại tâm $O$, nên hình chiếu của $S$ là **điểm $O$** (không phải $A$).
+  => Đáp án: Đ - Đ - S - S
+
+Câu 69: Cho hình hộp $ABCD.A'B'C'D'$. Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Mặt phẳng $(BDA')$ song song với mặt phẳng $(B'D'C)$. (Đúng)
+     -> Đúng. Ta có $BD \parallel B'D'$ và $A'B \parallel D'C$ (vì $A'BCD'$ là hình bình hành), suy ra $(BDA') \parallel (B'D'C)$.
+  b) Mặt phẳng $(BDA')$ và mặt phẳng $(B'D'C)$ cắt nhau theo một giao tuyến đi qua tâm của hình hộp. (Sai)
+     -> Sai. Vì $(BDA') \parallel (B'D'C)$ là hai mặt phẳng song song phân biệt nên không có điểm chung.
+  c) Đường thẳng $BD$ song song với mặt phẳng $(B'D'C)$. (Đúng)
+     -> Đúng. Vì $BD \parallel B'D' \subset (B'D'C)$ và $BD \not\subset (B'D'C)$.
+  d) Phép chiếu song song lên mặt phẳng $(ABCD)$ theo phương chiếu là đường thẳng $CC'$ biến tam giác $A'B'C'$ thành tam giác $ABC$. (Đúng)
+     -> Đúng. Vì $AA' \parallel BB' \parallel CC'$ nên $A' \to A, B' \to B, C' \to C$, suy ra $\Delta A'B'C'$ chiếu thành $\Delta ABC$.
+  => Đáp án: Đ - S - Đ - Đ
+
+Câu 70: Cho tứ diện $ABCD$. Gọi $G_1, G_2$ lần lượt là trọng tâm của các tam giác $BCD$ và $ACD$. Xét tính Đúng hoặc Sai của các mệnh đề sau:
+  a) Đường thẳng $G_1G_2$ song song với đường thẳng $AB$. (Đúng)
+     -> Đúng. Gọi $M$ là trung điểm $CD$. Trong $\Delta MAB$ có $\frac{MG_1}{MB} = \frac{MG_2}{MA} = \frac{1}{3} \Rightarrow G_1G_2 \parallel AB$.
+  b) Đường thẳng $G_1G_2$ cắt mặt phẳng $(ABC)$ tại trọng tâm của tam giác $ABC$. (Sai)
+     -> Sai. Vì $G_1G_2 \parallel AB \subset (ABC)$ và $G_1G_2 \not\subset (ABC)$ nên $G_1G_2 \parallel (ABC)$, không cắt $(ABC)$.
+  c) Tỉ số độ dài $\frac{G_1G_2}{AB} = \frac{1}{3}$. (Đúng)
+     -> Đúng. Theo định lí Thalès trong $\Delta MAB$: $\frac{G_1G_2}{AB} = \frac{MG_1}{MB} = \frac{1}{3}$.
+  d) Hình chiếu song song của đoạn thẳng $G_1G_2$ lên mặt phẳng $(BCD)$ theo phương chiếu $AB$ là một đoạn thẳng có độ dài bằng $\frac{1}{3}AB$. (Sai)
+     -> Sai. Vì $G_1G_2 \parallel AB$ trùng với chính phương chiếu $AB$ nên mọi điểm trên đoạn $G_1G_2$ đều chiếu về **duy nhất 1 điểm $G_1$** (độ dài bằng $0$, không phải $\frac{1}{3}AB$)!
+  => Đáp án: Đ - S - Đ - S
+
+
+========================================================================
+PHẦN III. TRẮC NGHIỆM TRẢ LỜI NGẮN (CÂU 71 - 90)
+
+Câu 71: Tìm số nghiệm của phương trình lượng giác $\sin\left(2x - \frac{\pi}{4}\right) = \frac{\sqrt{2}}{2}$ trên đoạn $[0; 2\pi]$.
+  => Đáp án: 4
+  Lời giải: Bước 1: $\sin\left(2x - \frac{\pi}{4}\right) = \sin\frac{\pi}{4} \Leftrightarrow 2x - \frac{\pi}{4} = \frac{\pi}{4} + k2\pi$ hoặc $2x - \frac{\pi}{4} = \frac{3\pi}{4} + k2\pi$. Bước 2: Suy ra $x = \frac{\pi}{4} + k\pi$ hoặc $x = \frac{\pi}{2} + k\pi\ (k \in \mathbb{Z})$. Bước 3: Trên đoạn $[0; 2\pi]$: họ 1 cho $k \in \{0; 1\}$ ($x = \frac{\pi}{4}, \frac{5\pi}{4}$); họ 2 cho $k \in \{0; 1\}$ ($x = \frac{\pi}{2}, \frac{3\pi}{2}$). Tổng cộng có $4$ nghiệm.
+
+Câu 72: Tìm số nghiệm của phương trình lượng giác $\cos\left(3x + \frac{\pi}{6}\right) = -\frac{1}{2}$ thuộc đoạn $[0; \pi]$.
+  => Đáp án: 3
+  Lời giải: Bước 1: $\cos\left(3x + \frac{\pi}{6}\right) = \cos\frac{2\pi}{3} \Leftrightarrow 3x + \frac{\pi}{6} = \pm\frac{2\pi}{3} + k2\pi$. Bước 2: Suy ra $x = \frac{\pi}{6} + k\frac{2\pi}{3}$ hoặc $x = -\frac{5\pi}{18} + k\frac{2\pi}{3}\ (k \in \mathbb{Z})$. Bước 3: Trên $[0; \pi]$: họ 1 nhận $k \in \{0; 1\}$ ($x = \frac{\pi}{6}, \frac{5\pi}{6}$); họ 2 nhận $k = 1$ ($x = \frac{7\pi}{18}$). Vậy có $3$ nghiệm.
+
+Câu 73: Tìm số nghiệm của phương trình lượng giác $\sin\left(2x + \frac{\pi}{3}\right) = -\frac{1}{2}$ thuộc đoạn $[0; 2\pi]$.
+  => Đáp án: 4
+  Lời giải: Bước 1: $\sin\left(2x + \frac{\pi}{3}\right) = \sin\left(-\frac{\pi}{6}\right) \Leftrightarrow 2x + \frac{\pi}{3} = -\frac{\pi}{6} + k2\pi$ hoặc $2x + \frac{\pi}{3} = \frac{7\pi}{6} + k2\pi$. Bước 2: Suy ra $x = -\frac{\pi}{4} + k\pi$ hoặc $x = \frac{5\pi}{12} + k\pi\ (k \in \mathbb{Z})$. Bước 3: Trên $[0; 2\pi]$: họ 1 cho $k \in \{1; 2\}$ ($\frac{3\pi}{4}, \frac{7\pi}{4}$); họ 2 cho $k \in \{0; 1\}$ ($\frac{5\pi}{12}, \frac{17\pi}{12}$). Vậy có $4$ nghiệm.
+
+Câu 74: Số nghiệm của phương trình $\tan\left(x + \frac{\pi}{3}\right) = \sqrt{3}$ thuộc khoảng $(0; 3\pi)$ là bao nhiêu?
+  => Đáp án: 2
+  Lời giải: Bước 1: $\tan\left(x + \frac{\pi}{3}\right) = \tan\frac{\pi}{3} \Leftrightarrow x + \frac{\pi}{3} = \frac{\pi}{3} + k\pi \Leftrightarrow x = k\pi\ (k \in \mathbb{Z})$. Bước 2: Vì $x \in (0; 3\pi)$ nên $0 < k\pi < 3\pi \Leftrightarrow 0 < k < 3 \Rightarrow k \in \{1; 2\}$ ($x = \pi, 2\pi$). Vậy có $2$ nghiệm.
+
+Câu 75: Tìm số nghiệm của phương trình lượng giác $\cos\left(2x - \frac{\pi}{4}\right) = -\frac{\sqrt{2}}{2}$ trên đoạn $[0; \pi]$.
+  => Đáp án: 2
+  Lời giải: Bước 1: $2x - \frac{\pi}{4} = \pm\frac{3\pi}{4} + k2\pi \Leftrightarrow x = \frac{\pi}{2} + k\pi$ hoặc $x = -\frac{\pi}{4} + k\pi\ (k \in \mathbb{Z})$. Bước 2: Trên $[0; \pi]$: họ 1 nhận $k = 0$ ($x = \frac{\pi}{2}$); họ 2 nhận $k = 1$ ($x = \frac{3\pi}{4}$). Vậy có $2$ nghiệm.
+
+Câu 76: Cho hàm số $f(x) = \begin{cases} \frac{x^2 - 9}{x - 3} & \text{khi } x \neq 3 \\ 2m + 1 & \text{khi } x = 3 \end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục tại điểm $x_0 = 3$ (kết quả viết dưới dạng số thập phân).
+  => Đáp án: 2,5
+  Lời giải: Bước 1: $\lim_{x \to 3} f(x) = \lim_{x \to 3} \frac{(x - 3)(x + 3)}{x - 3} = \lim_{x \to 3} (x + 3) = 6$. Bước 2: $f(3) = 2m + 1$. Để liên tục tại $x_0 = 3$: $2m + 1 = 6 \Leftrightarrow m = \frac{5}{2} = 2,5$.
+
+Câu 77: Cho hàm số $f(x) = \begin{cases} \frac{x^2 - 4}{x - 2} & \text{khi } x \neq 2 \\ 3m - 2 & \text{khi } x = 2 \end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục tại điểm $x_0 = 2$.
+  => Đáp án: 2
+  Lời giải: Bước 1: $\lim_{x \to 2} f(x) = \lim_{x \to 2} (x + 2) = 4$. Bước 2: Để hàm số liên tục tại $x_0 = 2$: $3m - 2 = 4 \Leftrightarrow 3m = 6 \Leftrightarrow m = 2$.
+
+Câu 78: Cho hàm số $f(x) = \begin{cases} \frac{x^2 - x - 2}{x - 2} & \text{khi } x \neq 2 \\ m^2 - 1 & \text{khi } x = 2 \end{cases}$. Tìm giá trị dương của tham số $m$ để hàm số liên tục tại điểm $x_0 = 2$.
+  => Đáp án: 2
+  Lời giải: Bước 1: $\lim_{x \to 2} \frac{(x - 2)(x + 1)}{x - 2} = \lim_{x \to 2} (x + 1) = 3$. Bước 2: Liên tục tại $x_0 = 2 \Leftrightarrow m^2 - 1 = 3 \Leftrightarrow m^2 = 4 \Leftrightarrow m = \pm 2$. Vì $m > 0$ nên chọn $m = 2$.
+
+Câu 79: Cho hàm số $f(x) = \begin{cases} \frac{\sqrt{x + 3} - 2}{x - 1} & \text{khi } x \neq 1 \\ m & \text{khi } x = 1 \end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục tại điểm $x_0 = 1$ (kết quả viết dưới dạng số thập phân).
+  => Đáp án: 0,25
+  Lời giải: Bước 1: $\lim_{x \to 1} \frac{(\sqrt{x + 3} - 2)(\sqrt{x + 3} + 2)}{(x - 1)(\sqrt{x + 3} + 2)} = \lim_{x \to 1} \frac{1}{\sqrt{x + 3} + 2} = \frac{1}{2 + 2} = \frac{1}{4} = 0,25$. Bước 2: Để liên tục tại $x_0 = 1$ thì $m = 0,25$.
+
+Câu 80: Cho hàm số $f(x) = \begin{cases} \frac{x^2 - 16}{x - 4} & \text{khi } x \neq 4 \\ 2m + 4 & \text{khi } x = 4 \end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục tại điểm $x_0 = 4$.
+  => Đáp án: 2
+  Lời giải: Bước 1: $\lim_{x \to 4} \frac{x^2 - 16}{x - 4} = \lim_{x \to 4} (x + 4) = 8$. Bước 2: Liên tục tại $x_0 = 4 \Leftrightarrow 2m + 4 = 8 \Leftrightarrow m = 2$.
+
+Câu 81: Một cửa hàng hoa quả đóng gói cam theo khối lượng (đơn vị: gam). Mẫu ghép nhóm của $50$ quả cam được ghi lại theo bảng tần số sau: [[TABLE: Khối lượng (gam) | [120; 130) | [130; 140) | [140; 150) | [150; 160) | [160; 170) ;; Số quả cam | 6 | 14 | 18 | 8 | 4]] Cửa hàng muốn chọn $25\%$ số quả cam nặng nhất để đóng hộp quà biếu cao cấp. Hỏi ngưỡng khối lượng tối thiểu của một quả cam được chọn là bao nhiêu gam (làm tròn kết quả đến hàng đơn vị)?
+  => Đáp án: 150
+  Lời giải: Bước 1: Cỡ mẫu $n = 50 \Rightarrow \frac{3n}{4} = 37,5$. Tần số tích lũy là $6; 20; 38; 46; 50$. Bước 2: Nhóm chứa $Q_3$ là $[140; 150)$ (tích lũy trước đó là $20$, tần số nhóm là $18$, độ dài $10$). Bước 3: $Q_3 = 140 + \frac{37,5 - 20}{18} \cdot 10 = 140 + \frac{175}{18} \approx 149,72 \approx 150$ (gam).
+
+Câu 82: Một vườn ươm giống lâm nghiệp đo chiều cao của $40$ cây con (đơn vị: cm) thu được mẫu số liệu ghép nhóm theo bảng tần số sau: [[TABLE: Chiều cao (cm) | [20; 30) | [30; 40) | [40; 50) | [50; 60) | [60; 70) ;; Số cây con | 4 | 10 | 16 | 7 | 3]] Vườn ươm dự định loại bỏ $25\%$ số cây thấp nhất để đảm bảo chất lượng xuất vườn. Hỏi những cây có chiều cao dưới bao nhiêu cm sẽ bị loại?
+  => Đáp án: 36
+  Lời giải: Bước 1: Cỡ mẫu $n = 40 \Rightarrow \frac{n}{4} = 10$. Tần số tích lũy là $4; 14; 30; 37; 40$. Bước 2: Nhóm chứa $Q_1$ là $[30; 40)$ (tích lũy trước đó là $4$, tần số nhóm là $10$, độ dài $10$). Bước 3: $Q_1 = 30 + \frac{10 - 4}{10} \cdot 10 = 30 + 6 = 36$ (cm).
+
+Câu 83: Khảo sát thời gian tự học trong ngày (phút) của $60$ học sinh thu được bảng ghép nhóm sau: [[TABLE: Thời gian (phút) | [20; 40) | [40; 60) | [60; 80) | [80; 100) | [100; 120) ;; Số học sinh | 8 | 14 | 20 | 12 | 6]] Nhà trường muốn tuyên dương $25\%$ học sinh có thời gian tự học mỗi ngày nhiều nhất. Hỏi học sinh cần tự học ít nhất bao nhiêu phút mỗi ngày để được tuyên dương?
+  => Đáp án: 85
+  Lời giải: Bước 1: Cỡ mẫu $n = 60 \Rightarrow \frac{3n}{4} = 45$. Tần số tích lũy là $8; 22; 42; 54; 60$. Bước 2: Nhóm chứa $Q_3$ là $[80; 100)$ (tích lũy trước đó là $42$, tần số nhóm là $12$, độ dài $20$). Bước 3: $Q_3 = 80 + \frac{45 - 42}{12} \cdot 20 = 80 + 5 = 85$ (phút).
+
+Câu 84: Thống kê năng suất lúa (tạ/ha) của $40$ thửa ruộng thu được bảng ghép nhóm sau: [[TABLE: Năng suất (tạ/ha) | [40; 50) | [50; 60) | [60; 70) | [70; 80) ;; Số thửa ruộng | 4 | 12 | 16 | 8]] Hợp tác xã đặt mục tiêu năng suất trung bình toàn vùng đạt $65$ tạ/ha. Hỏi năng suất trung bình thực tế của $40$ thửa ruộng trên còn thiếu bao nhiêu tạ/ha so với mục tiêu?
+  => Đáp án: 3
+  Lời giải: Bước 1: Giá trị đại diện các nhóm là $45; 55; 65; 75$. Bước 2: Năng suất trung bình thực tế: $\bar{x} = \frac{45 \cdot 4 + 55 \cdot 12 + 65 \cdot 16 + 75 \cdot 8}{40} = \frac{2480}{40} = 62$ (tạ/ha). Bước 3: Còn thiếu so với mục tiêu: $65 - 62 = 3$ (tạ/ha).
+
+Câu 85: Khảo sát cự ly chạy (đơn vị: km) của $50$ người tham gia giải chạy bộ thu được bảng số liệu sau: [[TABLE: Cự ly (km) | [0; 5) | [5; 10) | [10; 15) | [15; 20) | [20; 25) ;; Số người | 5 | 12 | 20 | 10 | 3]] Ban tổ chức lấy cự ly phổ biến nhất làm cự ly tiêu chuẩn của giải chạy. So với cự ly mục tiêu $15\text{ km}$, cự ly tiêu chuẩn này còn thấp hơn bao nhiêu km (làm tròn kết quả đến hàng phần mười)?
+  => Đáp án: 2,8
+  Lời giải: Bước 1: Nhóm chứa mốt là $[10; 15)$ với $u_m = 10, d = 5, n_m = 20, n_{m-1} = 12, n_{m+1} = 10$. Bước 2: $M_o = 10 + \frac{20 - 12}{(20 - 12) + (20 - 10)} \cdot 5 = 10 + \frac{8}{18} \cdot 5 = 10 + \frac{20}{9} \approx 12,222$ (km). Bước 3: Thấp hơn mục tiêu $15\text{ km}$ là: $15 - 12,222 = 2,778 \approx 2,8$ (km).
+
+Câu 86: Cho hình vuông $C_1$ có cạnh bằng $4\text{ cm}$. Dựng hình vuông $C_2$ có các đỉnh là trung điểm các cạnh của hình vuông $C_1$. Tiếp tục dựng hình vuông $C_3$ có các đỉnh là trung điểm các cạnh của $C_2$, ... Quá trình tiếp diễn vô hạn lần. Gọi $S_n$ là diện tích hình vuông $C_n$. Tính tổng diện tích $S = S_1 + S_2 + S_3 + \dots$ (kết quả tính theo đơn vị $\text{cm}^2$ và làm tròn đến hàng đơn vị).
+  => Đáp án: 32
+  Lời giải: Bước 1: $S_1 = 4^2 = 16\text{ (cm}^2)$. Hình vuông sau có cạnh bằng $\frac{\sqrt{2}}{2}$ cạnh trước nên diện tích giảm một nửa: $q = \frac{1}{2}$. Bước 2: Tổng diện tích $S = \frac{S_1}{1 - q} = \frac{16}{1 - \frac{1}{2}} = 32\text{ (cm}^2)$.
+
+Câu 87: Cho tam giác đều $A_1B_1C_1$ có cạnh bằng $12\text{ cm}$. Dựng tam giác đều $A_2B_2C_2$ có các đỉnh là trung điểm các cạnh của $A_1B_1C_1$. Quá trình dựng tam giác đều trung điểm cứ tiếp diễn vô hạn lần. Gọi $P_n$ là chu vi của tam giác $A_nB_nC_n$. Tính tổng chu vi $P = P_1 + P_2 + P_3 + \dots$ (kết quả tính theo đơn vị $\text{cm}$ và làm tròn đến hàng đơn vị).
+  => Đáp án: 72
+  Lời giải: Bước 1: Chu vi tam giác đầu tiên $P_1 = 3 \cdot 12 = 36\text{ cm}$. Vì nối các trung điểm nên chu vi mỗi tam giác sau bằng $\frac{1}{2}$ chu vi tam giác trước ($q = \frac{1}{2}$). Bước 2: Tổng chu vi $P = \frac{P_1}{1 - q} = \frac{36}{1 - \frac{1}{2}} = 72\text{ (cm)}$.
+
+Câu 88: Một quả bóng rơi tự do từ độ cao $6\text{ m}$ xuống sàn nhà. Mỗi lần chạm sàn, bóng nảy lên đạt độ cao bằng $\frac{2}{3}$ độ cao lần rơi trước. Giả sử bóng chuyển động hoàn toàn theo phương thẳng đứng, tính tổng quãng đường (tính bằng mét) bóng di chuyển từ lúc thả đến khi dừng hẳn (làm tròn kết quả đến hàng đơn vị).
+  => Đáp án: 30
+  Lời giải: Bước 1: Quãng đường rơi ban đầu $h_0 = 6\text{ m}$. Các độ cao nảy lên lập thành CSN lùi vô hạn: $h_1 = 6 \cdot \frac{2}{3} = 4\text{ m}$, công bội $q = \frac{2}{3}$. Bước 2: Mỗi lần nảy lên độ cao $h_k$ bóng lại rơi xuống $h_k$, nên $S = h_0 + 2(h_1 + h_2 + \dots) = 6 + 2 \cdot \frac{4}{1 - \frac{2}{3}} = 6 + 2 \cdot 12 = 30\text{ (m)}$.
+
+Câu 89: Thả một quả bóng từ độ cao $9\text{ m}$ xuống đất. Sau mỗi lần chạm đất, bóng nảy lên độ cao bằng $\frac{1}{2}$ độ cao trước đó. Tính tổng quãng đường quả bóng di chuyển (tính bằng mét) cho đến khi nằm yên trên mặt đất (làm tròn kết quả đến hàng đơn vị).
+  => Đáp án: 27
+  Lời giải: Bước 1: Quãng đường rơi đầu tiên là $9\text{ m}$. Lần nảy đầu đạt $h_1 = \frac{9}{2} = 4,5\text{ m}$, công bội $q = \frac{1}{2}$. Bước 2: $S = 9 + 2 \cdot \frac{4,5}{1 - \frac{1}{2}} = 9 + 2 \cdot 9 = 27\text{ (m)}$.
+
+Câu 90: Cho hình tròn $O_1$ có diện tích bằng $20\pi\text{ cm}^2$. Hình tròn $O_2$ có bán kính bằng $\frac{1}{2}$ bán kính của $O_1$. Tiếp tục dựng hình tròn $O_3$ có bán kính bằng $\frac{1}{2}$ bán kính $O_2$, ... Gọi $S$ là tổng diện tích của tất cả các hình tròn, tính $\frac{S}{\pi}$, kết quả làm tròn đến hàng phần mười.
+  => Đáp án: 26,7
+  Lời giải: Bước 1: Diện tích hình tròn đầu $S_1 = 20\pi$. Do $R_{n+1} = \frac{1}{2}R_n$ nên $S_{n+1} = \frac{1}{4}S_n$ (công bội $q = \frac{1}{4}$). Bước 2: Tổng diện tích $S = \frac{20\pi}{1 - \frac{1}{4}} = \frac{80\pi}{3} \Rightarrow \frac{S}{\pi} = \frac{80}{3} \approx 26,7$.
+
+
+========================================================================
+PHẦN IV. TỰ LUẬN RIÊNG (CÂU 91 - 105)
+
+Câu 91: Thực hiện tính các giới hạn sau:
+a) Tính $L = \lim \frac{4n^2 - 3n + 1}{2n^2 + 5n - 7}$.
+b) Tính $I = \lim_{x \to 2} \frac{x^2 - 5x + 6}{x - 2}$.
+  - a) Chia cả tử và mẫu cho $n^2$: $L = \lim \frac{4 - \frac{3}{n} + \frac{1}{n^2}}{2 + \frac{5}{n} - \frac{7}{n^2}} = \frac{4}{2} = 2$.
+  - b) Phân tích tử thức $x^2 - 5x + 6 = (x - 2)(x - 3)$: $I = \lim_{x \to 2} \frac{(x - 2)(x - 3)}{x - 2} = \lim_{x \to 2} (x - 3) = 2 - 3 = -1$.
+  => Kết luận: a) $L = 2$; b) $I = -1$.
+
+Câu 92: Thực hiện tính các giới hạn sau:
+a) Tính $L = \lim \frac{5n^2 - 2n + 3}{n^2 + 4n - 1}$.
+b) Tính $I = \lim_{x \to 3} \frac{x^2 - 4x + 3}{x - 3}$.
+  - a) Chia cả tử và mẫu cho $n^2$: $L = \lim \frac{5 - \frac{2}{n} + \frac{3}{n^2}}{1 + \frac{4}{n} - \frac{1}{n^2}} = \frac{5}{1} = 5$.
+  - b) Phân tích tử thức $x^2 - 4x + 3 = (x - 3)(x - 1)$: $I = \lim_{x \to 3} (x - 1) = 3 - 1 = 2$.
+  => Kết luận: a) $L = 5$; b) $I = 2$.
+
+Câu 93: Thực hiện tính các giới hạn sau:
+a) Tính $L = \lim \frac{6n^2 + n - 2}{3n^2 - 2n + 5}$.
+b) Tính $I = \lim_{x \to 1} \frac{x^2 - 3x + 2}{x - 1}$.
+  - a) Chia cả tử và mẫu cho $n^2$: $L = \lim \frac{6 + \frac{1}{n} - \frac{2}{n^2}}{3 - \frac{2}{n} + \frac{5}{n^2}} = \frac{6}{3} = 2$.
+  - b) Phân tích tử thức $x^2 - 3x + 2 = (x - 1)(x - 2)$: $I = \lim_{x \to 1} (x - 2) = 1 - 2 = -1$.
+  => Kết luận: a) $L = 2$; b) $I = -1$.
+
+Câu 94: Thực hiện tính các giới hạn sau:
+a) Tính $L = \lim \frac{2n^3 - n + 4}{n^3 + 3n^2 - 5}$.
+b) Tính $I = \lim_{x \to -2} \frac{x^2 + 5x + 6}{x + 2}$.
+  - a) Chia cả tử và mẫu cho $n^3$: $L = \lim \frac{2 - \frac{1}{n^2} + \frac{4}{n^3}}{1 + \frac{3}{n} - \frac{5}{n^3}} = \frac{2}{1} = 2$.
+  - b) Phân tích tử thức $x^2 + 5x + 6 = (x + 2)(x + 3)$: $I = \lim_{x \to -2} (x + 3) = -2 + 3 = 1$.
+  => Kết luận: a) $L = 2$; b) $I = 1$.
+
+Câu 95: Thực hiện tính các giới hạn sau:
+a) Tính $L = \lim \frac{3n^2 - 5n + 2}{4n^2 + n - 3}$.
+b) Tính $I = \lim_{x \to 4} \frac{x^2 - 16}{x - 4}$.
+  - a) Chia cả tử và mẫu cho $n^2$: $L = \lim \frac{3 - \frac{5}{n} + \frac{2}{n^2}}{4 + \frac{1}{n} - \frac{3}{n^2}} = \frac{3}{4}$.
+  - b) Phân tích $x^2 - 16 = (x - 4)(x + 4)$: $I = \lim_{x \to 4} (x + 4) = 4 + 4 = 8$.
+  => Kết luận: a) $L = \frac{3}{4}$; b) $I = 8$.
+
+Câu 96: Trong một chiến dịch truyền thông bảo vệ môi trường của trường học, ở lượt thứ nhất có $10$ học sinh đăng bài chia sẻ. Cứ sau mỗi lượt tiếp theo, số học sinh mới tham gia chia sẻ lại tăng gấp đôi so với lượt ngay trước đó.
+a) Gọi $u_n$ là số học sinh mới tham gia chia sẻ ở lượt thứ $n\ (n \in \mathbb{N}^*)$. Lập công thức tính $u_n$ theo $n$ và tính số học sinh mới tham gia ở lượt thứ $6$.
+b) Tính tổng số học sinh đã tham gia chia sẻ sau $8$ lượt đầu tiên. Hỏi chiến dịch có đạt mục tiêu ít nhất $2500$ học sinh tham gia không?
+  - a) Dãy $(u_n)$ là cấp số nhân có $u_1 = 10$ và công bội $q = 2$. Công thức tổng quát: $u_n = 10 \cdot 2^{n-1}$. Số học sinh mới ở lượt thứ $6$: $u_6 = 10 \cdot 2^5 = 320$ (học sinh).
+  - b) Tổng số học sinh tham gia sau $8$ lượt đầu tiên: $S_8 = u_1 \cdot \frac{q^8 - 1}{q - 1} = 10 \cdot \frac{2^8 - 1}{2 - 1} = 10 \cdot 255 = 2550$ (học sinh).
+  - Kết luận: Vì $2550 \ge 2500$ nên chiến dịch **ĐẠT** mục tiêu đề ra.
+  => Kết luận: a) $u_n = 10 \cdot 2^{n-1}$, $u_6 = 320$; b) $S_8 = 2550$ (Đạt mục tiêu).
+
+Câu 97: Một công ty công nghệ sinh học sản xuất chế phẩm phục vụ nông nghiệp. Tháng đầu tiên, công ty sản xuất được $2000$ chai chế phẩm. Nhờ mở rộng quy mô, cứ mỗi tháng tiếp theo sản lượng lại tăng thêm $20\%$ so với tháng trước đó.
+a) Lập công thức xác định sản lượng $u_n$ (chai) công ty sản xuất được ở tháng thứ $n\ (n \in \mathbb{N}^*)$.
+b) Tính tổng số chai chế phẩm công ty sản xuất được trong $6$ tháng đầu tiên (làm tròn kết quả đến hàng đơn vị). Hỏi với sản lượng đó, công ty có đủ cung cấp cho đơn hàng $20000$ chai không?
+  - a) Dãy $(u_n)$ là cấp số nhân với $u_1 = 2000$ và công bội $q = 1 + 20\% = 1,2$. Công thức: $u_n = 2000 \cdot (1,2)^{n-1}$ (chai).
+  - b) Tổng sản lượng trong $6$ tháng đầu tiên: $S_6 = 2000 \cdot \frac{1,2^6 - 1}{1,2 - 1} = 10000 \cdot (2,985984 - 1) = 19859,84 \approx 19860$ (chai).
+  - Kết luận: Vì $19860 < 20000$ nên công ty **KHÔNG ĐỦ** cung cấp cho đơn hàng $20000$ chai.
+  => Kết luận: a) $u_n = 2000 \cdot (1,2)^{n-1}$; b) $S_6 \approx 19860$ chai (Không đủ).
+
+Câu 98: Một hợp tác xã nông sản có doanh thu trong năm đầu tiên hoạt động là $500$ triệu đồng. Nhờ mở rộng thị trường, dự báo doanh thu mỗi năm tiếp theo tăng $10\%$ so với năm trước đó.
+a) Viết công thức xác định doanh thu $u_n$ (triệu đồng) của hợp tác xã ở năm thứ $n\ (n \in \mathbb{N}^*)$.
+b) Tính tổng doanh thu của hợp tác xã trong $5$ năm hoạt động đầu tiên (làm tròn kết quả đến hàng phần mười).
+  - a) Dãy $(u_n)$ là cấp số nhân với $u_1 = 500$ và công bội $q = 1 + 10\% = 1,1$. Công thức: $u_n = 500 \cdot (1,1)^{n-1}$ (triệu đồng).
+  - b) Tổng doanh thu trong $5$ năm đầu tiên: $S_5 = 500 \cdot \frac{1,1^5 - 1}{1,1 - 1} = 5000 \cdot (1,61051 - 1) = 3052,55 \approx 3052,6$ (triệu đồng).
+  => Kết luận: a) $u_n = 500 \cdot (1,1)^{n-1}$; b) $S_5 \approx 3052,6$ triệu đồng.
+
+Câu 99: Một trang trại thu hoạch nông sản trên một vùng đất mới. Năm đầu tiên thu hoạch được $600$ tấn. Dự kiến sản lượng mỗi năm tiếp theo giảm $10\%$ so với năm trước đó.
+a) Viết công thức xác định sản lượng $u_n$ (tấn) thu hoạch được ở năm thứ $n\ (n \in \mathbb{N}^*)$.
+b) Tính tổng sản lượng trang trại thu hoạch được trong $5$ năm đầu tiên (làm tròn kết quả đến hàng phần mười).
+  - a) Dãy $(u_n)$ là cấp số nhân với $u_1 = 600$ và công bội $q = 1 - 10\% = 0,9$. Công thức: $u_n = 600 \cdot (0,9)^{n-1}$ (tấn).
+  - b) Tổng sản lượng trong $5$ năm đầu tiên: $S_5 = 600 \cdot \frac{1 - 0,9^5}{1 - 0,9} = 6000 \cdot (1 - 0,59049) = 2457,06 \approx 2457,1$ (tấn).
+  => Kết luận: a) $u_n = 600 \cdot (0,9)^{n-1}$; b) $S_5 \approx 2457,1$ tấn.
+
+Câu 100: Một gia đình lập kế hoạch tích lũy tiền mua thiết bị. Năm đầu tiên, gia đình dành dụm được $20$ triệu đồng. Mỗi năm tiếp theo, số tiền dành dụm được tăng thêm $6\%$ so với năm trước đó (không tính lãi suất).
+a) Lập công thức xác định số tiền $u_n$ (triệu đồng) gia đình dành dụm được ở năm thứ $n\ (n \in \mathbb{N}^*)$.
+b) Sau $6$ năm, gia đình muốn dùng toàn bộ số tiền tích lũy được để mua một thiết bị trị giá $140$ triệu đồng. Hỏi gia đình có đủ tiền mua không (làm tròn tổng số tiền tích lũy đến hàng phần mười)?
+  - a) Dãy $(u_n)$ là cấp số nhân với $u_1 = 20$ và công bội $q = 1 + 6\% = 1,06$. Công thức: $u_n = 20 \cdot (1,06)^{n-1}$ (triệu đồng).
+  - b) Tổng số tiền tích lũy sau $6$ năm: $S_6 = 20 \cdot \frac{1,06^6 - 1}{1,06 - 1} \approx 139,506 \approx 139,5$ (triệu đồng).
+  - Kết luận: Vì $139,5 < 140$ nên gia đình **KHÔNG ĐỦ** tiền mua thiết bị (còn thiếu khoảng $0,5$ triệu đồng).
+  => Kết luận: a) $u_n = 20 \cdot (1,06)^{n-1}$; b) $S_6 \approx 139,5$ triệu đồng (Không đủ).
+
+Câu 101: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB \parallel CD$ và $AB = 2CD$). Gọi $M, N$ lần lượt là trung điểm của các cạnh $SB, AB$. Chứng minh rằng mặt phẳng $(CMN)$ song song với mặt phẳng $(SAD)$.
+  - Bước 1: Trong $\Delta SAB$, $M, N$ lần lượt là trung điểm của $SB, AB$ nên $MN$ là đường trung bình $\Rightarrow MN \parallel SA$. Mà $SA \subset (SAD)$ và $MN \not\subset (SAD)$ nên $MN \parallel (SAD)$ (1).
+  - Bước 2: Vì $N$ là trung điểm $AB$ và $AB = 2CD$, $AB \parallel CD$ nên $AN = CD$ và $AN \parallel CD$. Suy ra tứ giác $ANCD$ là hình bình hành $\Rightarrow NC \parallel AD$. Mà $AD \subset (SAD)$ và $NC \not\subset (SAD)$ nên $NC \parallel (SAD)$ (2).
+  - Bước 3: Trong $(CMN)$ có hai đường thẳng cắt nhau $MN$ và $NC$ cùng song song với $(SAD)$. Suy ra $(CMN) \parallel (SAD)$ (đpcm).
+  => Kết luận: Chứng minh $MN \parallel SA$ và $NC \parallel AD$ ($ANCD$ là hình bình hành) $\Rightarrow (CMN) \parallel (SAD)$.
+
+Câu 102: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm thuộc các cạnh bên $SC, SD$. Chứng minh rằng mặt phẳng $(OMN)$ song song với mặt phẳng $(SAB)$.
+  - Bước 1: Trong $\Delta SAC$, $O, M$ là trung điểm $AC, SC \Rightarrow OM \parallel SA$. Mà $SA \subset (SAB)$, $OM \not\subset (SAB) \Rightarrow OM \parallel (SAB)$ (1).
+  - Bước 2: Trong $\Delta SBD$, $O, N$ là trung điểm $BD, SD \Rightarrow ON \parallel SB$. Mà $SB \subset (SAB)$, $ON \not\subset (SAB) \Rightarrow ON \parallel (SAB)$ (2).
+  - Bước 3: Hai đường thẳng cắt nhau $OM, ON \subset (OMN)$ cùng song song với $(SAB) \Rightarrow (OMN) \parallel (SAB)$ (đpcm).
+  => Kết luận: Chứng minh $OM \parallel SA$ và $ON \parallel SB \Rightarrow (OMN) \parallel (SAB)$.
+
+Câu 103: Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang ($AB \parallel CD$). Gọi $E, F, G$ lần lượt là trung điểm của các cạnh $SA, AD, BC$. Chứng minh rằng $(EFG)$ và $(SCD)$ song song với nhau.
+  - Bước 1: Trong $\Delta SAD$, $E, F$ là trung điểm $SA, AD \Rightarrow EF \parallel SD$. Mà $SD \subset (SCD)$, $EF \not\subset (SCD) \Rightarrow EF \parallel (SCD)$ (1).
+  - Bước 2: Trong hình thang $ABCD$ ($AB \parallel CD$), $F, G$ là trung điểm hai cạnh bên $AD, BC$ nên $FG$ là đường trung bình của hình thang $\Rightarrow FG \parallel CD$. Mà $CD \subset (SCD)$, $FG \not\subset (SCD) \Rightarrow FG \parallel (SCD)$ (2).
+  - Bước 3: Hai đường thẳng cắt nhau $EF, FG \subset (EFG)$ cùng song song với $(SCD) \Rightarrow (EFG) \parallel (SCD)$ (đpcm).
+  => Kết luận: Chứng minh $EF \parallel SD$ và $FG \parallel CD$ (đường trung bình hình thang) $\Rightarrow (EFG) \parallel (SCD)$.
+
+Câu 104: Cho hình tứ diện $ABCD$, gọi $E, F, G$ lần lượt là trọng tâm các tam giác $\Delta ABC, \Delta ACD, \Delta ABD$. Chứng minh rằng $(EFG) \parallel (BCD)$.
+  - Bước 1: Gọi $M, N, P$ lần lượt là trung điểm của $BC, CD, BD$. Vì $E, F, G$ là trọng tâm các tam giác $ABC, ACD, ABD$ nên $\frac{AE}{AM} = \frac{AF}{AN} = \frac{AG}{AP} = \frac{2}{3}$.
+  - Bước 2: Trong $\Delta AMN$ có $\frac{AE}{AM} = \frac{AF}{AN} = \frac{2}{3} \Rightarrow EF \parallel MN$. Vì $MN \subset (BCD)$, $EF \not\subset (BCD) \Rightarrow EF \parallel (BCD)$ (1).
+  - Bước 3: Tương tự trong $\Delta AMP$ có $EG \parallel MP \subset (BCD) \Rightarrow EG \parallel (BCD)$ (2).
+  - Bước 4: Hai đường thẳng cắt nhau $EF, EG \subset (EFG)$ cùng song song với $(BCD) \Rightarrow (EFG) \parallel (BCD)$ (đpcm).
+  => Kết luận: Dùng tỉ số trọng tâm $\frac{2}{3}$ chứng minh $EF \parallel MN$ và $EG \parallel MP \Rightarrow (EFG) \parallel (BCD)$.
+
+Câu 105: Cho hình hộp $ABCD.A'B'C'D'$. Trên các cạnh $AD, B'C'$ lần lượt lấy các trung điểm $I, J$. Chứng minh rằng $(IA'B') \parallel (JCD)$.
+  - Bước 1: Ta có $A'B' \parallel CD$, mà $CD \subset (JCD)$ và $A'B' \not\subset (JCD) \Rightarrow A'B' \parallel (JCD)$ (1).
+  - Bước 2: Vì $ABCD.A'B'C'D'$ là hình hộp nên $AD \parallel B'C'$ và $AD = B'C'$. Do $I, J$ lần lượt là trung điểm $AD, B'C'$ nên $ID = B'J$ và $ID \parallel B'J$. Suy ra tứ giác $IDJB'$ là hình bình hành $\Rightarrow IB' \parallel JD$.
+  - Bước 3: Mà $JD \subset (JCD)$ và $IB' \not\subset (JCD) \Rightarrow IB' \parallel (JCD)$ (2).
+  - Bước 4: Hai đường thẳng cắt nhau $A'B', IB' \subset (IA'B')$ cùng song song với $(JCD) \Rightarrow (IA'B') \parallel (JCD)$ (đpcm).
+  => Kết luận: Chứng minh $A'B' \parallel CD$ và $IB' \parallel JD$ ($IDJB'$ là hình bình hành) $\Rightarrow (IA'B') \parallel (JCD)$.
