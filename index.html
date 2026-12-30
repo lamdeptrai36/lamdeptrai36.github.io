@@ -1242,14 +1242,22 @@
       </div>
 
       <div class="p-4 sm:p-5 space-y-4">
-        <!-- Clean Bank QR Code ONLY -->
+        <!-- Clean Bank QR Code ONLY (Dynamic VietQR + fallback qr-pay.png) -->
         <div class="flex flex-col items-center justify-center p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2">
           <div class="p-2.5 rounded-2xl bg-white shadow-md border border-slate-200">
-            <img src="qr-pay.png" alt="Mã QR chuyển khoản 5.000đ" class="w-44 h-44 sm:w-48 sm:h-48 object-contain rounded-lg" />
+            <img id="qrPayImg" src="qr-pay.png" onerror="this.onerror=null;this.src='qr-pay.png';" alt="Mã QR chuyển khoản 5.000đ" class="w-44 h-44 sm:w-48 sm:h-48 object-contain rounded-lg" />
           </div>
-          <div class="text-center space-y-0.5">
-            <div class="text-xs font-extrabold text-slate-900 dark:text-slate-100">Quét QR chuyển đúng <span class="text-rose-600 dark:text-rose-400">5.000đ</span> (+40 đề)</div>
-            <div class="text-[11px] text-slate-500 dark:text-slate-400">Nội dung CK: ghi tên / Zalo của bạn để Lâm gửi mã 6 số</div>
+          <div class="text-center space-y-1.5 w-full">
+            <div class="text-xs font-extrabold text-slate-900 dark:text-slate-100">Quét QR chuyển đúng <span class="text-rose-600 dark:text-rose-400">5.000đ</span> → Tự động mở <span class="text-emerald-600 dark:text-emerald-400">+40 đề</span></div>
+            <div id="qrAutoOrderBox" class="hidden inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-700 text-[11px]">
+              <span class="text-slate-600 dark:text-slate-300 font-semibold">Nội dung CK:</span>
+              <code id="qrOrderCodeText" class="font-extrabold text-indigo-700 dark:text-indigo-300 tracking-wider select-all">...</code>
+              <button id="btnCopyOrderCode" type="button" class="px-1.5 py-0.5 rounded-md bg-indigo-600 hover:bg-indigo-700 text-white text-[10px] font-bold transition">Copy</button>
+            </div>
+            <div id="qrAutoPollStatus" class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 flex items-center justify-center gap-1.5">
+              <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span>Đang tạo mã QR tự động...</span>
+            </div>
           </div>
         </div>
 
@@ -7905,10 +7913,17 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         try { localStorage.setItem(QUOTA_STORAGE_KEY, JSON.stringify(q)); } catch (_) {}
       }
 
+      const PAY_API_BASE = 'https://quizlab-pay-api-1085241346213.asia-east1.run.app';
+      const PENDING_ORDER_KEY = 'quizlab_pending_order_v1';
       const qrPaywallModal = document.getElementById('modalQrPaywall');
       const qrPaywallCard = document.getElementById('qrPaywallCard');
       const qrPaywallHeading = document.getElementById('qrPaywallHeading');
       const qrPaywallStatusText = document.getElementById('qrPaywallStatusText');
+      const qrPayImg = document.getElementById('qrPayImg');
+      const qrAutoOrderBox = document.getElementById('qrAutoOrderBox');
+      const qrOrderCodeText = document.getElementById('qrOrderCodeText');
+      const btnCopyOrderCode = document.getElementById('btnCopyOrderCode');
+      const qrAutoPollStatus = document.getElementById('qrAutoPollStatus');
       const qrUnlockCodeInput = document.getElementById('qrUnlockCodeInput');
       const qrCodeFeedback = document.getElementById('qrCodeFeedback');
       const qrCodeRedeemForm = document.getElementById('qrCodeRedeemForm');
@@ -7917,6 +7932,146 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       const btnOpenQuotaModal = document.getElementById('btnOpenQuotaModal');
       const quotaPillText = document.getElementById('quotaPillText');
       let pendingQuotaRetry = null;
+      let activeOrderPollTimer = null;
+      let activeOrderCode = null;
+      let autoUnlockInProgress = false;
+
+      function stopAutoOrderPolling() {
+        if (activeOrderPollTimer) {
+          clearInterval(activeOrderPollTimer);
+          activeOrderPollTimer = null;
+        }
+      }
+
+      function setPollStatus(text, isReady = true) {
+        if (!qrAutoPollStatus) return;
+        qrAutoPollStatus.innerHTML = isReady
+          ? `<span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span><span>${text}</span>`
+          : `<span class="inline-block w-2 h-2 rounded-full bg-amber-500"></span><span>${text}</span>`;
+      }
+
+      function applyBonusExamsAndProceed(bonusExams, redeemToken, toastMsg) {
+        const q = loadQuotaState();
+        if (redeemToken && !q.redeemed.includes(redeemToken)) {
+          q.redeemed.push(redeemToken);
+        }
+        q.limit += bonusExams;
+        saveQuotaState(q);
+        updateQuotaUI();
+
+        if (typeof window.confetti === 'function') {
+          try { window.confetti({ particleCount: 65, spread: 75, origin: { y: 0.6 }, zIndex: 9999 }); } catch (_) {}
+        }
+        showToast(toastMsg || `🎉 Kích hoạt thành công! Đã cộng +${bonusExams} đề (tổng hạn mức: ${q.limit} đề).`, 'success');
+
+        const retry = pendingQuotaRetry;
+        closeQrPaywallModal();
+        if (typeof retry === 'function') {
+          const q2 = loadQuotaState();
+          q2.used += 1;
+          saveQuotaState(q2);
+          updateQuotaUI();
+          retry();
+        }
+      }
+
+      async function pollOrderOnce(orderCode) {
+        if (!orderCode || autoUnlockInProgress) return;
+        try {
+          const resp = await fetch(`${PAY_API_BASE}/api/orders/${encodeURIComponent(orderCode)}`, { cache: 'no-store' });
+          if (!resp.ok) return;
+          const data = await resp.json();
+          if (data.status === 'paid' && data.unlockCode) {
+            autoUnlockInProgress = true;
+            stopAutoOrderPolling();
+            try { sessionStorage.removeItem(PENDING_ORDER_KEY); } catch (_) {}
+            // Mark the auto-generated 6-digit code redeemed globally on server
+            try {
+              await fetch(`${PAY_API_BASE}/api/codes/redeem`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ code: data.unlockCode })
+              });
+            } catch (_) {}
+            const bonus = Number(data.bonusExams) || PACK_BONUS_EXAMS;
+            applyBonusExamsAndProceed(
+              bonus,
+              `auto:${orderCode}`,
+              `🎉 Đã nhận 5.000đ tự động! Mã ${data.unlockCode} · Đã cộng +${bonus} đề!`
+            );
+            autoUnlockInProgress = false;
+          } else if (data.status === 'expired') {
+            stopAutoOrderPolling();
+            try { sessionStorage.removeItem(PENDING_ORDER_KEY); } catch (_) {}
+            initDynamicQrOrder(true);
+          }
+        } catch (_) {}
+      }
+
+      async function initDynamicQrOrder(forceNew = false) {
+        stopAutoOrderPolling();
+        autoUnlockInProgress = false;
+        setPollStatus('Đang tạo mã QR tự động...');
+
+        let order = null;
+        if (!forceNew) {
+          try {
+            const cached = JSON.parse(sessionStorage.getItem(PENDING_ORDER_KEY) || 'null');
+            if (cached && cached.orderCode && cached.qrUrl && cached.expiresAt && cached.expiresAt > Date.now() + 60000) {
+              order = cached;
+            }
+          } catch (_) {}
+        }
+
+        if (!order) {
+          try {
+            const resp = await fetch(`${PAY_API_BASE}/api/orders`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: '{}'
+            });
+            if (resp.ok) {
+              const data = await resp.json();
+              if (data.ok && data.orderCode && data.qrUrl) {
+                order = data;
+                try { sessionStorage.setItem(PENDING_ORDER_KEY, JSON.stringify(order)); } catch (_) {}
+              }
+            }
+          } catch (_) {}
+        }
+
+        if (order && order.orderCode) {
+          activeOrderCode = order.orderCode;
+          if (qrPayImg && order.qrUrl) qrPayImg.src = order.qrUrl;
+          if (qrOrderCodeText) qrOrderCodeText.textContent = order.orderCode;
+          if (qrAutoOrderBox) qrAutoOrderBox.classList.remove('hidden');
+          setPollStatus('Đang tự động chờ tiền về (3–5 giây tự mở +40 đề)...', true);
+          pollOrderOnce(order.orderCode);
+          activeOrderPollTimer = setInterval(() => {
+            if (qrPaywallModal && !qrPaywallModal.classList.contains('hidden')) {
+              pollOrderOnce(order.orderCode);
+            } else {
+              stopAutoOrderPolling();
+            }
+          }, 3000);
+        } else {
+          if (qrPayImg) qrPayImg.src = 'qr-pay.png';
+          if (qrAutoOrderBox) qrAutoOrderBox.classList.add('hidden');
+          setPollStatus('Quét QR chuyển 5.000đ rồi nhập mã 6 số từ Lâm', false);
+        }
+      }
+
+      if (btnCopyOrderCode) {
+        btnCopyOrderCode.addEventListener('click', () => {
+          const txt = (qrOrderCodeText ? qrOrderCodeText.textContent : '').trim();
+          if (!txt || txt === '...') return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(txt).catch(() => {});
+          }
+          btnCopyOrderCode.textContent = 'Đã copy!';
+          setTimeout(() => { btnCopyOrderCode.textContent = 'Copy'; }, 1800);
+        });
+      }
 
       function updateQuotaUI() {
         if (!btnOpenQuotaModal || !quotaPillText) return;
@@ -7945,17 +8100,19 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         }
         if (qrPaywallStatusText) {
           qrPaywallStatusText.textContent = isLimitReached
-            ? `Bạn đã dùng hết ${q.used}/${q.limit} đề · Quét QR chuyển 5.000đ để nhận mã 6 số (+40 đề).`
-            : `Đã dùng ${q.used}/${q.limit} đề · Chuyển 5.000đ hoặc nhập mã 6 số để cộng thêm +40 đề.`;
+            ? `Bạn đã dùng hết ${q.used}/${q.limit} đề · Quét QR chuyển 5.000đ để tự động mở +40 đề.`
+            : `Đã dùng ${q.used}/${q.limit} đề · Chuyển 5.000đ (tự động mở) hoặc nhập mã 6 số để cộng +40 đề.`;
         }
         if (qrUnlockCodeInput) qrUnlockCodeInput.value = '';
         if (qrCodeFeedback) { qrCodeFeedback.textContent = ''; qrCodeFeedback.classList.add('hidden'); }
         if (qrPaidFeedback) { qrPaidFeedback.textContent = ''; qrPaidFeedback.classList.add('hidden'); }
         qrPaywallModal.classList.remove('hidden');
         if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+        initDynamicQrOrder(false);
       }
 
       function closeQrPaywallModal() {
+        stopAutoOrderPolling();
         if (qrPaywallModal) qrPaywallModal.classList.add('hidden');
         pendingQuotaRetry = null;
       }
@@ -7985,7 +8142,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       }
 
       if (qrCodeRedeemForm) {
-        qrCodeRedeemForm.addEventListener('submit', (e) => {
+        qrCodeRedeemForm.addEventListener('submit', async (e) => {
           e.preventDefault();
           const code = (qrUnlockCodeInput ? qrUnlockCodeInput.value : '').replace(/\D/g, '').trim();
           const showErr = (msg) => {
@@ -8005,37 +8162,38 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             showErr('⚠️ Mã mở khóa phải gồm đúng 6 chữ số!');
             return;
           }
+
           const h = hashUnlockCode(code);
-          if (!VALID_UNLOCK_HASHES.has(h)) {
-            showErr('❌ Mã 6 số không đúng! Kiểm tra lại hoặc quét QR 5.000đ để nhận mã từ Lâm.');
-            return;
-          }
           const q = loadQuotaState();
-          if (q.redeemed.includes(h)) {
-            showErr('⚠️ Mã này đã được sử dụng trên thiết bị này rồi! Hãy dùng mã 6 số mới.');
+          // 1. Check 120 offline friend/manual codes first (instant, works even offline)
+          if (VALID_UNLOCK_HASHES.has(h)) {
+            if (q.redeemed.includes(h)) {
+              showErr('⚠️ Mã này đã được sử dụng trên thiết bị này rồi! Hãy dùng mã 6 số mới.');
+              return;
+            }
+            applyBonusExamsAndProceed(PACK_BONUS_EXAMS, h);
             return;
           }
 
-          q.limit += PACK_BONUS_EXAMS;
-          q.redeemed.push(h);
-          saveQuotaState(q);
-          updateQuotaUI();
+          // 2. Otherwise verify auto-generated 6-digit code against Cloud Run server
+          try {
+            const resp = await fetch(`${PAY_API_BASE}/api/codes/redeem`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ code })
+            });
+            const data = await resp.json().catch(() => ({}));
+            if (resp.ok && data.ok) {
+              applyBonusExamsAndProceed(Number(data.bonusExams) || PACK_BONUS_EXAMS, `srv:${code}`);
+              return;
+            }
+            if (resp.status === 409) {
+              showErr('⚠️ Mã 6 số này đã được sử dụng trước đó rồi!');
+              return;
+            }
+          } catch (_) {}
 
-          if (typeof window.confetti === 'function') {
-            try { window.confetti({ particleCount: 55, spread: 70, origin: { y: 0.6 }, zIndex: 9999 }); } catch (_) {}
-          }
-          showToast(`🎉 Kích hoạt thành công! Đã cộng +${PACK_BONUS_EXAMS} đề (tổng hạn mức: ${q.limit} đề).`, 'success');
-
-          const retry = pendingQuotaRetry;
-          closeQrPaywallModal();
-          if (typeof retry === 'function') {
-            // Consume 1 exam for the pending launch and open it immediately!
-            const q2 = loadQuotaState();
-            q2.used += 1;
-            saveQuotaState(q2);
-            updateQuotaUI();
-            retry();
-          }
+          showErr('❌ Mã 6 số không đúng! Kiểm tra lại hoặc quét QR 5.000đ để tự động mở +40 đề.');
         });
       }
 
