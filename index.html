@@ -7553,32 +7553,81 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         const norm = ' ' + normalizeSearchStr(trimmed).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
         const safe = norm
           .replace(/\bkhong co nhung\b/g, ' 10diem ')
+          .replace(/\bkhong the che vao dau\b/g, ' xuat sac ')
           .replace(/\bkhong the che\b/g, ' xuat sac ')
           .replace(/\bkhong che vao dau\b/g, ' xuat sac ')
           .replace(/\bkhong che duoc\b/g, ' xuat sac ')
           .replace(/\bkhong ai sanh bang\b/g, ' dinh cao ')
           .replace(/\bkhong ai bang\b/g, ' so 1 ')
-          .replace(/\bkhong doi thu\b/g, ' so 1 ');
+          .replace(/\bkhong doi thu\b/g, ' so 1 ')
+          .replace(/\bkhong con gi de noi\b/g, ' tuyet voi ');
 
         const insultTerms = [
-          'xau', 'xau trai', 'xau xi', 'xau qua', 'xau vc', 'xau vai', 'che', 'ngu', 'ngu ngoc', 'dot', 'hoc dot',
-          'ngoc', 'ga mo', 'ga', 'cut', 'chet', 'ghet', 'chan', 'te', 'te hai', 'qua te', 'do ec', 'do te', 'do',
-          'kinh tom', 'gom', 'ban thiu', 'hoi', 'luoi', 'phe', 'phe vat', 'rac', 'xao', 'xao cho', 'xao lon', 'xao ke',
-          'mat day', 'khung', 'dien', 'ham', 'cui', 'cui bap', 'beo', 'lun', 'thoi', 'con cho', 'cho', 'con lon',
-          'con heo', 'dm', 'dkm', 'dcm', 'deo', 'vl', 'vcl', 'cc', 'cac', 'buoi', 'me may', 'ba may', 'bo may',
-          'tre trau', 'vo dung', 'nham', 'nham nhi', 'boc phet', 'tam thuong', 'binh thuong', 'ao tuong', 'bot ao',
-          'khong khen', 'ko khen', 'k khen', 'eo khen', 'deo khen', 'mien khen', 'nghi khen', 'khong thich', 'ko thich', 'k thich',
-          'toi te', 'kem', 'kem coi', 'yeu kem', 'ngheo', 'hen', 'do hoi', 'bat tai', 'vo duyen', 'nhạt', 'nhat nheo',
-          'xau tinh', 'ki bo', 'keo kiet', 'gian lan', 'luu manh', 'xau ho', 'ugly', 'stupid', 'dumb', 'bad', 'worst', 'trash', 'loser'
+          // Chê ngoại hình / bản thân
+          'xau', 'xau trai', 'xau xi', 'xau qua', 'xau vc', 'xau vai', 'xau vl', 'xau dien', 'xau ho', 'xau tinh', 'xau xa',
+          'den thui', 'map', 'map u', 'beo', 'beo phi', 'lun', 'lun tit', 'om nhom', 'gia chat', 'hoi', 'hoi ham', 'thoi', 'thoi na',
+          'ban', 'ban thiu', 'o ban', 'o de', 'di hom', 'quai vat', 'gom', 'ghom', 'kinh tom', 'kinh di', 'ghe tom', 'buon non', 'mac oi',
+          // Chê học lực / năng lực
+          'che', 'ngu', 'ngu ngoc', 'ngu si', 'dot', 'hoc dot', 'ngoc', 'dan', 'dan don', 'ngao', 'ngao ngo', 'ga', 'ga mo',
+          'cui', 'cui bap', 'phe', 'phe vat', 'rac', 'rac ruoi', 'kem', 'kem coi', 'yeu kem', 'te', 'te hai', 'qua te', 'toi te',
+          'do', 'do ec', 'do te', 'do hoi', 'tham hoa', 'vo dung', 'vo tich su', 'bat tai', 'chan', 'chan ngat', 'nhat', 'nhat nheo',
+          'nham', 'nham nhi', 'xam', 'xam xi', 'xam lon', 'tao lao', 'het cuu', 'bo phe', 'mat goc', 'rot', 'liet', '0 diem', 'khong diem', 'am diem',
+          // Nói đểu / cà khịa / mỉa mai / miễn cưỡng
+          'xao', 'xao cho', 'xao lon', 'xao ke', 'xao su', 'xao tra', 'boc phet', 'no qua', 'chem gio',
+          'ao', 'ao tuong', 'ao ma', 'ao game', 'bot ao', 'tinh lai', 'nam mo', 'mo di', 'mo a', 'trong mo',
+          'kieu', 'kieu cang', 'chanh', 'chanh cho', 'tinh tuong', 'ra ve', 'lam mau', 'song ao', 'ca khia', 'noi deu', 'mia mai', 'da deu',
+          'tuoi gi', 'tuoi tep', 'tuoi tom', 'tu nhan', 'tu khen', 'tu suong', 'tu luyen', 'tu huyen',
+          'doi tra', 'gia tao', 'gia doi', 'gia vo', 'thao mai', 'ninh', 'ep', 'bat ep', 'bi ep', 'ep buoc', 'bat khen',
+          'khen cho co', 'khen dai', 'khen bua', 'khen dieu', 'khen gia', 'noi doi', 'noi nguoc', 'nguoc lai', 'nguoc doi',
+          'khong that', 'ko that', 'k that', 'hong that', 'hong dep', 'hok dep', 'hem dep', 'k0 dep', '0 dep',
+          'tre trau', 'suu nhi', 'vo duyen', 'vo hoc', 'vo van hoa', 'mat day', 'luu manh', 'ki bo', 'keo kiet', 'ich ky', 'tham lam', 'doc ac',
+          'luoi', 'luoi bieng', 'tho lo', 'dien', 'khung', 'ham', 'tam than', 'benh hoan', 'bien thai', 'dieu ngoa', 'que mua', 'phen', 'lua dao', 'bip', 'bip bom',
+          'tam thuong', 'binh thuong', 'thuong thoi', 'cung thuong', 'tam tam', 'duoc cai mom', 'chi duoc cai', 'thoi di', 'mac cuoi', 'buon cuoi', 'cuoi ia', 'cuoi chet',
+          'khong khen', 'ko khen', 'k khen', 'eo khen', 'deo khen', 'mien khen', 'nghi khen', 'khong thich', 'ko thich', 'k thich', 'ghet', 'cut', 'chet', 'chui',
+          // Tục / chửi bậy
+          'dm', 'dkm', 'dcm', 'dmm', 'deo', 'eo', 'vl', 'vcl', 'vkl', 'cc', 'cl', 'clm', 'cac', 'buoi', 'dit', 'duma', 'dume',
+          'con cho', 'cho', 'con lon', 'con heo', 'me may', 'ba may', 'bo may', 'cha may', 'thang cho', 'thang ngu', 'con dien',
+          // Tiếng Anh chê / đểu
+          'ugly', 'stupid', 'dumb', 'idiot', 'bad', 'worst', 'trash', 'garbage', 'loser', 'noob', 'suck', 'sucks', 'hate',
+          'fake', 'lie', 'liar', 'cap', 'nope', 'nah', 'mid', 'cringe', 'gross', 'boring', 'lame', 'wtf', 'stfu', 'fuck', 'shit', 'bitch'
         ];
         for (const bad of insultTerms) {
           if (safe.includes(` ${bad} `)) return true;
         }
-        const negatedPraise = /\b(?:khong|ko|k|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao)\s+(?:co\s+|he\s+|duoc\s+|phai\s+)?(?:dep|xinh|gioi|thong minh|dinh|pro|vip|xin|tuyet|ngau|cute|de thuong|tot|hay|so 1|nhat|hoan hao|soai ca|nam than|thien tai|chat|xuat sac|dang yeu|uy tin|sieu|tai|ga lang|tinh te)\b/;
-        return negatedPraise.test(safe);
+
+        const praiseWord = '(?:dep|xinh|gioi|thong minh|dinh|pro|vip|xin|tuyet|ngau|cute|de thuong|tot|hay|so 1|nhat|hoan hao|soai ca|nam than|thien tai|chat|xuat sac|dang yeu|uy tin|sieu|tai|ga lang|tinh te)';
+        // 1. Phủ định TRƯỚC từ khen (vd: "không đẹp trai", "chẳng giỏi", "đâu có đẹp", "hổng đẹp", "làm gì đẹp", "chưa chắc giỏi")
+        const negBefore = new RegExp(`\\b(?:khong|ko|k|k0|0|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao|het|mat|bot|hong|hok|hem|nghi|mien)\\s+(?:co\\s+|he\\s+|duoc\\s+|phai\\s+|thay\\s+|gi\\s+|chac\\s+)?${praiseWord}\\b`);
+        if (negBefore.test(safe)) return true;
+
+        // 2. Phủ định / hỏi đểu SAU từ khen (vd: "m có đẹp đâu", "đẹp trai gì đâu", "giỏi chỗ nào", "đẹp mới lạ", "đẹp nỗi gì", "đẹp nổi không", "đẹp cái quần")
+        const negAfter = new RegExp(`\\b${praiseWord}(?:\\s+\\S+){0,2}\\s+(?:dau|gi dau|cai gi|noi gi|cho nao|o dau|moi la|ti nao|chut nao|cai quan|cai dau|con khi|bang ai|noi khong|noi ko|duoc may|lam dau|chac)\\b`);
+        if (negAfter.test(safe)) return true;
+
+        // 3. Cấu trúc phủ định ngược tiếng Việt: "có ... đâu", "được ... đâu", "thấy ... đâu", "làm gì có ..."
+        if (/\b(?:co|duoc|thay)\s+\S+(?:\s+\S+){0,3}\s+dau\b/.test(safe)) return true;
+        if (/\blam gi co\b/.test(safe)) return true;
+
+        return false;
       }
 
-      // Unlock button click -> Check insult -> 1.5s Confetti + Success Message + Notify Lâm + Close Overlay
+      function hasGenuinePraiseTone(rawText) {
+        const trimmed = String(rawText || '').trim();
+        if (!trimmed) return true; // Optional when left empty
+        const norm = ' ' + normalizeSearchStr(trimmed).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+        const positiveHints = [
+          'dep', 'soai ca', 'nam than', 'cuc pham', 'xinh', 'gioi', 'thong minh', 'thien tai',
+          'dinh', 'pro', 'vip', 'xin', 'tuyet', 'so 1', 'so mot', 'nhat', 'top 1', 'xuat sac',
+          'chat', 'ngau', 'cute', 'de thuong', 'dang yeu', 'tot', 'hien', 'tam ly', 'hao phong',
+          'ga lang', 'tinh te', 'sieu', 'ba dao', 'het nuoc cham', '10 diem', 'muoi diem', '100',
+          'chuan', 'uy tin', 'hay', 'vua', 'trum', 'idol', 'than tuong', 'hoan hao', 'yeu', 'thuong',
+          'quy', 'men', 'cam on', 'chuc', 'dai ca', 'sep', 'ngon', 'on ap', 'chan ai', 'dung', 'that',
+          'handsome', 'smart', 'genius', 'best', 'goat', 'cool', 'awesome', 'amazing', 'perfect', 'king', 'love', 'nice', 'great', 'good', 'thanks', 'thank'
+        ];
+        return positiveHints.some(p => norm.includes(` ${p} `));
+      }
+
+      // Unlock button click -> Check insult/sarcasm -> 1.5s Confetti + Success Message + Notify Lâm + Close Overlay
       if (btnVerifyUnlock) {
         btnVerifyUnlock.addEventListener('click', () => {
           if (verifyUnlockedBusy) return;
@@ -7594,13 +7643,19 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             return;
           }
 
-          // Block insults / criticism in name or message!
-          if (detectInsultInMessage(nameVal) || detectInsultInMessage(msgVal)) {
-            const roastMsgs = [
-              '🚫 Phát hiện chê bai / cà khịa anh Lâm! Không mở đề cho đâu nha — xóa hoặc khen lại tử tế đi!',
-              '⚠️ Hệ thống phát hiện lời nhắn sai sự thật (dám chê anh Lâm)! Sửa lại lời khen mới được vào làm bài!',
-              '😤 Ơ kìa nhắn chê anh Lâm mà đòi vào làm đề à? Sửa lại cho ngoan thì hệ thống mới mở khóa nha!'
-            ];
+          // Block insults / sarcasm / nói đểu in name or message!
+          const isInsult = detectInsultInMessage(nameVal) || detectInsultInMessage(msgVal);
+          const isSuspiciousMsg = Boolean(msgVal) && !hasGenuinePraiseTone(msgVal);
+          if (isInsult || isSuspiciousMsg) {
+            const roastMsgs = isInsult
+              ? [
+                  '🚫 Phát hiện chê bai / nói đểu anh Lâm! Khóa cứng không mở đề đâu nha — xóa hoặc khen lại tử tế đi!',
+                  '⚠️ Cảnh báo nói đểu sai sự thật về anh Lâm! Sửa lại lời khen chân thành mới được vào làm bài!',
+                  '😤 Ơ kìa cà khịa anh Lâm mà đòi vào làm đề à? Khen lại cho ngoan thì hệ thống mới mở khóa nha!'
+                ]
+              : [
+                  '🤨 Nghi vấn nói đểu hoặc khen không thật lòng! Hoặc để trống, hoặc gõ lời khen thật tâm gửi anh Lâm nha!'
+                ];
             if (msgWarn) {
               msgWarn.textContent = roastMsgs[Math.floor(Math.random() * roastMsgs.length)];
               msgWarn.classList.remove('hidden');
@@ -7610,11 +7665,11 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
               void msgBox.offsetWidth;
               msgBox.classList.add('gate-shake');
             }
-            // Snitch to Lâm once per unique insult message!
+            // Snitch to Lâm once per unique blocked message!
             const insultSig = `${nameVal}|${msgVal}`;
             if (insultSig !== lastSnitchedInsult) {
               lastSnitchedInsult = insultSig;
-              sendNotificationToLam(nameVal || 'Bạn ẩn danh', `[BỊ CHẶN VÌ DÁM CHÊ] ${msgVal || nameVal}`, trollPullCount);
+              sendNotificationToLam(nameVal || 'Bạn ẩn danh', `[BỊ CHẶN VÌ CHÊ / NÓI ĐỂU] ${msgVal || nameVal}`, trollPullCount);
             }
             return;
           }
