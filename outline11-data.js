@@ -7229,10 +7229,3333 @@ window.OUTLINE_11_SUBJECTS = [
     "shortName": "GDQP&AN 11",
     "icon": "shield-check",
     "color": "teal",
-    "status": "pending",
-    "title": "Đề cương Cuối HK I — Giáo dục Quốc phòng và An ninh 11",
-    "summary": "Chờ bạn gửi file/ảnh đề cương Giáo dục QP&AN 11",
-    "questions": [],
+    "status": "ready",
+    "school": "Đề cương Cuối HK I · Năm học 2026–2027",
+    "title": "Đề cương Ôn tập Cuối HK I — Giáo dục QP&AN 11 (Chính thức)",
+    "summary": "60 câu Phần I (4 chọn 1) · 20 câu Phần II Đúng/Sai (80 mệnh đề · Bài 1–6)",
+    "duration": 45,
+    "questions": [
+      {
+        "id": "dc-gdqp11-q1",
+        "origNum": 1,
+        "part": 1,
+        "chapter": "Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Mục tiêu cơ bản của Chiến lược bảo vệ Tổ quốc trong tình hình mới là bảo vệ vững chắc",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q1-o1",
+            "origLetter": "A",
+            "text": "độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q1-o2",
+            "origLetter": "B",
+            "text": "độc lập, chủ quyền, toàn vẹn lãnh thổ và liên minh đa quốc gia.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q1-o3",
+            "origLetter": "C",
+            "text": "độc lập, chủ quyền, thống nhất và mở rộng hải phận quốc tế.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q1-o4",
+            "origLetter": "D",
+            "text": "độc lập, chủ quyền, toàn vẹn lãnh thổ và phát triển kinh tế tư nhân.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia: độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q2",
+        "origNum": 2,
+        "part": 1,
+        "chapter": "Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quan điểm chỉ đạo xuyên suốt của Đảng đối với sự nghiệp bảo vệ Tổ quốc là giữ vững sự lãnh đạo",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q2-o1",
+            "origLetter": "A",
+            "text": "gián tiếp thông qua các tổ chức hợp tác quân sự khu vực.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q2-o2",
+            "origLetter": "B",
+            "text": "trực tiếp, tuyệt đối về mọi mặt đối với lực lượng vũ trang.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q2-o3",
+            "origLetter": "C",
+            "text": "luân phiên theo từng nhiệm kỳ công tác của chính quyền địa phương.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q2-o4",
+            "origLetter": "D",
+            "text": "phối hợp song phương bình đẳng với các nước láng giềng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia: trực tiếp, tuyệt đối về mọi mặt đối với lực lượng vũ trang."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q3",
+        "origNum": 3,
+        "part": 1,
+        "chapter": "Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Theo Chiến lược bảo vệ Tổ quốc, những ai tôn trọng độc lập, chủ quyền, thiết lập quan hệ hữu nghị với Việt Nam đều là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q3-o1",
+            "origLetter": "A",
+            "text": "đồng minh chiến lược.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q3-o2",
+            "origLetter": "B",
+            "text": "đối thủ tiềm tàng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q3-o3",
+            "origLetter": "C",
+            "text": "đối tác hợp tác.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q3-o4",
+            "origLetter": "D",
+            "text": "lực lượng trung lập.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia: đối tác hợp tác."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q4",
+        "origNum": 4,
+        "part": 1,
+        "chapter": "Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Chủ quyền lãnh thổ quốc gia là quyền tối cao, tuyệt đối, hoàn toàn và riêng biệt của quốc gia đối với",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q4-o1",
+            "origLetter": "A",
+            "text": "các vùng hải phận quốc tế và khoảng không vũ trụ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q4-o2",
+            "origLetter": "B",
+            "text": "toàn bộ các quốc gia láng giềng trong cùng khu vực.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q4-o3",
+            "origLetter": "C",
+            "text": "các công trình xây dựng thuộc quyền sở hữu cá nhân.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q4-o4",
+            "origLetter": "D",
+            "text": "lãnh thổ và toàn bộ cộng đồng dân cư của quốc gia đó.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia: lãnh thổ và toàn bộ cộng đồng dân cư của quốc gia đó."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q5",
+        "origNum": 5,
+        "part": 1,
+        "chapter": "Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Biên giới quốc gia nước Cộng hòa xã hội chủ nghĩa Việt Nam bao gồm các bộ phận cấu thành nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q5-o1",
+            "origLetter": "A",
+            "text": "Biên giới đất liền, trên biển, trong lòng đất và trên không.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q5-o2",
+            "origLetter": "B",
+            "text": "Biên giới đất liền, vùng nội thủy, vùng tiếp giáp và trên không.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q5-o3",
+            "origLetter": "C",
+            "text": "Biên giới đất liền, vùng đặc quyền kinh tế, thềm lục địa và lòng đất.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q5-o4",
+            "origLetter": "D",
+            "text": "Biên giới trên biển, vùng trời quốc tế, thềm lục địa và đất liền.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 1: Bảo vệ chủ quyền lãnh thổ, biên giới quốc gia: Biên giới đất liền, trên biển, trong lòng đất và trên không."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q6",
+        "origNum": 6,
+        "part": 1,
+        "chapter": "Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Theo Luật Nghĩa vụ quân sự, độ tuổi đăng ký nghĩa vụ quân sự lần đầu đối với công dân nam là từ đủ",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q6-o1",
+            "origLetter": "A",
+            "text": "16 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q6-o2",
+            "origLetter": "B",
+            "text": "17 tuổi.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q6-o3",
+            "origLetter": "C",
+            "text": "18 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q6-o4",
+            "origLetter": "D",
+            "text": "20 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh: 17 tuổi."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q7",
+        "origNum": 7,
+        "part": 1,
+        "chapter": "Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Độ tuổi gọi nhập ngũ thông thường đối với công dân nam trong thời bình được quy định là từ đủ 18 tuổi đến hết",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q7-o1",
+            "origLetter": "A",
+            "text": "23 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q7-o2",
+            "origLetter": "B",
+            "text": "24 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q7-o3",
+            "origLetter": "C",
+            "text": "25 tuổi.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q7-o4",
+            "origLetter": "D",
+            "text": "27 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh: 25 tuổi."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q8",
+        "origNum": 8,
+        "part": 1,
+        "chapter": "Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Đối với công dân nam được tạm hoãn gọi nhập ngũ vì lý do đang học đại học, cao đẳng thì độ tuổi gọi nhập ngũ kéo dài đến hết",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q8-o1",
+            "origLetter": "A",
+            "text": "24 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q8-o2",
+            "origLetter": "B",
+            "text": "25 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q8-o3",
+            "origLetter": "C",
+            "text": "26 tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q8-o4",
+            "origLetter": "D",
+            "text": "27 tuổi.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh: 27 tuổi."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q9",
+        "origNum": 9,
+        "part": 1,
+        "chapter": "Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thời hạn phục vụ tại ngũ trong thời bình của hạ sĩ quan, binh sĩ Quân đội nhân dân Việt Nam là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q9-o1",
+            "origLetter": "A",
+            "text": "24 tháng.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q9-o2",
+            "origLetter": "B",
+            "text": "18 tháng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q9-o3",
+            "origLetter": "C",
+            "text": "12 tháng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q9-o4",
+            "origLetter": "D",
+            "text": "36 tháng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh: 24 tháng."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q10",
+        "origNum": 10,
+        "part": 1,
+        "chapter": "Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trường hợp nào sau đây công dân được miễn gọi nhập ngũ trong thời bình theo quy định của Luật Nghĩa vụ quân sự?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q10-o1",
+            "origLetter": "A",
+            "text": "Đang là học sinh học tại các trường trung học phổ thông.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q10-o2",
+            "origLetter": "B",
+            "text": "Con của liệt sĩ, con của thương binh hạng một.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q10-o3",
+            "origLetter": "C",
+            "text": "Đang theo học hệ chính quy tại các trường đại học.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q10-o4",
+            "origLetter": "D",
+            "text": "Lao động duy nhất trực tiếp nuôi dưỡng bố mẹ yếu.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 2: Luật Nghĩa vụ quân sự và trách nhiệm của học sinh: Con của liệt sĩ, con của thương binh hạng một."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q11",
+        "origNum": 11,
+        "part": 1,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Theo Bộ luật Hình sự, tội phạm được xác định là hành vi nguy hiểm cho xã hội do ai thực hiện?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q11-o1",
+            "origLetter": "A",
+            "text": "Chỉ do các tổ chức phi chính phủ nước ngoài thực hiện.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q11-o2",
+            "origLetter": "B",
+            "text": "Chỉ do các cán bộ công chức nhà nước thực hiện.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q11-o3",
+            "origLetter": "C",
+            "text": "Do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q11-o4",
+            "origLetter": "D",
+            "text": "Do các doanh nghiệp tư nhân hoạt động tại địa phương thực hiện.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập: Do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q12",
+        "origNum": 12,
+        "part": 1,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Một trong bốn hình thức, cách thức hoạt động phổ biến của tội phạm hiện nay là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q12-o1",
+            "origLetter": "A",
+            "text": "hoạt động hoàn toàn công khai tại đô thị.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q12-o2",
+            "origLetter": "B",
+            "text": "chỉ hoạt động ở khu vực biên giới hải đảo.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q12-o3",
+            "origLetter": "C",
+            "text": "không bao giờ sử dụng các phương tiện kỹ thuật.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q12-o4",
+            "origLetter": "D",
+            "text": "sử dụng công nghệ cao để thực hiện hành vi phạm tội.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập: sử dụng công nghệ cao để thực hiện hành vi phạm tội."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q13",
+        "origNum": 13,
+        "part": 1,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Tội phạm sử dụng công nghệ cao có đặc điểm nổi bật nào sau đây trên môi trường số?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q13-o1",
+            "origLetter": "A",
+            "text": "Tính chất phi không gian, ẩn danh và lan truyền rất nhanh.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q13-o2",
+            "origLetter": "B",
+            "text": "Tính chất công khai, rõ danh tính và lan truyền rất chậm.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q13-o3",
+            "origLetter": "C",
+            "text": "Chỉ tác động trực tiếp đến người gia nhập quân ngũ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q13-o4",
+            "origLetter": "D",
+            "text": "Chỉ gây thiệt hại nhỏ về tài sản cá nhân.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập: Tính chất phi không gian, ẩn danh và lan truyền rất nhanh."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q14",
+        "origNum": 14,
+        "part": 1,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Tệ nạn xã hội nào sau đây được xác định là hiểm họa lớn tàn phá sức khỏe, nòi giống và làm phát sinh nhiều tội phạm khác?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q14-o1",
+            "origLetter": "A",
+            "text": "Tệ nạn mê tín dị đoan.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q14-o2",
+            "origLetter": "B",
+            "text": "Tệ nạn ma túy.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q14-o3",
+            "origLetter": "C",
+            "text": "Tệ nạn cờ bạc.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q14-o4",
+            "origLetter": "D",
+            "text": "Tệ nạn mại dâm.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập: Tệ nạn ma túy."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q15",
+        "origNum": 15,
+        "part": 1,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hành vi nào sau đây bị Luật An ninh mạng nghiêm cấm thực hiện trên môi trường số?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q15-o1",
+            "origLetter": "A",
+            "text": "Tìm kiếm thông tin học tập trên cổng điện tử chính phủ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q15-o2",
+            "origLetter": "B",
+            "text": "Sử dụng hộp thư điện tử gửi bài tập cho giáo viên.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q15-o3",
+            "origLetter": "C",
+            "text": "Chiếm đoạt tài sản, lừa đảo thông qua mạng xã hội.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q15-o4",
+            "origLetter": "D",
+            "text": "Tra cứu văn bản quy phạm pháp luật công khai.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập: Chiếm đoạt tài sản, lừa đảo thông qua mạng xã hội."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q16",
+        "origNum": 16,
+        "part": 1,
+        "chapter": "Bài 4: Vi phạm pháp luật bảo vệ môi trường",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Khái niệm môi trường theo Luật Bảo vệ môi trường bao gồm các yếu tố nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q16-o1",
+            "origLetter": "A",
+            "text": "Chỉ gồm các yếu tố sinh học tự nhiên bao quanh con người.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q16-o2",
+            "origLetter": "B",
+            "text": "Chỉ gồm các công trình hạ tầng do con người xây dựng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q16-o3",
+            "origLetter": "C",
+            "text": "Chỉ gồm các tài nguyên khoáng sản trong lòng đất.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q16-o4",
+            "origLetter": "D",
+            "text": "Các yếu tố vật chất tự nhiên và nhân tạo quan hệ thiết thực với nhau bao quanh con người.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 4: Vi phạm pháp luật bảo vệ môi trường: Các yếu tố vật chất tự nhiên và nhân tạo quan hệ thiết thực với nhau bao quanh con người."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q17",
+        "origNum": 17,
+        "part": 1,
+        "chapter": "Bài 4: Vi phạm pháp luật bảo vệ môi trường",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trạng thái suy giảm về số lượng, chất lượng của thành phần môi trường gây ảnh hưởng xấu đến con người được gọi là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q17-o1",
+            "origLetter": "A",
+            "text": "suy thoái môi trường.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q17-o2",
+            "origLetter": "B",
+            "text": "sự cố môi trường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q17-o3",
+            "origLetter": "C",
+            "text": "ô nhiễm môi trường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q17-o4",
+            "origLetter": "D",
+            "text": "an ninh môi trường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 4: Vi phạm pháp luật bảo vệ môi trường: suy thoái môi trường."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q18",
+        "origNum": 18,
+        "part": 1,
+        "chapter": "Bài 4: Vi phạm pháp luật bảo vệ môi trường",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sự cố xảy ra trong quá trình hoạt động của con người hoặc biến đổi bất thường của tự nhiên gây ô nhiễm nghiêm trọng là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q18-o1",
+            "origLetter": "A",
+            "text": "suy thoái môi trường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q18-o2",
+            "origLetter": "B",
+            "text": "sự cố môi trường.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q18-o3",
+            "origLetter": "C",
+            "text": "ô nhiễm môi trường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q18-o4",
+            "origLetter": "D",
+            "text": "biến đổi khí hậu.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 4: Vi phạm pháp luật bảo vệ môi trường: sự cố môi trường."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q19",
+        "origNum": 19,
+        "part": 1,
+        "chapter": "Bài 4: Vi phạm pháp luật bảo vệ môi trường",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hành vi nào sau đây bị nghiêm cấm trong hoạt động bảo vệ môi trường theo quy định của pháp luật?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q19-o1",
+            "origLetter": "A",
+            "text": "Gom rác thải sinh hoạt đúng nơi quy định của địa phương.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q19-o2",
+            "origLetter": "B",
+            "text": "Trồng cây gây rừng bảo vệ các khu di sản thiên nhiên.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q19-o3",
+            "origLetter": "C",
+            "text": "Xả thải chưa qua xử lý đạt quy chuẩn kỹ thuật ra môi trường.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q19-o4",
+            "origLetter": "D",
+            "text": "Tái chế rác thải nhựa theo công nghệ hiện đại.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 4: Vi phạm pháp luật bảo vệ môi trường: Xả thải chưa qua xử lý đạt quy chuẩn kỹ thuật ra môi trường."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q20",
+        "origNum": 20,
+        "part": 1,
+        "chapter": "Bài 4: Vi phạm pháp luật bảo vệ môi trường",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Việc truy cứu trách nhiệm hình sự đối với các tội phạm về môi trường được quy định cụ thể trong văn bản nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q20-o1",
+            "origLetter": "A",
+            "text": "Luật Bảo vệ môi trường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q20-o2",
+            "origLetter": "B",
+            "text": "Luật Xử lý vi phạm hành chính.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q20-o3",
+            "origLetter": "C",
+            "text": "Bộ luật Dân sự.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q20-o4",
+            "origLetter": "D",
+            "text": "Bộ luật Hình sự.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 4: Vi phạm pháp luật bảo vệ môi trường: Bộ luật Hình sự."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q21",
+        "origNum": 21,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Phòng không nhân dân là một nội dung quan trọng của công tác quốc phòng, quân sự, được tổ chức thực hiện trong",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q21-o1",
+            "origLetter": "A",
+            "text": "khu vực phòng thủ.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q21-o2",
+            "origLetter": "B",
+            "text": "vùng biển quốc tế.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q21-o3",
+            "origLetter": "C",
+            "text": "căn cứ nước ngoài.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q21-o4",
+            "origLetter": "D",
+            "text": "khu kinh tế mở.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: khu vực phòng thủ."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q22",
+        "origNum": 22,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Lực lượng thực hiện nhiệm vụ phòng không nhân dân bao gồm các thành phần nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q22-o1",
+            "origLetter": "A",
+            "text": "Lực lượng bộ đội chủ lực và bộ đội biên phòng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q22-o2",
+            "origLetter": "B",
+            "text": "Lực lượng nòng cốt và lực lượng rộng rãi.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q22-o3",
+            "origLetter": "C",
+            "text": "Lực lượng công an xã và dân quân tự vệ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q22-o4",
+            "origLetter": "D",
+            "text": "Lực lượng sĩ quan dự bị và hạ sĩ quan.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Lực lượng nòng cốt và lực lượng rộng rãi."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q23",
+        "origNum": 23,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Mục tiêu tiến công đường không chủ yếu của địch khi đánh phá lãnh thổ nước ta thường là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q23-o1",
+            "origLetter": "A",
+            "text": "các rừng nguyên sinh rậm rạp.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q23-o2",
+            "origLetter": "B",
+            "text": "các vùng biển khơi xa bờ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q23-o3",
+            "origLetter": "C",
+            "text": "trụ sở cơ quan lãnh đạo, trung tâm thông tin, khu công nghiệp quốc phòng.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q23-o4",
+            "origLetter": "D",
+            "text": "các hải đảo hoang không có người sinh sống.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: trụ sở cơ quan lãnh đạo, trung tâm thông tin, khu công nghiệp quốc phòng."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q24",
+        "origNum": 24,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thủ đoạn tiến công đường không bằng vũ khí công nghệ cao của địch có đặc điểm nổi bật nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q24-o1",
+            "origLetter": "A",
+            "text": "Công khai thời gian tiến công trên báo chí.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q24-o2",
+            "origLetter": "B",
+            "text": "Chỉ tiến công ban ngày, không tiến công ban đêm.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q24-o3",
+            "origLetter": "C",
+            "text": "Di chuyển chậm và chỉ đánh theo một hướng duy nhất.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q24-o4",
+            "origLetter": "D",
+            "text": "Tăng cường trinh sát, bất ngờ, tiến công từ nhiều hướng, ồ ạt cả ngày đêm.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Tăng cường trinh sát, bất ngờ, tiến công từ nhiều hướng, ồ ạt cả ngày đêm."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q25",
+        "origNum": 25,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hoạt động phòng không nhân dân trong thời bình tập trung chủ yếu vào nhiệm vụ nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q25-o1",
+            "origLetter": "A",
+            "text": "Xây dựng kế hoạch, công trình phòng không và tuyên truyền giáo dục.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q25-o2",
+            "origLetter": "B",
+            "text": "Tiến hành đánh trả trực tiếp máy bay chiến đấu của địch.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q25-o3",
+            "origLetter": "C",
+            "text": "Sơ tán toàn bộ dân cư đô thị về vùng nông thôn sinh sống.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q25-o4",
+            "origLetter": "D",
+            "text": "Tháo gỡ bom đạn còn sót lại sau các đợt tiến công.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Xây dựng kế hoạch, công trình phòng không và tuyên truyền giáo dục."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q26",
+        "origNum": 26,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Khi nghe tín hiệu báo động phòng không, hành động nhanh chóng và an toàn nhất của người dân là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q26-o1",
+            "origLetter": "A",
+            "text": "đứng giữa sân xem máy bay chiến đấu.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q26-o2",
+            "origLetter": "B",
+            "text": "di chuyển ngay xuống hầm ẩn nấp hoặc nơi an toàn.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q26-o3",
+            "origLetter": "C",
+            "text": "chạy ra đường đông người để quan sát tình hình.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q26-o4",
+            "origLetter": "D",
+            "text": "quay video đăng tải lên mạng xã hội.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: di chuyển ngay xuống hầm ẩn nấp hoặc nơi an toàn."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q27",
+        "origNum": 27,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Đang học trong lớp nghe tín hiệu báo động tiến công đường không, học sinh cần xử lý như thế nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q27-o1",
+            "origLetter": "A",
+            "text": "Bỏ chạy tán loạn ra khỏi cổng trường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q27-o2",
+            "origLetter": "B",
+            "text": "Trèo lên mái nhà trường để quan sát.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q27-o3",
+            "origLetter": "C",
+            "text": "Giữ bình tĩnh, ẩn nấp dưới gầm bàn hoặc xuống hầm sơ tán theo hướng dẫn.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q27-o4",
+            "origLetter": "D",
+            "text": "Tập trung ra giữa sân trường đứng thành hàng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Giữ bình tĩnh, ẩn nấp dưới gầm bàn hoặc xuống hầm sơ tán theo hướng dẫn."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q28",
+        "origNum": 28,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hành động nào dưới đây thể hiện đúng trách nhiệm của học sinh khi tham gia hoạt động phòng không nhân dân?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q28-o1",
+            "origLetter": "A",
+            "text": "Tự ý tháo gỡ các vật nổ nguy hiểm.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q28-o2",
+            "origLetter": "B",
+            "text": "Lan truyền tin đồn thất thiệt về bom đạn.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q28-o3",
+            "origLetter": "C",
+            "text": "Chống đối lệnh sơ tán của chính quyền địa phương.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q28-o4",
+            "origLetter": "D",
+            "text": "Chấp hành hướng dẫn sơ tán và học tập kỹ năng phòng tránh bom đạn.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Chấp hành hướng dẫn sơ tán và học tập kỹ năng phòng tránh bom đạn."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q29",
+        "origNum": 29,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Lực lượng nòng cốt trong tổ chức phòng không nhân dân tại địa phương bao gồm",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q29-o1",
+            "origLetter": "A",
+            "text": "bộ đội địa phương, dân quân tự vệ và lực lượng chuyên trách.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q29-o2",
+            "origLetter": "B",
+            "text": "toàn thể học sinh, sinh viên trên địa bàn.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q29-o3",
+            "origLetter": "C",
+            "text": "các tổ chức phi chính phủ và người nước ngoài.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q29-o4",
+            "origLetter": "D",
+            "text": "các doanh nghiệp tư nhân hoạt động tại địa phương.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: bộ đội địa phương, dân quân tự vệ và lực lượng chuyên trách."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q30",
+        "origNum": 30,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Một trong những vị trí, chức năng quan trọng của phòng không nhân dân là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q30-o1",
+            "origLetter": "A",
+            "text": "thay thế hoàn toàn bộ đội chủ lực trong chiến đấu.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q30-o2",
+            "origLetter": "B",
+            "text": "bảo vệ an toàn tính mạng, tài sản của nhân dân và cơ quan.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q30-o3",
+            "origLetter": "C",
+            "text": "điều hành toàn bộ hoạt động kinh tế địa phương.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q30-o4",
+            "origLetter": "D",
+            "text": "xây dựng các hệ thống đường giao thông đường bộ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: bảo vệ an toàn tính mạng, tài sản của nhân dân và cơ quan."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q31",
+        "origNum": 31,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Vũ khí công nghệ cao thường được địch sử dụng trong tiến công đường không gồm",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q31-o1",
+            "origLetter": "A",
+            "text": "súng trường, lựu đạn đạn dược thông thường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q31-o2",
+            "origLetter": "B",
+            "text": "pháo binh mặt đất và mìn chống tăng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q31-o3",
+            "origLetter": "C",
+            "text": "tên lửa hành trình, bom có điều khiển từ xa.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q31-o4",
+            "origLetter": "D",
+            "text": "các loại vũ khí thô sơ tự chế.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: tên lửa hành trình, bom có điều khiển từ xa."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q32",
+        "origNum": 32,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Việc tổ chức quan sát, trinh sát phát hiện máy bay địch trong PKND nhằm mục đích gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q32-o1",
+            "origLetter": "A",
+            "text": "Để quay phim tư liệu cho báo chí.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q32-o2",
+            "origLetter": "B",
+            "text": "Để đếm số lượng máy bay địch.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q32-o3",
+            "origLetter": "C",
+            "text": "Để thu hút máy bay địch về phía mình.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q32-o4",
+            "origLetter": "D",
+            "text": "Để kịp thời phát tín hiệu báo động phòng tránh và đánh trả.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Để kịp thời phát tín hiệu báo động phòng tránh và đánh trả."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q33",
+        "origNum": 33,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Tín hiệu báo động phòng không thường được phát bằng phương tiện nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q33-o1",
+            "origLetter": "A",
+            "text": "Còi hú, kèn, chuông, loa phóng thanh.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q33-o2",
+            "origLetter": "B",
+            "text": "Đốt lửa phát khói đen trên đỉnh núi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q33-o3",
+            "origLetter": "C",
+            "text": "Bắn đạn pháo sáng lên không trung.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q33-o4",
+            "origLetter": "D",
+            "text": "Đánh trống hội tại các đình làng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Còi hú, kèn, chuông, loa phóng thanh."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q34",
+        "origNum": 34,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Yêu cầu quan trọng nhất đối với hầm ẩn nấp phòng không nhân dân là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q34-o1",
+            "origLetter": "A",
+            "text": "phải có trang trí đẹp mắt và tiện nghi sang trọng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q34-o2",
+            "origLetter": "B",
+            "text": "phải có kết cấu chắc chắn, chịu được áp lực bom đạn và thông thoáng.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q34-o3",
+            "origLetter": "C",
+            "text": "phải xây dựng rộng lớn cho hàng nghìn người ở.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q34-o4",
+            "origLetter": "D",
+            "text": "phải sơn màu đỏ rực rỡ để dễ nhận biết.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: phải có kết cấu chắc chắn, chịu được áp lực bom đạn và thông thoáng."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q35",
+        "origNum": 35,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sau đợt tiến công đường không của địch, lực lượng PKND cần tập trung thực hiện công tác gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q35-o1",
+            "origLetter": "A",
+            "text": "Tổ chức các lễ hội ăn mừng ngay tại chỗ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q35-o2",
+            "origLetter": "B",
+            "text": "Bỏ mặc hiện trường cho người dân tự xử lý.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q35-o3",
+            "origLetter": "C",
+            "text": "Cứu thương, dập tắt cháy, khắc phục hậu quả và ổn định đời sống.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q35-o4",
+            "origLetter": "D",
+            "text": "Giải tán toàn bộ các lực lượng phòng không.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Cứu thương, dập tắt cháy, khắc phục hậu quả và ổn định đời sống."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q36",
+        "origNum": 36,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thế trận phòng không nhân dân được xây dựng gắn liền với thế trận nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q36-o1",
+            "origLetter": "A",
+            "text": "Thế trận an ninh mạng quốc tế.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q36-o2",
+            "origLetter": "B",
+            "text": "Thế trận thương mại tự do khu vực.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q36-o3",
+            "origLetter": "C",
+            "text": "Thế trận kinh tế tập trung bao cấp.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q36-o4",
+            "origLetter": "D",
+            "text": "Thế trận quốc phòng toàn dân và thế trận an ninh nhân dân.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Thế trận quốc phòng toàn dân và thế trận an ninh nhân dân."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q37",
+        "origNum": 37,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Khi tiến hành sơ tán phòng không, đối tượng nào thường được ưu tiên sơ tán trước?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q37-o1",
+            "origLetter": "A",
+            "text": "Trẻ em, người già, người bệnh và phụ nữ mang thai.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q37-o2",
+            "origLetter": "B",
+            "text": "Các nam thanh niên khỏe mạnh trong độ tuổi lao động.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q37-o3",
+            "origLetter": "C",
+            "text": "Cán bộ lãnh đạo các doanh nghiệp tư nhân.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q37-o4",
+            "origLetter": "D",
+            "text": "Lực lượng trực tiếp chiến đấu tại mặt trận.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Trẻ em, người già, người bệnh và phụ nữ mang thai."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q38",
+        "origNum": 38,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Việc ngụy trang, che giấu mục tiêu trong phòng không nhân dân nhằm mục đích gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q38-o1",
+            "origLetter": "A",
+            "text": "Làm đẹp cảnh quan môi trường xung quanh.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q38-o2",
+            "origLetter": "B",
+            "text": "Làm cho địch khó phát hiện và giảm thiệt hại do bom đạn gây ra.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q38-o3",
+            "origLetter": "C",
+            "text": "Để thu hút khách du lịch đến tham quan.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q38-o4",
+            "origLetter": "D",
+            "text": "Để tiết kiệm chi phí xây dựng công trình.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Làm cho địch khó phát hiện và giảm thiệt hại do bom đạn gây ra."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q39",
+        "origNum": 39,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Công tác tuyên truyền giáo dục phòng không nhân dân trong nhà trường giúp học sinh",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q39-o1",
+            "origLetter": "A",
+            "text": "trở thành sĩ quan không quân ngay lập tức.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q39-o2",
+            "origLetter": "B",
+            "text": "miễn thực hiện nghĩa vụ quân sự khi đến tuổi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q39-o3",
+            "origLetter": "C",
+            "text": "nâng cao nhận thức, kỹ năng tự bảo vệ và trách nhiệm công dân.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q39-o4",
+            "origLetter": "D",
+            "text": "không cần tham gia các giờ học văn hóa.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: nâng cao nhận thức, kỹ năng tự bảo vệ và trách nhiệm công dân."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q40",
+        "origNum": 40,
+        "part": 1,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Điểm cốt lõi của hoạt động phòng không nhân dân là lấy lực lượng nào làm nòng cốt?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q40-o1",
+            "origLetter": "A",
+            "text": "Các công ty bảo vệ tư nhân.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q40-o2",
+            "origLetter": "B",
+            "text": "Lực lượng tình nguyện viên quốc tế.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q40-o3",
+            "origLetter": "C",
+            "text": "Học sinh trung học cơ sở.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q40-o4",
+            "origLetter": "D",
+            "text": "Lực lượng vũ trang nhân dân tại địa phương.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 5: Kiến thức phổ thông về phòng không nhân dân: Lực lượng vũ trang nhân dân tại địa phương."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q41",
+        "origNum": 41,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Súng tiểu liên AK cỡ 7,62 mm là loại súng nòng dài, tự động nạp đạn, được trang bị cho",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q41-o1",
+            "origLetter": "A",
+            "text": "từng người để tiêu diệt sinh lực địch.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q41-o2",
+            "origLetter": "B",
+            "text": "cả tiểu đoàn dùng chung trong chiến đấu.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q41-o3",
+            "origLetter": "C",
+            "text": "riêng sĩ quan cấp tướng chỉ huy.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q41-o4",
+            "origLetter": "D",
+            "text": "kíp xe thiết giáp thay cho pháo.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: từng người để tiêu diệt sinh lực địch."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q42",
+        "origNum": 42,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Tầm bắn hiệu quả của súng tiểu liên AK đối với mục tiêu mặt đất, mặt nước là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q42-o1",
+            "origLetter": "A",
+            "text": "1000 m.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q42-o2",
+            "origLetter": "B",
+            "text": "400 m.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q42-o3",
+            "origLetter": "C",
+            "text": "800 m.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q42-o4",
+            "origLetter": "D",
+            "text": "500 m.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: 400 m."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q43",
+        "origNum": 43,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hộp tiếp đạn của súng tiểu liên AK chứa được tối đa bao nhiêu viên đạn?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q43-o1",
+            "origLetter": "A",
+            "text": "20 viên.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q43-o2",
+            "origLetter": "B",
+            "text": "40 viên.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q43-o3",
+            "origLetter": "C",
+            "text": "30 viên.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q43-o4",
+            "origLetter": "D",
+            "text": "50 viên.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: 30 viên."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q44",
+        "origNum": 44,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thuốc nổ Trinitrotoluen (TNT) có đặc điểm vật lý cơ bản nào dưới đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q44-o1",
+            "origLetter": "A",
+            "text": "Dạng chất lỏng không màu, dễ bay hơi.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q44-o2",
+            "origLetter": "B",
+            "text": "Dạng bột màu đỏ thẫm, tan nhanh trong nước.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q44-o3",
+            "origLetter": "C",
+            "text": "Dạng dẻo như đất nặn, có mùi thơm.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q44-o4",
+            "origLetter": "D",
+            "text": "Dạng tinh thể rắn, màu vàng nhạt, ít hút ẩm.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Dạng tinh thể rắn, màu vàng nhạt, ít hút ẩm."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q45",
+        "origNum": 45,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thuốc nổ dẻo C4 có đặc điểm vật lý nào dưới đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q45-o1",
+            "origLetter": "A",
+            "text": "Hỗn hợp dẻo màu trắng đục, hơi có vị ngọt, không tan trong nước.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q45-o2",
+            "origLetter": "B",
+            "text": "Dạng tinh thể rắn màu vàng nhạt, rất dễ tan trong nước.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q45-o3",
+            "origLetter": "C",
+            "text": "Dạng chất lỏng màu nâu sẫm, dễ bốc cháy ở nhiệt độ thường.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q45-o4",
+            "origLetter": "D",
+            "text": "Dạng hạt màu xanh lá cây, hút ẩm mạnh.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Hỗn hợp dẻo màu trắng đục, hơi có vị ngọt, không tan trong nước."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q46",
+        "origNum": 46,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trước khi tiến hành tháo súng tiểu liên AK, thao tác an toàn bắt buộc phải thực hiện là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q46-o1",
+            "origLetter": "A",
+            "text": "tháo nắp hộp khóa nòng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q46-o2",
+            "origLetter": "B",
+            "text": "tháo hộp tiếp đạn và kiểm tra khám súng.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q46-o3",
+            "origLetter": "C",
+            "text": "rút thông nòng ra ngoài.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q46-o4",
+            "origLetter": "D",
+            "text": "tháo bộ phận đẩy về.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: tháo hộp tiếp đạn và kiểm tra khám súng."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q47",
+        "origNum": 47,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quy trình tháo thông thường súng tiểu liên AK gồm có bao nhiêu bước?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q47-o1",
+            "origLetter": "A",
+            "text": "5 bước.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q47-o2",
+            "origLetter": "B",
+            "text": "6 bước.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q47-o3",
+            "origLetter": "C",
+            "text": "7 bước.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q47-o4",
+            "origLetter": "D",
+            "text": "8 bước.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: 7 bước."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q48",
+        "origNum": 48,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quy tắc chung khi tháo và lắp súng tiểu liên AK là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q48-o1",
+            "origLetter": "A",
+            "text": "Bộ phận nào tháo trước thì lắp trước.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q48-o2",
+            "origLetter": "B",
+            "text": "Tháo lắp tùy ý không cần thứ tự.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q48-o3",
+            "origLetter": "C",
+            "text": "Chỉ tháo không cần thực hiện bước lắp.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q48-o4",
+            "origLetter": "D",
+            "text": "Bộ phận nào tháo sau thì lắp trước.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Bộ phận nào tháo sau thì lắp trước."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q49",
+        "origNum": 49,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thao tác tháo bộ phận đẩy về súng AK được thực hiện ở bước thứ mấy?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q49-o1",
+            "origLetter": "A",
+            "text": "Bước thứ 4.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q49-o2",
+            "origLetter": "B",
+            "text": "Bước thứ 2.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q49-o3",
+            "origLetter": "C",
+            "text": "Bước thứ 6.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q49-o4",
+            "origLetter": "D",
+            "text": "Bước thứ 7.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Bước thứ 4."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q50",
+        "origNum": 50,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thao tác tháo nắp hộp khóa nòng súng AK được thực hiện ở bước thứ mấy?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q50-o1",
+            "origLetter": "A",
+            "text": "Bước thứ 1.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q50-o2",
+            "origLetter": "B",
+            "text": "Bước thứ 3.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q50-o3",
+            "origLetter": "C",
+            "text": "Bước thứ 5.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q50-o4",
+            "origLetter": "D",
+            "text": "Bước thứ 7.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Bước thứ 3."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q51",
+        "origNum": 51,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Đồ dùng gây nổ nào sau đây được dùng để dẫn lửa kích nổ kíp nổ từ xa?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q51-o1",
+            "origLetter": "A",
+            "text": "Thuốc nổ TNT.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q51-o2",
+            "origLetter": "B",
+            "text": "Thuốc nổ C4.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q51-o3",
+            "origLetter": "C",
+            "text": "Dây cháy chậm.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q51-o4",
+            "origLetter": "D",
+            "text": "Nụ xùy.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Dây cháy chậm."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q52",
+        "origNum": 52,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Tốc độ cháy trung bình của dây cháy chậm trong không khí là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q52-o1",
+            "origLetter": "A",
+            "text": "5 cm/s.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q52-o2",
+            "origLetter": "B",
+            "text": "10 cm/s.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q52-o3",
+            "origLetter": "C",
+            "text": "2 cm/s.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q52-o4",
+            "origLetter": "D",
+            "text": "khoảng 1 cm/s.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: khoảng 1 cm/s."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q53",
+        "origNum": 53,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Kíp nổ thường dùng trong quân sự chứa loại thuốc nổ nào nhạy nổ nhất ở đáy kíp?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q53-o1",
+            "origLetter": "A",
+            "text": "Thuốc nổ gõ.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q53-o2",
+            "origLetter": "B",
+            "text": "Thuốc nổ dẻo C4.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q53-o3",
+            "origLetter": "C",
+            "text": "Thuốc nổ TNT đúc.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q53-o4",
+            "origLetter": "D",
+            "text": "Thuốc nòng súng lục.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Thuốc nổ gõ."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q54",
+        "origNum": 54,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Súng tiểu liên AK cải tiến (AKM) có điểm khác biệt nổi bật nào so với AK thường?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q54-o1",
+            "origLetter": "A",
+            "text": "Không có thước ngắm bắn.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q54-o2",
+            "origLetter": "B",
+            "text": "Có bộ phận giảm nảy ở đầu nòng súng.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q54-o3",
+            "origLetter": "C",
+            "text": "Không sử dụng hộp tiếp đạn.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q54-o4",
+            "origLetter": "D",
+            "text": "Chỉ bắn được từng phát một.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Có bộ phận giảm nảy ở đầu nòng súng."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q55",
+        "origNum": 55,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Tốc độ bắn lý thuyết của súng tiểu liên AK là bao nhiêu viên/phút?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q55-o1",
+            "origLetter": "A",
+            "text": "400 viên/phút.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q55-o2",
+            "origLetter": "B",
+            "text": "800 viên/phút.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q55-o3",
+            "origLetter": "C",
+            "text": "600 viên/phút.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q55-o4",
+            "origLetter": "D",
+            "text": "1000 viên/phút.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: 600 viên/phút."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q56",
+        "origNum": 56,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Súng tiểu liên AK bắn đạt hiệu quả cao nhất ở cự ly nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q56-o1",
+            "origLetter": "A",
+            "text": "800 m.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q56-o2",
+            "origLetter": "B",
+            "text": "600 m.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q56-o3",
+            "origLetter": "C",
+            "text": "500 m.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q56-o4",
+            "origLetter": "D",
+            "text": "300 m.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: 300 m."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q57",
+        "origNum": 57,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Bước đầu tiên trong quy trình lắp súng tiểu liên AK là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q57-o1",
+            "origLetter": "A",
+            "text": "Lắp ống dẫn thoi và ốp lót tay.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q57-o2",
+            "origLetter": "B",
+            "text": "Lắp hộp tiếp đạn vào súng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q57-o3",
+            "origLetter": "C",
+            "text": "Lắp nắp hộp khóa nòng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q57-o4",
+            "origLetter": "D",
+            "text": "Lắp thông nòng vào vị trí.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Lắp ống dẫn thoi và ốp lót tay."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q58",
+        "origNum": 58,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Bước cuối cùng trong quy trình tháo súng tiểu liên AK là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q58-o1",
+            "origLetter": "A",
+            "text": "Tháo nắp hộp khóa nòng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q58-o2",
+            "origLetter": "B",
+            "text": "Tháo ống dẫn thoi và ốp lót tay.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q58-o3",
+            "origLetter": "C",
+            "text": "Tháo bệ khóa nòng và khóa nòng.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q58-o4",
+            "origLetter": "D",
+            "text": "Tháo bộ phận đẩy về.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: Tháo ống dẫn thoi và ốp lót tay."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q59",
+        "origNum": 59,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nụ xùy là đồ dùng gây nổ được dùng để",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q59-o1",
+            "origLetter": "A",
+            "text": "làm nổ trực tiếp khối thuốc nổ TNT.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q59-o2",
+            "origLetter": "B",
+            "text": "thay thế hoàn toàn cho kíp nổ.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q59-o3",
+            "origLetter": "C",
+            "text": "phát lửa kích nổ dây cháy chậm hoặc kíp nổ.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          },
+          {
+            "id": "dc-gdqp11-q59-o4",
+            "origLetter": "D",
+            "text": "làm mát khối thuốc nổ C4.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: phát lửa kích nổ dây cháy chậm hoặc kíp nổ."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q60",
+        "origNum": 60,
+        "part": 1,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Bảo quản thuốc nổ, đồ dùng gây nổ đúng quy định an toàn kỹ thuật là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-gdqp11-q60-o1",
+            "origLetter": "A",
+            "text": "để thuốc nổ và kíp nổ chung một hộp.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q60-o2",
+            "origLetter": "B",
+            "text": "để gần nguồn nhiệt và ánh nắng trực tiếp.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q60-o3",
+            "origLetter": "C",
+            "text": "đun nóng thuốc nổ để tạo hình tùy ý.",
+            "isCorrect": false,
+            "rationale": "Phương án nhiễu (không đúng)."
+          },
+          {
+            "id": "dc-gdqp11-q60-o4",
+            "origLetter": "D",
+            "text": "để riêng thuốc nổ và kíp nổ, bảo quản nơi khô ráo thoáng mát.",
+            "isCorrect": true,
+            "rationale": "Phương án chính xác theo đề cương GDQP&AN 11."
+          }
+        ],
+        "steps": [
+          "Đáp án chuẩn theo Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản: để riêng thuốc nổ và kíp nổ, bảo quản nơi khô ráo thoáng mát."
+        ]
+      },
+      {
+        "id": "dc-gdqp11-q61",
+        "origNum": 61,
+        "part": 2,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Cho các nhận định về tội phạm và tội phạm sử dụng công nghệ cao:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Tội phạm công nghệ cao chỉ hoạt động trên không gian mạng và không gây thiệt hại thực tế.",
+            "answer": false,
+            "explanation": "Tội phạm công nghệ cao gây ra thiệt hại rất lớn về tài sản, tinh thần và an ninh trật tự trong thực tế."
+          },
+          {
+            "label": "c",
+            "text": "Sử dụng mạng máy tính để lừa đảo chiếm đoạt tài sản là hành vi phạm tội công nghệ cao.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Tội phạm hiện nay chỉ hoạt động đơn lẻ, không có tính chất băng nhóm.",
+            "answer": false,
+            "explanation": "Tội phạm hiện nay thường hoạt động có tổ chức, theo băng nhóm tinh vi, thậm chí xuyên quốc gia."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q62",
+        "origNum": 62,
+        "part": 2,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Về quy định pháp luật phòng chống tệ nạn xã hội và an ninh mạng:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tệ nạn ma túy là nguyên nhân hàng đầu phát sinh các loại tội phạm nguy hiểm khác.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Cá độ bóng đá qua mạng internet bị coi là vi phạm pháp luật về tệ nạn cờ bạc.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Mê tín dị đoan dụ dỗ lấy tiền của dân cư là hành vi được pháp luật khuyến khích.",
+            "answer": false,
+            "explanation": "Mê tín dị đoan là tệ nạn xã hội bị pháp luật nghiêm cấm và xử lý."
+          },
+          {
+            "label": "d",
+            "text": "Nghiêm cấm hành vi quay lén, phát tán clip đồi trụy lên các trang mạng xã hội.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q63",
+        "origNum": 63,
+        "part": 2,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Về trách nhiệm ứng xử của học sinh THPT trên môi trường số:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Bảo vệ mật khẩu tài khoản cá nhân và không cho người lạ mượn điện thoại.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Khi phát hiện đối tượng lôi kéo dùng 'cỏ Mỹ', học sinh cần báo ngay cho giáo viên/công an.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Tự ý tham gia các nhóm kín trao đổi đề thi giả để lấy tiền thưởng là đúng đắn.",
+            "answer": false,
+            "explanation": "Đây là hành vi sai trái, tiếp tay cho gian lận hoặc lừa đảo, vi phạm nội quy và pháp luật."
+          },
+          {
+            "label": "d",
+            "text": "Tích cực tuyên truyền thông điệp ứng xử văn minh và không chia sẻ tin giả trên mạng.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q64",
+        "origNum": 64,
+        "part": 2,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Các hành vi bị Luật An ninh mạng nghiêm cấm thực hiện:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Đăng tải thông tin bịa đặt, sai sự thật gây hoang mang trong nhân dân.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Huấn luyện, lôi kéo người khác tham gia chống phá Nhà nước trên mạng.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Đăng bài chia sẻ kiến thức lịch sử chính thống từ cổng thông tin Chính phủ.",
+            "answer": false,
+            "explanation": "Chia sẻ kiến thức chính thống từ cổng thông tin Chính phủ là hành vi tích cực, hợp pháp, không bị nghiêm cấm."
+          },
+          {
+            "label": "d",
+            "text": "Tấn công, làm gián đoạn hoạt động của cổng thông tin điện tử cơ quan nhà nước.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q65",
+        "origNum": 65,
+        "part": 2,
+        "chapter": "Bài 3: Phòng, chống tệ nạn xã hội thời kỳ hội nhập",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Nhận diện thủ đoạn của tội phạm lừa đảo công nghệ cao:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Giả danh cán bộ Công an, Viện kiểm sát gọi điện đe dọa yêu cầu chuyển tiền.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Gửi đường link giả mạo ngân hàng để chiếm đoạt mã OTP và tài khoản.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Thông báo trúng thưởng lớn và yêu cầu nộp phí dịch vụ trước khi nhận thưởng.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Công khai minh bạch mọi hợp đồng giao dịch tài chính trên cổng thông tin.",
+            "answer": false,
+            "explanation": "Việc công khai minh bạch giao dịch tài chính hợp pháp không phải là thủ đoạn lừa đảo."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q66",
+        "origNum": 66,
+        "part": 2,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Kiến thức chung về vị trí và lực lượng phòng không nhân dân:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Phòng không nhân dân là một bộ phận của thế trận quốc phòng toàn dân.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Lực lượng PKND bao gồm lực lượng nòng cốt và lực lượng rộng rãi trong toàn dân.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "PKND chỉ được tổ chức thực hiện trong thời chiến, thời bình không cần làm gì.",
+            "answer": false,
+            "explanation": "Phòng không nhân dân phải được chuẩn bị và tổ chức thực hiện thường xuyên ngay từ thời bình."
+          },
+          {
+            "label": "d",
+            "text": "Mục tiêu tiến công đường không của địch gồm các trung tâm chính trị, quân sự lớn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q67",
+        "origNum": 67,
+        "part": 2,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Về hoạt động phòng không nhân dân trong thời bình:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tuyên truyền, giáo dục cho nhân dân về công tác phòng không nhân dân.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Xây dựng kế hoạch, công trình phòng không và tổ chức luyện tập các phương án.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Tiến hành sơ tán toàn bộ dân cư khỏi địa phương để tránh bom đạn.",
+            "answer": false,
+            "explanation": "Việc sơ tán dân cư chỉ thực hiện khi có tình huống chiến tranh hoặc báo động tiến công đường không, không thực hiện trong thời bình."
+          },
+          {
+            "label": "d",
+            "text": "Tổ chức trinh sát, quan sát phát hiện các phương tiện tiến công đường không.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q68",
+        "origNum": 68,
+        "part": 2,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Về tín hiệu báo động phòng không và quy tắc ẩn nấp:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tín hiệu báo động phòng không được phát bằng còi hú, kèn, chuông, loa.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Khi có báo động, người dân nhanh chóng di chuyển xuống hầm hoặc nơi an toàn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Hầm ẩn nấp phòng không chuyên dùng được thiết kế để chịu được áp lực bom đạn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Người dân được phép đứng trên mái nhà để quan sát máy bay chiến đấu.",
+            "answer": false,
+            "explanation": "Hành động này cực kỳ nguy hiểm và vi phạm nghiêm trọng quy tắc ẩn nấp phòng không."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q69",
+        "origNum": 69,
+        "part": 2,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trách nhiệm của học sinh trong công tác phòng không nhân dân:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Chấp hành nghiêm các quy định, hướng dẫn về sơ tán, ẩn nấp phòng không.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Học tập nâng cao nhận thức, kỹ năng tự phòng tránh và sơ cứu người bị thương.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Tham gia khắc phục hậu quả bom đạn tại trường học theo sức của mình.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Tự ý tháo gỡ các loại bom, mìn, đạn còn sót lại ngoài môi trường.",
+            "answer": false,
+            "explanation": "Tuyệt đối không được tự ý tháo gỡ bom mìn, vật nổ; phải giữ nguyên hiện trường và báo ngay cho cơ quan chức năng."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q70",
+        "origNum": 70,
+        "part": 2,
+        "chapter": "Bài 5: Kiến thức phổ thông về phòng không nhân dân",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Mục tiêu tiến công đường không của địch:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Đột nhập đánh phá các trung tâm chỉ huy, cơ quan lãnh đạo của Đảng và Nhà nước.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Tàn phá các khu công nghiệp quốc phòng, hạ tầng giao thông, năng lượng trọng điểm.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Đánh phá các khu vực đồng ruộng ngập nước không có giá trị quân sự.",
+            "answer": false,
+            "explanation": "Địch tập trung đánh phá các mục tiêu có giá trị chính trị, quân sự, kinh tế trọng điểm, không đánh phá vùng đồng ruộng không có giá trị quân sự."
+          },
+          {
+            "label": "d",
+            "text": "Gây hoang mang tâm lý, đè bẹp ý chí chiến đấu của nhân dân ta.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q71",
+        "origNum": 71,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Tính năng kỹ chiến thuật súng tiểu liên AK:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Súng tiểu liên AK cỡ 7,62 mm là loại súng nòng dài, tự động nạp đạn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Tầm bắn hiệu quả của súng đối với mục tiêu mặt đất, mặt nước là 400 m.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Hộp tiếp đạn của súng AK chứa được tối đa 50 viên đạn.",
+            "answer": false,
+            "explanation": "Hộp tiếp đạn của súng tiểu liên AK chứa được tối đa 30 viên đạn."
+          },
+          {
+            "label": "d",
+            "text": "Súng AK bắn được cả phát một và liên thanh.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q72",
+        "origNum": 72,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Nguyên tắc an toàn và tháo súng tiểu liên AK:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Thao tác đầu tiên trước khi tháo súng là tháo hộp tiếp đạn và kiểm tra khám súng.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Quy trình tháo thông thường súng tiểu liên AK gồm có 7 bước.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Người tháo được dùng búa đập mạnh khi bộ phận súng bị vướng mắc.",
+            "answer": false,
+            "explanation": "Phải thao tác nhẹ nhàng, đúng kỹ thuật; tuyệt đối không dùng sức bẩy hay đập mạnh làm hư hỏng súng."
+          },
+          {
+            "label": "d",
+            "text": "Tháo bộ phận đẩy về được thực hiện ở bước thứ 4 của quy trình tháo.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q73",
+        "origNum": 73,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Quy tắc lắp thông thường súng tiểu liên AK:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Quy tắc chung là bộ phận nào tháo sau thì được lắp vào trước.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Bước đầu tiên của quy trình lắp súng AK là lắp ống dẫn thoi và ốp lót tay.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Bước cuối cùng của quy trình lắp súng AK là lắp hộp tiếp đạn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Sau khi lắp xong không cần kiểm tra chuyển động của khóa nòng.",
+            "answer": false,
+            "explanation": "Sau khi lắp xong bắt buộc phải kiểm tra chuyển động của khóa nòng, cò súng và khóa an toàn."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q74",
+        "origNum": 74,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Tính năng của thuốc nổ Trinitrotoluen (TNT):",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Thuốc nổ TNT có dạng tinh thể rắn, màu vàng nhạt, ít hút ẩm.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Nóng chảy ở 81°C, phát nổ khi có xung kích thích đủ mạnh từ kíp nổ.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Thuốc nổ TNT rất dễ tan trong nước lạnh ở nhiệt độ thường.",
+            "answer": false,
+            "explanation": "Thuốc nổ TNT hầu như không tan trong nước lạnh ở nhiệt độ thường."
+          },
+          {
+            "label": "d",
+            "text": "Được dùng rộng rãi trong sản xuất đạn dược và công nghiệp phá đá.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q75",
+        "origNum": 75,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Tính năng của thuốc nổ dẻo C4:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Thuốc nổ C4 là hỗn hợp dẻo màu trắng đục, hơi có vị ngọt.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Có độ dẻo cao, dễ nặn thành các hình dạng theo yêu cầu sử dụng.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Cháy ở nhiệt độ 201°C thì phát nổ mạnh.",
+            "answer": false,
+            "explanation": "Khi đốt cháy bình thường ở 201°C (không có xung kích thích từ kíp nổ), thuốc nổ C4 chỉ cháy mà không tự phát nổ."
+          },
+          {
+            "label": "d",
+            "text": "Thuốc nổ C4 có thể đun nấu tự do trên bếp lửa gia đình.",
+            "answer": false,
+            "explanation": "[Lưu ý: Ảnh gốc khoanh nhầm Đ] Giải thích: Thuốc nổ C4 là vật liệu nổ quân sự cực kỳ nguy hiểm, tuyệt đối nghiêm cấm đun nấu tự do trên bếp lửa."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q76",
+        "origNum": 76,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đồ dùng gây nổ và cơ chế hoạt động:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Kíp nổ được dùng để gây nổ trực tiếp các khối thuốc nổ.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Dây cháy chậm dùng để dẫn lửa kích nổ kíp nổ từ khoảng cách an toàn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Tốc độ cháy của dây cháy chậm trong không khí khoảng 1 cm/s.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Kíp nổ có thể đập va chạm mạnh mà không lo nguy cơ phát nổ.",
+            "answer": false,
+            "explanation": "Kíp nổ rất nhạy với nhiệt và va đập mạnh, có nguy cơ phát nổ gây sát thương cao nếu va chạm mạnh."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q77",
+        "origNum": 77,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Quy tắc an toàn khi sử dụng thuốc nổ:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tuyệt đối không để thuốc nổ gần kíp nổ và nguồn nhiệt nóng.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Chỉ những người được huấn luyện chuyên môn mới được sử dụng thuốc nổ.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Được phép cưa đục các quả bom, mìn chưa nổ để lấy thuốc nổ.",
+            "answer": false,
+            "explanation": "Tuyệt đối nghiêm cấm cưa, đục, tháo gỡ bom mìn chưa nổ vì cực kỳ nguy hiểm đến tính mạng."
+          },
+          {
+            "label": "d",
+            "text": "Bảo quản thuốc nổ ở nơi khô ráo, thoáng mát và theo đúng quy định.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q78",
+        "origNum": 78,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đặc điểm cấu tạo súng tiểu liên AK cải tiến (AKM):",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Có bộ phận giảm nảy ở đầu nòng súng giúp tăng độ chính xác khi bắn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Thước ngắm có các nấc ngắm ghi từ 1 đến 10 (tương ứng 100 m đến 1000 m).",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Súng sử dụng đạn kiểu 1943 cỡ 7,62 mm x 39 mm.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "AKM không thể gắn được lưỡi lê để chiến đấu cự ly gần.",
+            "answer": false,
+            "explanation": "Súng AKM vẫn có thể gắn lưỡi lê để chiến đấu ở cự ly gần (đánh giáp lá cà)."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q79",
+        "origNum": 79,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Thao tác kiểm tra khám súng AK trước khi tháo:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tháo hộp tiếp đạn ra khỏi súng và để vào vị trí quy định.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Kéo bệ khóa nòng về sau, nhìn vào buồng đạn kiểm tra không có đạn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Thả bệ khóa nòng về trước, bóp cò giải phóng búa về vị trí an toàn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Hướng nòng súng vào người đối diện trong suốt quá trình khám súng.",
+            "answer": false,
+            "explanation": "Tuyệt đối không hướng nòng súng vào người đối diện trong bất kỳ trường hợp nào; phải hướng nòng về hướng an toàn."
+          }
+        ],
+        "steps": []
+      },
+      {
+        "id": "dc-gdqp11-q80",
+        "origNum": 80,
+        "part": 2,
+        "chapter": "Bài 6: Giới thiệu súng bộ binh, thuốc nổ và vật cản",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Quy tắc an toàn khi học tập tháo lắp súng:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Chấp hành nghiêm khẩu lệnh và hướng dẫn của giáo viên.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "b",
+            "text": "Tuyệt đối không chĩa nòng súng vào người khác dù súng không có đạn.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "c",
+            "text": "Thao tác nhẹ nhàng, đúng kỹ thuật, không dùng sức bẩy làm hỏng súng.",
+            "answer": true,
+            "explanation": "Đúng theo kiến thức SGK GDQP&AN 11."
+          },
+          {
+            "label": "d",
+            "text": "Được phép tự ý tranh giành súng và thực hành khi chưa có lệnh.",
+            "answer": false,
+            "explanation": "Tuyệt đối không được tranh giành súng hay tự ý thực hành khi chưa có khẩu lệnh của giáo viên."
+          }
+        ],
+        "steps": []
+      }
+    ],
     "essays": []
   },
   {

@@ -27,7 +27,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
-  <script src="outline11-data.js?v=3.8.1"></script>
+  <script src="outline11-data.js?v=3.9"></script>
   <style>
     :root {
       --quiz-scale: 1;
@@ -393,7 +393,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-extrabold text-slate-900 truncate leading-tight tracking-tight">QuizLab GDPT 2018</h1>
-            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.8</span>
+            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.9</span>
           </div>
           <p class="text-[11px] text-slate-500 truncate hidden sm:block">Kho đề • Đề cương CK1 lớp 11 (9 môn) • Tự học • AI</p>
         </div>
@@ -7162,7 +7162,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
 
       function getMajorChapter(ch) {
         const s = String(ch || 'Tổng hợp').trim();
-        const m = s.match(/^(Chương\s+[IVX0-9]+|Chủ đề\s+[0-9]+|CĐ\s*[0-9]+)/i);
+        const m = s.match(/^(Chương\s+[IVX0-9]+|Chủ đề\s+[0-9]+|CĐ\s*[0-9]+|Bài\s+[0-9]+)/i);
         return m ? m[1].replace(/\s+/g, ' ') : s.split(/\s*[-:]\s*/)[0];
       }
 
@@ -7242,7 +7242,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       function triggerOutlineDownloadTxt(subj) {
         const staticMap = {
           'ck1-toan-11': 'de-cuong-toan-11-ck1-dap-an.txt',
-          'ck1-vatli-11': 'de-cuong-vatli-11-ck1-dap-an.txt'
+          'ck1-vatli-11': 'de-cuong-vatli-11-ck1-dap-an.txt',
+          'ck1-gdqpan-11': 'de-cuong-gdqpan-11-ck1-dap-an.txt'
         };
         if (staticMap[subj.id] && location.protocol.startsWith('http')) {
           const a = document.createElement('a');
@@ -7482,7 +7483,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                 </div>
               </div>
 
-              <!-- 4 Primary Launch Cards -->
+              <!-- Primary Launch Cards -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <button type="button" data-outline-launch="all"
                   class="sm:col-span-2 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-indigo-600 to-sky-600 hover:from-indigo-700 hover:to-sky-700 text-white shadow-md text-left transition flex items-center justify-between gap-4">
@@ -7491,14 +7492,15 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                       <i data-lucide="shuffle" class="w-3 h-3 text-amber-300"></i>
                       <span>${isExam ? 'THI THỬ' : 'ÔN KỸ'} · ${shuffleBadgeText}</span>
                     </div>
-                    <div class="text-base sm:text-lg font-extrabold">Làm trọn bộ Trắc nghiệm (${allQs.length} câu: Phần I + II + III)</div>
-                    <div class="text-xs text-indigo-100">Gồm ${p1.length} câu 4 chọn 1 · ${p2.length} câu Đúng/Sai (${p2.length * 4} ý) · ${p3.length} câu Trả lời ngắn · 0 câu Tự luận.</div>
+                    <div class="text-base sm:text-lg font-extrabold">Làm trọn bộ Trắc nghiệm (${allQs.length} câu: Phần ${[p1.length ? 'I' : '', p2.length ? 'II' : '', p3.length ? 'III' : ''].filter(Boolean).join(' + ')})</div>
+                    <div class="text-xs text-indigo-100">Gồm ${[p1.length ? `${p1.length} câu 4 chọn 1` : '', p2.length ? `${p2.length} câu Đúng/Sai (${p2.length * 4} ý)` : '', p3.length ? `${p3.length} câu Trả lời ngắn` : ''].filter(Boolean).join(' · ')}.</div>
                   </div>
                   <div class="w-11 h-11 rounded-2xl bg-white text-indigo-700 flex items-center justify-center shrink-0 shadow-sm">
                     <i data-lucide="play" class="w-5 h-5 fill-indigo-600"></i>
                   </div>
                 </button>
 
+                ${p1.length ? `
                 <button type="button" data-outline-launch="p1"
                   class="p-4 rounded-2xl bg-white hover:bg-indigo-50/60 border border-slate-200 hover:border-indigo-300 text-left shadow-sm transition flex items-center justify-between gap-3">
                   <div>
@@ -7507,8 +7509,9 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                     <div class="text-xs text-slate-500 mt-0.5">Câu 1 – Câu ${p1.length} · ${outlineShuffleOptions ? 'Tự động tráo A–D cân bằng' : 'Giữ thứ tự đáp án gốc'}</div>
                   </div>
                   <i data-lucide="arrow-right-circle" class="w-5 h-5 text-indigo-500 shrink-0"></i>
-                </button>
+                </button>` : ''}
 
+                ${p2.length ? `
                 <button type="button" data-outline-launch="p2"
                   class="p-4 rounded-2xl bg-white hover:bg-sky-50/60 border border-slate-200 hover:border-sky-300 text-left shadow-sm transition flex items-center justify-between gap-3">
                   <div>
@@ -7517,8 +7520,9 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                     <div class="text-xs text-slate-500 mt-0.5">Chấm điểm chuẩn QĐ 764 (0.1 / 0.25 / 0.5 / 1.0đ)</div>
                   </div>
                   <i data-lucide="arrow-right-circle" class="w-5 h-5 text-sky-500 shrink-0"></i>
-                </button>
+                </button>` : ''}
 
+                ${p3.length ? `
                 <button type="button" data-outline-launch="p3"
                   class="p-4 rounded-2xl bg-white hover:bg-emerald-50/60 border border-slate-200 hover:border-emerald-300 text-left shadow-sm transition flex items-center justify-between gap-3">
                   <div>
@@ -7527,17 +7531,18 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                     <div class="text-xs text-slate-500 mt-0.5">Tự chấm linh hoạt dấu phẩy (,) và dấu chấm (.)</div>
                   </div>
                   <i data-lucide="arrow-right-circle" class="w-5 h-5 text-emerald-500 shrink-0"></i>
-                </button>
+                </button>` : ''}
 
+                ${essays.length ? `
                 <button type="button" data-outline-subtab="essay"
                   class="p-4 rounded-2xl bg-amber-50/70 hover:bg-amber-50 border border-amber-200 hover:border-amber-300 text-left shadow-sm transition flex items-center justify-between gap-3">
                   <div>
                     <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 text-amber-900">PHẦN IV · TÁCH RIÊNG</span>
                     <div class="text-sm font-extrabold text-slate-900 mt-1.5">Ôn Tự luận riêng (${essays.length} câu)</div>
-                    <div class="text-xs text-amber-800 mt-0.5">${essays.length > 0 ? `Đã ôn ${essayDoneCount}/${essays.length} câu · Bấm để mở khu Tự luận` : 'Môn này chưa có Phần IV Tự luận'}</div>
+                    <div class="text-xs text-amber-800 mt-0.5">Đã ôn ${essayDoneCount}/${essays.length} câu · Bấm để mở khu Tự luận</div>
                   </div>
                   <i data-lucide="pen-tool" class="w-5 h-5 text-amber-600 shrink-0"></i>
-                </button>
+                </button>` : ''}
               </div>
 
               <!-- Drill by Chapter -->
@@ -7629,18 +7634,18 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                   <span class="text-[11px] font-bold text-emerald-700">✓ Đã kiểm chứng</span>
                 </div>
                 <div class="space-y-2">
-                  <div>
+                  ${p1.length ? `<div>
                     <div class="text-[11px] font-bold text-slate-500 mb-1">Phần I (${p1.length} câu):</div>
                     <div class="flex flex-wrap gap-1.5">${quickP1}</div>
-                  </div>
-                  <div>
+                  </div>` : ''}
+                  ${p2.length ? `<div>
                     <div class="text-[11px] font-bold text-slate-500 mb-1">Phần II (${p2.length} câu):</div>
                     <div class="flex flex-wrap gap-1.5">${quickP2}</div>
-                  </div>
-                  <div>
+                  </div>` : ''}
+                  ${p3.length ? `<div>
                     <div class="text-[11px] font-bold text-slate-500 mb-1">Phần III (${p3.length} câu):</div>
                     <div class="flex flex-wrap gap-1.5">${quickP3}</div>
-                  </div>
+                  </div>` : ''}
                 </div>
               </div>
 
@@ -7648,11 +7653,11 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
               <div class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm flex flex-col sm:flex-row gap-2.5 sm:items-center justify-between">
                 <div class="flex flex-wrap gap-1.5">
                   ${[
-                    { k: 'all', label: `Tất cả (${allQs.length})` },
-                    { k: '1', label: `Phần I (${p1.length})` },
-                    { k: '2', label: `Phần II (${p2.length})` },
-                    { k: '3', label: `Phần III (${p3.length})` }
-                  ].map(b => `
+                    { k: 'all', label: `Tất cả (${allQs.length})`, show: true },
+                    { k: '1', label: `Phần I (${p1.length})`, show: p1.length > 0 },
+                    { k: '2', label: `Phần II (${p2.length})`, show: p2.length > 0 },
+                    { k: '3', label: `Phần III (${p3.length})`, show: p3.length > 0 }
+                  ].filter(b => b.show).map(b => `
                     <button type="button" data-outline-key-part="${b.k}"
                       class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${outlineKeyPartFilter === b.k ? 'bg-indigo-600 text-white shadow-xs' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">
                       ${b.label}
