@@ -7182,14 +7182,16 @@ window.OUTLINE_11_SUBJECTS = [
     "summary": "Chờ bạn gửi file/ảnh đề cương Hóa học 11"
   },
   {
-    "id": "ck1-sinh-11",
-    "subject": "Sinh học",
-    "shortName": "Sinh học 11",
-    "icon": "dna",
-    "color": "lime",
+    "id": "ck1-congnghe-11",
+    "subject": "Công nghệ",
+    "shortName": "Công nghệ 11",
+    "icon": "wrench",
+    "color": "orange",
     "status": "pending",
-    "title": "Đề cương Cuối HK I — Sinh học 11",
-    "summary": "Chờ bạn gửi file/ảnh đề cương Sinh học 11"
+    "title": "Đề cương Cuối HK I — Công nghệ 11",
+    "summary": "Chờ bạn gửi file/ảnh đề cương Công nghệ 11",
+    "questions": [],
+    "essays": []
   },
   {
     "id": "ck1-anh-11",
@@ -7222,14 +7224,16 @@ window.OUTLINE_11_SUBJECTS = [
     "summary": "Chờ bạn gửi file/ảnh đề cương Lịch sử 11"
   },
   {
-    "id": "ck1-dia-11",
-    "subject": "Địa lí",
-    "shortName": "Địa lí 11",
-    "icon": "globe",
+    "id": "ck1-gdqpan-11",
+    "subject": "Giáo dục QP&AN",
+    "shortName": "GDQP&AN 11",
+    "icon": "shield-check",
     "color": "teal",
     "status": "pending",
-    "title": "Đề cương Cuối HK I — Địa lí 11",
-    "summary": "Chờ bạn gửi file/ảnh đề cương Địa lí 11"
+    "title": "Đề cương Cuối HK I — Giáo dục Quốc phòng và An ninh 11",
+    "summary": "Chờ bạn gửi file/ảnh đề cương Giáo dục QP&AN 11",
+    "questions": [],
+    "essays": []
   },
   {
     "id": "ck1-tin-11",
