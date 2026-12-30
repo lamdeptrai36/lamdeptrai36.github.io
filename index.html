@@ -448,10 +448,31 @@
         </div>
 
         <!-- Exam Quota Pill (hidden for Owner VIP) -->
-        <button id="btnOpenQuotaModal" type="button" title="Số lượt làm đề còn lại — bấm để nhập mã 6 số hoặc mua thêm +40 đề"
+        <button id="btnOpenQuotaModal" type="button" title="Số lượt làm đề còn lại — bấm để nhập mã 6 số, đồng bộ mây hoặc mua thêm +40 đề"
           class="h-9 px-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200/90 text-amber-800 flex items-center gap-1 text-xs font-extrabold transition shrink-0">
           <span>🎫</span>
           <span id="quotaPillText">20 đề</span>
+        </button>
+
+        <!-- Leaderboard Button (#1) -->
+        <button id="btnOpenLeaderboard" type="button" title="Bảng xếp hạng Top điểm toàn trường"
+          class="h-9 px-2.5 rounded-xl bg-yellow-50 hover:bg-yellow-100 border border-yellow-200/90 text-yellow-800 flex items-center gap-1 text-xs font-extrabold transition shrink-0">
+          <span>🏆</span>
+          <span class="hidden lg:inline">Top</span>
+        </button>
+
+        <!-- Analytics & Weak-Spot Trainer Button (#8) -->
+        <button id="btnOpenAnalytics" type="button" title="Biểu đồ điểm số & Đề ôn riêng câu hay sai"
+          class="h-9 px-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200/90 text-emerald-800 flex items-center gap-1 text-xs font-extrabold transition shrink-0">
+          <span>📈</span>
+          <span class="hidden xl:inline">Điểm yếu</span>
+        </button>
+
+        <!-- Secret Owner Admin Button (#4 — ONLY visible for VIP lamvip36) -->
+        <button id="btnOpenOwnerAdmin" type="button" title="Bảng Admin bí mật của Lâm (Doanh thu & Tạo mã tặng)"
+          class="hidden h-9 px-2.5 rounded-xl bg-gradient-to-r from-rose-500 to-orange-500 hover:opacity-95 text-white flex items-center gap-1 text-xs font-extrabold shadow-sm transition shrink-0">
+          <span>📊</span>
+          <span class="hidden sm:inline">Admin</span>
         </button>
 
         <!-- Gemini AI Settings Button -->
@@ -852,6 +873,10 @@
           </div>
 
           <div class="flex flex-wrap items-center gap-2">
+            <button id="btnSubmitLeaderboardResult" type="button" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:opacity-95 text-white text-xs sm:text-sm font-extrabold shadow-sm transition flex items-center gap-1.5">
+              <span>🏆</span>
+              <span>Lưu lên Bảng xếp hạng</span>
+            </button>
             <button id="btnRetryShuffleResult" type="button" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold transition flex items-center gap-1.5">
               <i data-lucide="shuffle" class="w-4 h-4"></i>
               <span>Làm lại (Trộn mới A-D)</span>
@@ -1296,6 +1321,232 @@
             <p id="qrPaidFeedback" class="hidden text-[11px] font-bold text-emerald-700 dark:text-emerald-400"></p>
           </form>
         </details>
+        <!-- Cloud Quota Sync (#5: Sync remaining exams across phone/PC with Phone/ID + 4-digit PIN) -->
+        <details id="qrCloudSyncDetails" class="rounded-2xl bg-sky-50/70 dark:bg-slate-800/80 border border-sky-200/80 dark:border-slate-700 p-3">
+          <summary class="cursor-pointer text-xs font-extrabold text-sky-800 dark:text-sky-300 select-none flex items-center justify-between gap-2">
+            <span id="qrSyncSummaryLabel">☁️ Đồng bộ lượt làm đề sang máy khác (SĐT + PIN)</span>
+            <span class="text-[10px] font-bold text-sky-600 dark:text-sky-400 shrink-0">Mở</span>
+          </summary>
+          <div class="mt-2.5 space-y-2">
+            <p class="text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed">
+              Lưu lượt đề đã mua lên mây để đổi từ điện thoại sang máy tính vẫn còn nguyên số đề!
+            </p>
+            <div id="qrSyncedActiveBar" class="hidden flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-xs">
+              <span class="font-bold text-emerald-800 dark:text-emerald-300">☁️ Đang đồng bộ: <strong id="qrSyncedAccountLabel">...</strong></span>
+              <div class="flex items-center gap-1.5">
+                <button id="btnSyncNow" type="button" class="px-2 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-bold">Đồng bộ</button>
+                <button id="btnSyncLogout" type="button" class="px-2 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 text-[10px] font-bold">Ngắt</button>
+              </div>
+            </div>
+            <form id="qrCloudSyncForm" class="space-y-2">
+              <div class="grid grid-cols-3 gap-2">
+                <input id="qrSyncAccountInput" type="text" maxlength="32" required placeholder="SĐT hoặc tên TK (vd: 0912345678)"
+                  class="col-span-2 px-3 py-2 rounded-xl border border-sky-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                <input id="qrSyncPinInput" type="password" inputmode="numeric" maxlength="4" required placeholder="PIN 4 số"
+                  class="px-3 py-2 rounded-xl border border-sky-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-center font-bold tracking-widest text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500" />
+              </div>
+              <button id="btnCloudSyncSubmit" type="submit"
+                class="w-full py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-extrabold shadow-xs transition">
+                ☁️ Lưu / Khôi phục lượt làm đề từ mây
+              </button>
+              <p id="qrSyncFeedback" class="hidden text-[11px] font-bold"></p>
+            </form>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal #1: Leaderboard (Bảng xếp hạng Top điểm) -->
+  <div id="modalLeaderboard" class="hidden fixed inset-0 z-[94] bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl border border-yellow-200/90 dark:border-slate-700 animate-fade my-auto">
+      <div class="bg-gradient-to-r from-amber-500 via-yellow-500 to-orange-500 px-5 py-4 text-white relative">
+        <button id="btnCloseLeaderboard" type="button" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 flex items-center justify-center transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-extrabold mb-1">
+          <span>🏆</span>
+          <span>BẢNG VÀNG THI ĐUA QUIZLAB</span>
+        </div>
+        <h3 class="text-base sm:text-lg font-extrabold leading-snug">Bảng Xếp Hạng Top Điểm</h3>
+        <p class="text-xs text-white/95 mt-0.5">Xếp theo % điểm cao nhất → thời gian làm bài nhanh nhất.</p>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-4 max-h-[78vh] overflow-y-auto">
+        <!-- Quick Submit Form (shown when user just finished an exam or clicked Lưu điểm) -->
+        <div id="lbSubmitBox" class="hidden p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="text-xs font-extrabold text-amber-900 dark:text-amber-200">🎯 Lưu điểm bài vừa làm lên Bảng xếp hạng:</div>
+            <span id="lbPendingScoreBadge" class="px-2 py-0.5 rounded-lg bg-amber-500 text-white text-[11px] font-extrabold">—</span>
+          </div>
+          <form id="lbSubmitForm" class="flex flex-col sm:flex-row gap-2">
+            <input id="lbPlayerNameInput" type="text" maxlength="32" required placeholder="Nhập tên / biệt danh của bạn (vd: Minh 11A1)"
+              class="flex-1 px-3 py-2 rounded-xl border border-amber-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-semibold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-amber-500" />
+            <button id="btnLbSubmitNow" type="submit"
+              class="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-extrabold shadow-xs transition shrink-0">
+              🏆 Ghi danh ngay
+            </button>
+          </form>
+          <p id="lbSubmitFeedback" class="hidden text-xs font-bold"></p>
+        </div>
+
+        <!-- Subject Filter Pills -->
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <div id="lbSubjectFilters" class="flex flex-wrap gap-1.5">
+            <button type="button" data-lb-subj="all" class="px-3 py-1 rounded-full text-xs font-extrabold bg-indigo-600 text-white">Tất cả</button>
+          </div>
+          <button id="btnRefreshLeaderboard" type="button" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold transition">↻ Làm mới</button>
+        </div>
+
+        <!-- Leaderboard Rows -->
+        <div id="lbListContainer" class="space-y-2">
+          <p class="text-xs text-slate-500 text-center py-6">Đang tải bảng xếp hạng...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal #8: Score Trend Chart & Weak-Spot Trainer (Biểu đồ điểm yếu & Đề ôn câu hay sai) -->
+  <div id="modalAnalytics" class="hidden fixed inset-0 z-[94] bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl border border-emerald-200/90 dark:border-slate-700 animate-fade my-auto">
+      <div class="bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 px-5 py-4 text-white relative">
+        <button id="btnCloseAnalytics" type="button" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 flex items-center justify-center transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-extrabold mb-1">
+          <span>📈</span>
+          <span>PHÂN TÍCH NĂNG LỰC &amp; LUYỆN CÂU YẾU</span>
+        </div>
+        <h3 class="text-base sm:text-lg font-extrabold leading-snug">Biểu Đồ Điểm Số &amp; Đề Ôn Câu Hay Sai</h3>
+        <p class="text-xs text-white/95 mt-0.5">Tự động theo dõi tiến độ từng lần thi và gom các câu hay làm sai để ôn tập trung.</p>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-4 max-h-[78vh] overflow-y-auto">
+        <!-- Quick Summary KPIs -->
+        <div class="grid grid-cols-3 gap-2.5">
+          <div class="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
+            <div class="text-[11px] font-bold text-slate-500">Số bài đã nộp</div>
+            <div id="anTotalExams" class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">0</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-center">
+            <div class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">Điểm TB</div>
+            <div id="anAvgScore" class="text-xl font-extrabold text-emerald-700 dark:text-emerald-300 mt-0.5">—</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 text-center">
+            <div class="text-[11px] font-bold text-rose-700 dark:text-rose-300">Câu cần ôn lại</div>
+            <div id="anWrongCount" class="text-xl font-extrabold text-rose-700 dark:text-rose-300 mt-0.5">0</div>
+          </div>
+        </div>
+
+        <!-- Inline SVG Score Trend Chart -->
+        <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2">
+          <div class="text-xs font-extrabold text-slate-800 dark:text-slate-200">📊 Biểu đồ điểm các lần thi gần nhất (thang 10)</div>
+          <div id="anTrendChartBox" class="w-full overflow-x-auto">
+            <p class="text-xs text-slate-500 py-4 text-center">Nộp ít nhất 1 đề có chấm điểm để xem biểu đồ tiến độ.</p>
+          </div>
+        </div>
+
+        <!-- Subject Strength Breakdown -->
+        <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2.5">
+          <div class="text-xs font-extrabold text-slate-800 dark:text-slate-200">🎯 Điểm yếu theo môn học</div>
+          <div id="anSubjectBars" class="space-y-2">
+            <p class="text-xs text-slate-500">Chưa có dữ liệu điểm theo môn.</p>
+          </div>
+        </div>
+
+        <!-- Weak-Spot Custom Exam Launcher -->
+        <div class="p-3.5 rounded-2xl bg-gradient-to-br from-rose-50 to-amber-50 dark:from-slate-800 dark:to-slate-800 border border-rose-200/90 dark:border-slate-700 space-y-2.5">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div>
+              <div class="text-xs font-extrabold text-rose-900 dark:text-rose-300">🔥 Đề Ôn Riêng Câu Hay Sai (Tự động tráo A–D)</div>
+              <div id="anWeakSpotDesc" class="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">Tập trung xử lý dứt điểm các câu bạn từng làm sai.</div>
+            </div>
+            <button id="btnStartAllWeakExam" type="button"
+              class="px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold shadow-xs transition shrink-0">
+              🎯 Ôn toàn bộ câu sai
+            </button>
+          </div>
+          <div id="anWeakSubjectButtons" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal #4: Secret Owner Admin Dashboard (ONLY for VIP lamvip36) -->
+  <div id="modalOwnerAdmin" class="hidden fixed inset-0 z-[96] bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl border border-rose-200/90 dark:border-slate-700 animate-fade my-auto">
+      <div class="bg-gradient-to-r from-slate-900 via-rose-900 to-orange-800 px-5 py-4 text-white relative">
+        <button id="btnCloseOwnerAdmin" type="button" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 flex items-center justify-center transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 text-[11px] font-extrabold mb-1">
+          <span>👑</span>
+          <span>BẢNG QUẢN TRỊ BÍ MẬT — CHỈ DÀNH CHO LÂM</span>
+        </div>
+        <h3 class="text-base sm:text-lg font-extrabold leading-snug">Doanh Thu 5.000đ &amp; Tạo Mã Tặng Bạn</h3>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-4 max-h-[78vh] overflow-y-auto">
+        <!-- Revenue KPIs -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div class="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800">
+            <div class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">Hôm nay</div>
+            <div id="admTodayRev" class="text-base sm:text-lg font-extrabold text-emerald-800 dark:text-emerald-200 mt-0.5">0đ</div>
+            <div id="admTodayOrders" class="text-[10px] text-emerald-600 dark:text-emerald-400">0 đơn</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800">
+            <div class="text-[11px] font-bold text-indigo-700 dark:text-indigo-300">Tổng doanh thu</div>
+            <div id="admTotalRev" class="text-base sm:text-lg font-extrabold text-indigo-800 dark:text-indigo-200 mt-0.5">0đ</div>
+            <div id="admTotalOrders" class="text-[10px] text-indigo-600 dark:text-indigo-400">0 đơn</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800">
+            <div class="text-[11px] font-bold text-sky-700 dark:text-sky-300">TK đồng bộ mây</div>
+            <div id="admSyncedAccs" class="text-base sm:text-lg font-extrabold text-sky-800 dark:text-sky-200 mt-0.5">0</div>
+            <div class="text-[10px] text-sky-600 dark:text-sky-400">người dùng</div>
+          </div>
+          <div class="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800">
+            <div class="text-[11px] font-bold text-amber-700 dark:text-amber-300">Bảng xếp hạng</div>
+            <div id="admLbCount" class="text-base sm:text-lg font-extrabold text-amber-800 dark:text-amber-200 mt-0.5">0</div>
+            <div class="text-[10px] text-amber-600 dark:text-amber-400">lượt ghi danh</div>
+          </div>
+        </div>
+
+        <!-- 1-Click Gift Code Generator -->
+        <div class="p-3.5 rounded-2xl bg-rose-50/80 dark:bg-slate-800 border border-rose-200 dark:border-slate-700 space-y-2.5">
+          <div class="text-xs font-extrabold text-rose-900 dark:text-rose-300">🎁 Tạo nhanh mã 6 số tặng bạn bè (dùng 1 lần toàn hệ thống)</div>
+          <div class="flex flex-wrap gap-2">
+            <select id="admGiftBonusSelect" class="px-3 py-2 rounded-xl border border-rose-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold text-slate-800 dark:text-white">
+              <option value="40">+40 đề (Gói 5k)</option>
+              <option value="100">+100 đề (Gói VIP bạn thân)</option>
+              <option value="999">+999 đề (Cày thả ga)</option>
+            </select>
+            <input id="admGiftNoteInput" type="text" maxlength="50" placeholder="Ghi chú (vd: Tặng Minh 11A)"
+              class="flex-1 min-w-[140px] px-3 py-2 rounded-xl border border-rose-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-white" />
+            <button id="btnAdmGenCode" type="button"
+              class="px-4 py-2 rounded-xl bg-gradient-to-r from-rose-600 to-orange-600 hover:opacity-95 text-white text-xs font-extrabold shadow-xs transition shrink-0">
+              ⚡ Tạo mã ngay
+            </button>
+          </div>
+          <div id="admGenCodeResult" class="hidden flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border-2 border-emerald-400">
+            <div>
+              <div class="text-[10px] font-bold text-slate-500">MÃ 6 SỐ VỪA TẠO:</div>
+              <code id="admGenCodeText" class="text-lg font-extrabold tracking-[0.25em] text-emerald-700 dark:text-emerald-400 select-all">000000</code>
+              <span id="admGenCodeMeta" class="ml-2 text-xs font-bold text-slate-600 dark:text-slate-300"></span>
+            </div>
+            <button id="btnAdmCopyGift" type="button" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold">Copy mã</button>
+          </div>
+        </div>
+
+        <!-- Recent Paid Orders -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <div class="text-xs font-extrabold text-slate-800 dark:text-slate-200">💳 Giao dịch chuyển khoản tự động gần nhất</div>
+            <button id="btnAdmRefresh" type="button" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200">↻ Tải lại</button>
+          </div>
+          <div id="admOrdersList" class="space-y-1.5 max-h-56 overflow-y-auto">
+            <p class="text-xs text-slate-500 text-center py-4">Đang tải dữ liệu doanh thu...</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -6635,6 +6886,16 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       if (!wasAlreadySubmitted) {
         const now = new Date();
         const timeLabel = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')} ${now.getDate()}/${now.getMonth() + 1}`;
+        const elapsedSec = state.durationMinutes > 0
+          ? Math.max(1, (state.durationMinutes * 60) - (state.secondsLeft || 0))
+          : Math.max(1, Math.round((Date.now() - (state.startedAt || Date.now())) / 1000));
+        window._quizlabLastExamResult = score10 === null ? null : {
+          title: state.examTitle,
+          subject: state.subject,
+          score: score10,
+          maxScore: 10,
+          durationSec: elapsedSec
+        };
         saveExamHistoryEntry({
           title: state.examTitle,
           subject: state.subject,
@@ -8229,12 +8490,543 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         });
       }
 
-      // Sync quota pill on startup & whenever Owner VIP changes
+      // ==================== #5 CLOUD QUOTA SYNC (Phone/ID + 4-digit PIN) ====================
+      const CLOUD_SYNC_KEY = 'quizlab_cloud_sync_v1';
+      const qrCloudSyncForm = document.getElementById('qrCloudSyncForm');
+      const qrSyncAccountInput = document.getElementById('qrSyncAccountInput');
+      const qrSyncPinInput = document.getElementById('qrSyncPinInput');
+      const qrSyncFeedback = document.getElementById('qrSyncFeedback');
+      const qrSyncedActiveBar = document.getElementById('qrSyncedActiveBar');
+      const qrSyncedAccountLabel = document.getElementById('qrSyncedAccountLabel');
+      const qrSyncSummaryLabel = document.getElementById('qrSyncSummaryLabel');
+      const btnSyncNow = document.getElementById('btnSyncNow');
+      const btnSyncLogout = document.getElementById('btnSyncLogout');
+
+      function loadSyncCreds() {
+        try { return JSON.parse(localStorage.getItem(CLOUD_SYNC_KEY) || 'null'); } catch (_) { return null; }
+      }
+
+      function updateSyncUI() {
+        const creds = loadSyncCreds();
+        if (creds && creds.accountId) {
+          if (qrSyncedActiveBar) qrSyncedActiveBar.classList.remove('hidden');
+          if (qrSyncedAccountLabel) qrSyncedAccountLabel.textContent = creds.accountId;
+          if (qrSyncSummaryLabel) qrSyncSummaryLabel.textContent = `☁️ Đã đồng bộ mây: ${creds.accountId}`;
+          if (qrCloudSyncForm) qrCloudSyncForm.classList.add('hidden');
+        } else {
+          if (qrSyncedActiveBar) qrSyncedActiveBar.classList.add('hidden');
+          if (qrSyncSummaryLabel) qrSyncSummaryLabel.textContent = '☁️ Đồng bộ lượt làm đề sang máy khác (SĐT + PIN)';
+          if (qrCloudSyncForm) qrCloudSyncForm.classList.remove('hidden');
+        }
+      }
+
+      async function performCloudSync(accountId, pin, silent = false) {
+        try {
+          const resp = await fetch(`${PAY_API_BASE}/api/account/sync`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ accountId, pin, localQuota: loadQuotaState() })
+          });
+          const data = await resp.json().catch(() => ({}));
+          if (!resp.ok || !data.ok) {
+            if (!silent && qrSyncFeedback) {
+              qrSyncFeedback.className = 'text-[11px] font-bold text-rose-600 dark:text-rose-400';
+              qrSyncFeedback.textContent = resp.status === 401
+                ? '❌ Sai mã PIN 4 số cho tài khoản này!'
+                : '⚠️ Không thể đồng bộ lúc này, vui lòng thử lại.';
+              qrSyncFeedback.classList.remove('hidden');
+            }
+            return false;
+          }
+          if (data.quota) {
+            saveQuotaState(data.quota);
+            updateQuotaUI();
+          }
+          try { localStorage.setItem(CLOUD_SYNC_KEY, JSON.stringify({ accountId: data.accountId, pin })); } catch (_) {}
+          updateSyncUI();
+          if (!silent) {
+            const rem = Math.max(0, (data.quota.limit || 20) - (data.quota.used || 0));
+            showToast(`☁️ Đồng bộ thành công (${data.accountId}) · Còn ${rem} đề!`, 'success');
+          }
+          return true;
+        } catch (_) {
+          return false;
+        }
+      }
+
+      // Auto-sync in background whenever quota changes & on page startup if linked
+      const _origSaveQuotaState = saveQuotaState;
+      saveQuotaState = function(q) {
+        _origSaveQuotaState(q);
+      };
+      function triggerBgCloudSync() {
+        const creds = loadSyncCreds();
+        if (creds && creds.accountId && creds.pin && !isOwnerVip()) {
+          performCloudSync(creds.accountId, creds.pin, true);
+        }
+      }
+      const _origApplyBonus = applyBonusExamsAndProceed;
+      applyBonusExamsAndProceed = function(bonusExams, redeemToken, toastMsg) {
+        _origApplyBonus(bonusExams, redeemToken, toastMsg);
+        triggerBgCloudSync();
+      };
+
+      if (qrCloudSyncForm) {
+        qrCloudSyncForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const acc = (qrSyncAccountInput ? qrSyncAccountInput.value : '').trim();
+          const pin = (qrSyncPinInput ? qrSyncPinInput.value : '').replace(/\D/g, '');
+          if (acc.length < 4 || pin.length !== 4) {
+            if (qrSyncFeedback) {
+              qrSyncFeedback.className = 'text-[11px] font-bold text-rose-600';
+              qrSyncFeedback.textContent = '⚠️ Nhập SĐT/tên TK (≥4 ký tự) và đúng 4 số PIN!';
+              qrSyncFeedback.classList.remove('hidden');
+            }
+            return;
+          }
+          const btn = document.getElementById('btnCloudSyncSubmit');
+          if (btn) btn.disabled = true;
+          await performCloudSync(acc, pin, false);
+          if (btn) btn.disabled = false;
+        });
+      }
+      if (btnSyncNow) {
+        btnSyncNow.addEventListener('click', () => {
+          const creds = loadSyncCreds();
+          if (creds) performCloudSync(creds.accountId, creds.pin, false);
+        });
+      }
+      if (btnSyncLogout) {
+        btnSyncLogout.addEventListener('click', () => {
+          try { localStorage.removeItem(CLOUD_SYNC_KEY); } catch (_) {}
+          updateSyncUI();
+          showToast('Đã ngắt liên kết đồng bộ trên máy này.', 'info');
+        });
+      }
+      updateSyncUI();
+      triggerBgCloudSync();
+
+      // ==================== #1 LEADERBOARD (BẢNG XẾP HẠNG TOP ĐIỂM) ====================
+      const modalLeaderboard = document.getElementById('modalLeaderboard');
+      const btnOpenLeaderboard = document.getElementById('btnOpenLeaderboard');
+      const btnCloseLeaderboard = document.getElementById('btnCloseLeaderboard');
+      const btnSubmitLeaderboardResult = document.getElementById('btnSubmitLeaderboardResult');
+      const btnRefreshLeaderboard = document.getElementById('btnRefreshLeaderboard');
+      const lbSubjectFilters = document.getElementById('lbSubjectFilters');
+      const lbListContainer = document.getElementById('lbListContainer');
+      const lbSubmitBox = document.getElementById('lbSubmitBox');
+      const lbPendingScoreBadge = document.getElementById('lbPendingScoreBadge');
+      const lbSubmitForm = document.getElementById('lbSubmitForm');
+      const lbPlayerNameInput = document.getElementById('lbPlayerNameInput');
+      const lbSubmitFeedback = document.getElementById('lbSubmitFeedback');
+      let currentLbSubject = 'all';
+
+      function formatDurationShort(sec) {
+        const s = Math.max(0, Math.round(Number(sec) || 0));
+        const m = Math.floor(s / 60);
+        const r = s % 60;
+        return m > 0 ? `${m}p${String(r).padStart(2, '0')}s` : `${r}s`;
+      }
+
+      async function loadLeaderboardData(subj = 'all') {
+        currentLbSubject = subj || 'all';
+        if (lbListContainer) {
+          lbListContainer.innerHTML = '<p class="text-xs text-slate-500 text-center py-6">Đang tải bảng xếp hạng...</p>';
+        }
+        try {
+          const resp = await fetch(`${PAY_API_BASE}/api/leaderboard?subject=${encodeURIComponent(currentLbSubject)}&limit=30`, { cache: 'no-store' });
+          const data = await resp.json();
+          if (!resp.ok || !data.ok) throw new Error('LB_ERR');
+
+          if (lbSubjectFilters) {
+            const subjs = ['all', ...(data.subjects || [])];
+            lbSubjectFilters.innerHTML = subjs.map(s => {
+              const active = s === currentLbSubject;
+              const cls = active
+                ? 'px-3 py-1 rounded-full text-xs font-extrabold bg-indigo-600 text-white shadow-xs'
+                : 'px-3 py-1 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200';
+              return `<button type="button" data-lb-subj="${escapeHtml(s)}" class="${cls}">${s === 'all' ? 'Tất cả' : escapeHtml(s)}</button>`;
+            }).join('');
+          }
+
+          const rows = data.entries || [];
+          if (!rows.length) {
+            lbListContainer.innerHTML = '<p class="text-xs text-slate-500 text-center py-6">Chưa có ai ghi danh môn này. Hãy làm bài và trở thành Top 1 đầu tiên! 🏆</p>';
+            return;
+          }
+
+          lbListContainer.innerHTML = rows.map((row, idx) => {
+            const rank = idx + 1;
+            const medal = rank === 1 ? '🥇' : (rank === 2 ? '🥈' : (rank === 3 ? '🥉' : `#${rank}`));
+            const rowBg = rank === 1
+              ? 'bg-gradient-to-r from-amber-50 to-yellow-50 dark:from-amber-950/40 dark:to-yellow-950/30 border-amber-300 dark:border-amber-700'
+              : (rank <= 3
+                ? 'bg-slate-50 dark:bg-slate-800/90 border-slate-200 dark:border-slate-700'
+                : 'bg-white dark:bg-slate-900 border-slate-200/80 dark:border-slate-800');
+            return `
+              <div class="p-3 rounded-2xl border ${rowBg} flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-8 h-8 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-sm font-extrabold shrink-0">${medal}</div>
+                  <div class="min-w-0">
+                    <div class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white truncate">${escapeHtml(row.playerName)}</div>
+                    <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${escapeHtml(row.subject)} · ${escapeHtml(row.examTitle)}</div>
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="text-sm font-extrabold text-emerald-700 dark:text-emerald-400">${Number(row.score).toFixed(2)}/${row.maxScore}đ</div>
+                  <div class="text-[10px] font-bold text-slate-500">⏱ ${formatDurationShort(row.durationSec)}</div>
+                </div>
+              </div>`;
+          }).join('');
+        } catch (_) {
+          if (lbListContainer) {
+            lbListContainer.innerHTML = '<p class="text-xs text-rose-500 text-center py-6">Không tải được bảng xếp hạng lúc này.</p>';
+          }
+        }
+      }
+
+      function openLeaderboardModal(showSubmit = false) {
+        if (!modalLeaderboard) return;
+        const last = window._quizlabLastExamResult;
+        if (lbSubmitBox) {
+          if (showSubmit && last && typeof last.score === 'number') {
+            lbSubmitBox.classList.remove('hidden');
+            if (lbPendingScoreBadge) lbPendingScoreBadge.textContent = `${last.score.toFixed(2)}/10đ · ${last.subject}`;
+            if (lbSubmitFeedback) lbSubmitFeedback.classList.add('hidden');
+          } else {
+            lbSubmitBox.classList.add('hidden');
+          }
+        }
+        modalLeaderboard.classList.remove('hidden');
+        if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+        loadLeaderboardData(showSubmit && last ? last.subject : 'all');
+      }
+
+      if (btnOpenLeaderboard) btnOpenLeaderboard.addEventListener('click', () => openLeaderboardModal(false));
+      if (btnSubmitLeaderboardResult) btnSubmitLeaderboardResult.addEventListener('click', () => openLeaderboardModal(true));
+      if (btnCloseLeaderboard) btnCloseLeaderboard.addEventListener('click', () => modalLeaderboard.classList.add('hidden'));
+      if (modalLeaderboard) {
+        modalLeaderboard.addEventListener('click', (e) => {
+          if (e.target.id === 'modalLeaderboard') modalLeaderboard.classList.add('hidden');
+        });
+      }
+      if (btnRefreshLeaderboard) btnRefreshLeaderboard.addEventListener('click', () => loadLeaderboardData(currentLbSubject));
+      if (lbSubjectFilters) {
+        lbSubjectFilters.addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-lb-subj]');
+          if (btn) loadLeaderboardData(btn.getAttribute('data-lb-subj'));
+        });
+      }
+      if (lbSubmitForm) {
+        lbSubmitForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const last = window._quizlabLastExamResult;
+          const name = (lbPlayerNameInput ? lbPlayerNameInput.value : '').trim();
+          if (!last || name.length < 2) return;
+          const btn = document.getElementById('btnLbSubmitNow');
+          if (btn) btn.disabled = true;
+          try {
+            const resp = await fetch(`${PAY_API_BASE}/api/leaderboard`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                playerName: name,
+                subject: last.subject || 'Tổng hợp',
+                examTitle: last.title || 'Đề luyện tập',
+                score: last.score,
+                maxScore: last.maxScore || 10,
+                durationSec: last.durationSec || 60
+              })
+            });
+            const data = await resp.json().catch(() => ({}));
+            if (resp.ok && data.ok) {
+              if (lbSubmitFeedback) {
+                lbSubmitFeedback.className = 'text-xs font-extrabold text-emerald-700 dark:text-emerald-400';
+                lbSubmitFeedback.textContent = '🎉 Đã ghi danh thành công lên Bảng xếp hạng!';
+                lbSubmitFeedback.classList.remove('hidden');
+              }
+              window._quizlabLastExamResult = null;
+              showToast('🏆 Đã lưu điểm lên Bảng xếp hạng!', 'success');
+              loadLeaderboardData(last.subject || 'all');
+            }
+          } catch (_) {}
+          if (btn) btn.disabled = false;
+        });
+      }
+
+      // ==================== #8 ANALYTICS & WEAK-SPOT TRAINER (BIỂU ĐỒ ĐIỂM YẾU) ====================
+      const modalAnalytics = document.getElementById('modalAnalytics');
+      const btnOpenAnalytics = document.getElementById('btnOpenAnalytics');
+      const btnCloseAnalytics = document.getElementById('btnCloseAnalytics');
+      const btnStartAllWeakExam = document.getElementById('btnStartAllWeakExam');
+
+      function renderAnalyticsModal() {
+        const hist = loadExamHistory();
+        const scored = hist.filter(h => typeof h.score === 'number');
+        let wrongList = [];
+        try { wrongList = JSON.parse(localStorage.getItem('quizlab_wrong_book_v3') || '[]'); } catch (_) {}
+
+        const elTotal = document.getElementById('anTotalExams');
+        const elAvg = document.getElementById('anAvgScore');
+        const elWrong = document.getElementById('anWrongCount');
+        if (elTotal) elTotal.textContent = String(hist.length);
+        if (elWrong) elWrong.textContent = String(wrongList.length);
+        if (elAvg) {
+          elAvg.textContent = scored.length
+            ? (scored.reduce((a, b) => a + b.score, 0) / scored.length).toFixed(2) + 'đ'
+            : '—';
+        }
+
+        // 1. Inline SVG Trend Chart (chronological left -> right, up to last 12 scored exams)
+        const chartBox = document.getElementById('anTrendChartBox');
+        if (chartBox) {
+          const pts = scored.slice(0, 12).reverse();
+          if (!pts.length) {
+            chartBox.innerHTML = '<p class="text-xs text-slate-500 py-4 text-center">Nộp ít nhất 1 đề có chấm điểm để xem biểu đồ tiến độ.</p>';
+          } else {
+            const W = 520, H = 160, padL = 32, padR = 16, padT = 18, padB = 26;
+            const plotW = W - padL - padR;
+            const plotH = H - padT - padB;
+            const coords = pts.map((p, i) => {
+              const x = pts.length === 1 ? padL + plotW / 2 : padL + (i / (pts.length - 1)) * plotW;
+              const y = padT + plotH - (Math.max(0, Math.min(10, p.score)) / 10) * plotH;
+              return { x, y, score: p.score, label: `#${i + 1}`, title: p.title || '' };
+            });
+            const poly = coords.map(c => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+            const gridLines = [0, 5, 8, 10].map(v => {
+              const gy = padT + plotH - (v / 10) * plotH;
+              return `<line x1="${padL}" y1="${gy}" x2="${W - padR}" y2="${gy}" stroke="#cbd5e1" stroke-dasharray="3 3" stroke-width="1"/>
+                      <text x="${padL - 6}" y="${gy + 3}" text-anchor="end" font-size="10" fill="#64748b">${v}</text>`;
+            }).join('');
+            const dots = coords.map(c => `
+              <circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="4.5" fill="${c.score >= 8 ? '#10b981' : (c.score >= 5 ? '#f59e0b' : '#ef4444')}" stroke="#fff" stroke-width="1.5"/>
+              <text x="${c.x.toFixed(1)}" y="${(c.y - 8).toFixed(1)}" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">${c.score.toFixed(1)}</text>
+              <text x="${c.x.toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="9" fill="#64748b">${c.label}</text>
+            `).join('');
+            chartBox.innerHTML = `
+              <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto max-h-44">
+                ${gridLines}
+                ${coords.length > 1 ? `<polyline fill="none" stroke="#4f46e5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${poly}"/>` : ''}
+                ${dots}
+              </svg>`;
+          }
+        }
+
+        // 2. Subject Strength Bars (sorted weakest first!)
+        const subjBox = document.getElementById('anSubjectBars');
+        if (subjBox) {
+          const bySubj = new Map();
+          scored.forEach(item => {
+            const s = item.subject || 'Tổng hợp';
+            if (!bySubj.has(s)) bySubj.set(s, { sum: 0, count: 0 });
+            const cur = bySubj.get(s);
+            cur.sum += item.score;
+            cur.count += 1;
+          });
+          const entries = Array.from(bySubj.entries())
+            .map(([subject, v]) => ({ subject, avg: v.sum / v.count, count: v.count }))
+            .sort((a, b) => a.avg - b.avg);
+
+          if (!entries.length) {
+            subjBox.innerHTML = '<p class="text-xs text-slate-500">Chưa có dữ liệu điểm theo môn.</p>';
+          } else {
+            subjBox.innerHTML = entries.map(e => {
+              const pct = Math.max(4, Math.min(100, e.avg * 10));
+              const tag = e.avg < 5 ? 'Cần cày gấp' : (e.avg < 8 ? 'Khá — cố lên' : 'Vững kiến thức');
+              const barCls = e.avg < 5 ? 'bg-rose-500' : (e.avg < 8 ? 'bg-amber-500' : 'bg-emerald-500');
+              const txtCls = e.avg < 5 ? 'text-rose-600' : (e.avg < 8 ? 'text-amber-700' : 'text-emerald-700');
+              return `
+                <div class="space-y-1">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-bold text-slate-800 dark:text-slate-200">${escapeHtml(e.subject)} <span class="text-[10px] font-normal text-slate-500">(${e.count} bài)</span></span>
+                    <span class="font-extrabold ${txtCls}">${e.avg.toFixed(2)}đ · ${tag}</span>
+                  </div>
+                  <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                    <div class="h-full rounded-full ${barCls}" style="width:${pct.toFixed(0)}%"></div>
+                  </div>
+                </div>`;
+            }).join('');
+          }
+        }
+
+        // 3. Weak-Spot Exam Launcher by subject
+        const weakSubjBox = document.getElementById('anWeakSubjectButtons');
+        const weakDesc = document.getElementById('anWeakSpotDesc');
+        if (weakDesc) {
+          weakDesc.textContent = wrongList.length
+            ? `Đang có ${wrongList.length} câu hay làm sai trong sổ tay — bấm để tạo ngay 1 đề ôn tập trung!`
+            : 'Bạn chưa có câu sai nào được lưu. Khi nộp bài có câu sai, hệ thống tự gom vào đây!';
+        }
+        if (btnStartAllWeakExam) {
+          btnStartAllWeakExam.disabled = wrongList.length === 0;
+          btnStartAllWeakExam.classList.toggle('opacity-50', wrongList.length === 0);
+        }
+        if (weakSubjBox) {
+          const wBySubj = new Map();
+          wrongList.forEach(q => {
+            const s = q._savedSubject || 'Tổng hợp';
+            if (!wBySubj.has(s)) wBySubj.set(s, []);
+            wBySubj.get(s).push(q);
+          });
+          weakSubjBox.innerHTML = Array.from(wBySubj.entries()).map(([s, arr]) =>
+            `<button type="button" data-weak-subj="${escapeHtml(s)}" class="px-2.5 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-rose-200 dark:border-slate-600 hover:bg-rose-100 text-rose-800 dark:text-rose-300 text-[11px] font-extrabold transition">🎯 Ôn ${escapeHtml(s)} (${arr.length} câu)</button>`
+          ).join('');
+        }
+      }
+
+      function launchWeakSpotExam(subjectFilter = null) {
+        let wrongList = [];
+        try { wrongList = JSON.parse(localStorage.getItem('quizlab_wrong_book_v3') || '[]'); } catch (_) {}
+        const subset = subjectFilter ? wrongList.filter(q => (q._savedSubject || 'Tổng hợp') === subjectFilter) : wrongList;
+        if (!subset.length) {
+          showToast('Chưa có câu sai nào để ôn!', 'info');
+          return;
+        }
+        if (modalAnalytics) modalAnalytics.classList.add('hidden');
+        const label = subjectFilter ? `Ôn câu yếu — ${subjectFilter} (${subset.length} câu)` : `Ôn tập trung ${subset.length} câu hay sai`;
+        loadExamData(label, subjectFilter || 'Tổng hợp', Math.max(15, subset.length * 2), subset);
+      }
+
+      if (btnOpenAnalytics) {
+        btnOpenAnalytics.addEventListener('click', () => {
+          renderAnalyticsModal();
+          if (modalAnalytics) modalAnalytics.classList.remove('hidden');
+          if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+        });
+      }
+      if (btnCloseAnalytics) btnCloseAnalytics.addEventListener('click', () => modalAnalytics.classList.add('hidden'));
+      if (modalAnalytics) {
+        modalAnalytics.addEventListener('click', (e) => {
+          if (e.target.id === 'modalAnalytics') modalAnalytics.classList.add('hidden');
+        });
+      }
+      if (btnStartAllWeakExam) btnStartAllWeakExam.addEventListener('click', () => launchWeakSpotExam(null));
+      const anWeakSubjectButtons = document.getElementById('anWeakSubjectButtons');
+      if (anWeakSubjectButtons) {
+        anWeakSubjectButtons.addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-weak-subj]');
+          if (btn) launchWeakSpotExam(btn.getAttribute('data-weak-subj'));
+        });
+      }
+
+      // ==================== #4 SECRET OWNER ADMIN DASHBOARD (VIP lamvip36 ONLY) ====================
+      const btnOpenOwnerAdmin = document.getElementById('btnOpenOwnerAdmin');
+      const modalOwnerAdmin = document.getElementById('modalOwnerAdmin');
+      const btnCloseOwnerAdmin = document.getElementById('btnCloseOwnerAdmin');
+      const btnAdmRefresh = document.getElementById('btnAdmRefresh');
+      const btnAdmGenCode = document.getElementById('btnAdmGenCode');
+      const btnAdmCopyGift = document.getElementById('btnAdmCopyGift');
+
+      function formatVnd(n) {
+        return Number(n || 0).toLocaleString('vi-VN') + 'đ';
+      }
+
+      async function loadOwnerAdminStats() {
+        if (!isOwnerVip()) return;
+        const ordersHost = document.getElementById('admOrdersList');
+        if (ordersHost) ordersHost.innerHTML = '<p class="text-xs text-slate-500 text-center py-4">Đang tải dữ liệu doanh thu...</p>';
+        try {
+          const resp = await fetch(`${PAY_API_BASE}/api/admin/stats`, {
+            headers: { 'X-Admin-Pass': OWNER_SECRET_CODE },
+            cache: 'no-store'
+          });
+          const data = await resp.json();
+          if (!resp.ok || !data.ok) throw new Error('ADM_ERR');
+
+          const s = data.summary || {};
+          const setT = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+          setT('admTodayRev', formatVnd(s.todayRevenue));
+          setT('admTodayOrders', `${s.todayOrders || 0} đơn`);
+          setT('admTotalRev', formatVnd(s.totalRevenue));
+          setT('admTotalOrders', `${s.totalOrders || 0} đơn`);
+          setT('admSyncedAccs', String(s.syncedAccounts || 0));
+          setT('admLbCount', String(s.leaderboardEntries || 0));
+
+          const orders = data.recentPaidOrders || [];
+          if (!orders.length) {
+            ordersHost.innerHTML = '<p class="text-xs text-slate-500 text-center py-4">Chưa có giao dịch chuyển khoản nào.</p>';
+          } else {
+            ordersHost.innerHTML = orders.map(o => {
+              const dt = o.paidAt ? new Date(o.paidAt).toLocaleString('vi-VN', { hour12: false }) : '—';
+              return `
+                <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2 text-xs">
+                  <div class="min-w-0">
+                    <span class="font-extrabold text-indigo-700 dark:text-indigo-300">${escapeHtml(o.orderCode)}</span>
+                    <span class="text-slate-500 ml-1.5">Mã cấp: <strong class="text-slate-800 dark:text-slate-200">${escapeHtml(o.unlockCode || '—')}</strong></span>
+                    <div class="text-[10px] text-slate-400 mt-0.5">${escapeHtml(dt)}</div>
+                  </div>
+                  <span class="px-2 py-1 rounded-lg bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-extrabold shrink-0">+${formatVnd(o.amount)}</span>
+                </div>`;
+            }).join('');
+          }
+        } catch (_) {
+          if (ordersHost) ordersHost.innerHTML = '<p class="text-xs text-rose-500 text-center py-4">Không tải được dữ liệu Admin.</p>';
+        }
+      }
+
+      if (btnOpenOwnerAdmin) {
+        btnOpenOwnerAdmin.addEventListener('click', () => {
+          if (!isOwnerVip()) return;
+          if (modalOwnerAdmin) modalOwnerAdmin.classList.remove('hidden');
+          if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+          loadOwnerAdminStats();
+        });
+      }
+      if (btnCloseOwnerAdmin) btnCloseOwnerAdmin.addEventListener('click', () => modalOwnerAdmin.classList.add('hidden'));
+      if (modalOwnerAdmin) {
+        modalOwnerAdmin.addEventListener('click', (e) => {
+          if (e.target.id === 'modalOwnerAdmin') modalOwnerAdmin.classList.add('hidden');
+        });
+      }
+      if (btnAdmRefresh) btnAdmRefresh.addEventListener('click', loadOwnerAdminStats);
+
+      if (btnAdmGenCode) {
+        btnAdmGenCode.addEventListener('click', async () => {
+          if (!isOwnerVip()) return;
+          btnAdmGenCode.disabled = true;
+          const bonusExams = parseInt(document.getElementById('admGiftBonusSelect')?.value || '40', 10) || 40;
+          const note = (document.getElementById('admGiftNoteInput')?.value || '').trim() || 'Tặng bạn bè';
+          try {
+            const resp = await fetch(`${PAY_API_BASE}/api/admin/generate-code`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'X-Admin-Pass': OWNER_SECRET_CODE },
+              body: JSON.stringify({ bonusExams, note })
+            });
+            const data = await resp.json();
+            if (resp.ok && data.ok) {
+              const box = document.getElementById('admGenCodeResult');
+              const txt = document.getElementById('admGenCodeText');
+              const meta = document.getElementById('admGenCodeMeta');
+              if (txt) txt.textContent = data.code;
+              if (meta) meta.textContent = `(+${data.bonusExams} đề · ${data.note})`;
+              if (box) box.classList.remove('hidden');
+              showToast(`🎁 Đã tạo mã ${data.code} (+${data.bonusExams} đề)!`, 'success');
+            }
+          } catch (_) {}
+          btnAdmGenCode.disabled = false;
+        });
+      }
+      if (btnAdmCopyGift) {
+        btnAdmCopyGift.addEventListener('click', () => {
+          const code = (document.getElementById('admGenCodeText')?.textContent || '').trim();
+          if (!code) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).catch(() => {});
+          }
+          btnAdmCopyGift.textContent = 'Đã copy!';
+          setTimeout(() => { btnAdmCopyGift.textContent = 'Copy mã'; }, 1800);
+        });
+      }
+
+      // Sync quota pill & secret Admin button on startup & whenever Owner VIP changes
       updateQuotaUI();
       const _origUpdateOwnerBadge = updateOwnerBadgeUI;
       updateOwnerBadgeUI = function() {
         _origUpdateOwnerBadge();
         updateQuotaUI();
+        if (btnOpenOwnerAdmin) {
+          btnOpenOwnerAdmin.classList.toggle('hidden', !isOwnerVip());
+        }
       };
       updateOwnerBadgeUI();
 
