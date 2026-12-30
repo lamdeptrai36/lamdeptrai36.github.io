@@ -1185,7 +1185,7 @@
         </div>
 
         <!-- Optional Message Box (forwards straight to Lâm!) -->
-        <div class="p-3.5 rounded-2xl bg-indigo-50/60 dark:bg-slate-800/80 border border-indigo-200/80 dark:border-slate-700 space-y-2">
+        <div id="lamVerifyMsgBox" class="p-3.5 rounded-2xl bg-indigo-50/60 dark:bg-slate-800/80 border border-indigo-200/80 dark:border-slate-700 space-y-2 transition">
           <div class="flex items-center justify-between gap-2">
             <label for="lamVerifyMsgInput" class="text-xs font-extrabold text-indigo-800 dark:text-indigo-300 flex items-center gap-1.5">
               <span>💌</span>
@@ -1201,6 +1201,7 @@
               placeholder="Nhập lời nhắn / lời khen gửi anh Lâm..."
               class="sm:col-span-2 px-3 py-2 rounded-xl border border-indigo-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
           </div>
+          <p id="lamVerifyMsgWarn" class="hidden text-[11px] sm:text-xs font-extrabold text-rose-600 dark:text-rose-400 pt-0.5"></p>
         </div>
 
         <!-- Success Celebration Banner -->
@@ -6316,6 +6317,12 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       if (typeof window._quizlabOnExamLoaded === 'function') {
         window._quizlabOnExamLoaded();
       }
+      if (typeof window._quizlabShouldShowVerifyOverlay === 'function' && window._quizlabShouldShowVerifyOverlay()) {
+        clearTimer();
+        window._quizlabTriggerVerifyOverlay(() => {
+          if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) startTimer();
+        });
+      }
       return true;
     }
 
@@ -7300,22 +7307,38 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       let lastWarnIdxBySlider = {};
       const springRafBySlider = {};
       let verifyUnlockedBusy = false;
+      let pendingVerifyOnComplete = null;
+      let lastSnitchedInsult = '';
 
-      function openVerifyOverlay() {
+      window._quizlabShouldShowVerifyOverlay = function shouldShowVerifyOverlay() {
+        if (isOwnerVip()) return false;
+        try {
+          if (sessionStorage.getItem(VERIFY_SESSION_KEY) === '1') return false;
+        } catch (_) {}
+        return true;
+      };
+
+      function openVerifyOverlay(onComplete = null) {
         if (!verifyOverlay) return;
+        pendingVerifyOnComplete = typeof onComplete === 'function' ? onComplete : null;
         verifyUnlockedBusy = false;
         trollPullCount = 0;
         if (verifySuccessBox) verifySuccessBox.classList.add('hidden');
+        const msgWarn = document.getElementById('lamVerifyMsgWarn');
+        if (msgWarn) { msgWarn.textContent = ''; msgWarn.classList.add('hidden'); }
         if (btnVerifyUnlock) {
           btnVerifyUnlock.disabled = false;
           btnVerifyUnlock.classList.remove('opacity-70', 'cursor-not-allowed');
         }
         [1, 2, 3].forEach(idx => {
           const sl = document.getElementById(`lamSlider${idx}`);
-          const vl = document.getElementById(`lamSliderVal${idx}`);
           const wn = document.getElementById(`lamSliderWarn${idx}`);
           if (sl) sl.value = '100';
-          if (vl) vl.textContent = '100%';
+          if (typeof updateSliderBadgeStyle === 'function') updateSliderBadgeStyle(idx, 100);
+          else {
+            const vl = document.getElementById(`lamSliderVal${idx}`);
+            if (vl) vl.textContent = '100%';
+          }
           if (wn) { wn.textContent = ''; wn.classList.add('hidden'); }
         });
         verifyOverlay.classList.remove('hidden');
@@ -7324,10 +7347,17 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
       }
 
+      window._quizlabTriggerVerifyOverlay = function triggerVerifyOverlay(onComplete) {
+        openVerifyOverlay(onComplete);
+      };
+
       function closeVerifyOverlay() {
         if (!verifyOverlay) return;
         verifyOverlay.classList.add('hidden');
         document.body.style.overflow = '';
+        const cb = pendingVerifyOnComplete;
+        pendingVerifyOnComplete = null;
+        if (typeof cb === 'function') cb();
       }
 
       // Secret 3-tap on lock screen badge ("BƯỚC XÁC THỰC BẮT BUỘC") to activate Owner VIP immediately!
@@ -7517,12 +7547,45 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         } catch (_) {}
       }
 
-      // Unlock button click -> 1.5s Confetti + Success Message + Notify Lâm + Close Overlay
+      function detectInsultInMessage(rawText) {
+        const trimmed = String(rawText || '').trim();
+        if (!trimmed) return false;
+        const norm = ' ' + normalizeSearchStr(trimmed).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+        const safe = norm
+          .replace(/\bkhong co nhung\b/g, ' 10diem ')
+          .replace(/\bkhong the che\b/g, ' xuat sac ')
+          .replace(/\bkhong che vao dau\b/g, ' xuat sac ')
+          .replace(/\bkhong che duoc\b/g, ' xuat sac ')
+          .replace(/\bkhong ai sanh bang\b/g, ' dinh cao ')
+          .replace(/\bkhong ai bang\b/g, ' so 1 ')
+          .replace(/\bkhong doi thu\b/g, ' so 1 ');
+
+        const insultTerms = [
+          'xau', 'xau trai', 'xau xi', 'xau qua', 'xau vc', 'xau vai', 'che', 'ngu', 'ngu ngoc', 'dot', 'hoc dot',
+          'ngoc', 'ga mo', 'ga', 'cut', 'chet', 'ghet', 'chan', 'te', 'te hai', 'qua te', 'do ec', 'do te', 'do',
+          'kinh tom', 'gom', 'ban thiu', 'hoi', 'luoi', 'phe', 'phe vat', 'rac', 'xao', 'xao cho', 'xao lon', 'xao ke',
+          'mat day', 'khung', 'dien', 'ham', 'cui', 'cui bap', 'beo', 'lun', 'thoi', 'con cho', 'cho', 'con lon',
+          'con heo', 'dm', 'dkm', 'dcm', 'deo', 'vl', 'vcl', 'cc', 'cac', 'buoi', 'me may', 'ba may', 'bo may',
+          'tre trau', 'vo dung', 'nham', 'nham nhi', 'boc phet', 'tam thuong', 'binh thuong', 'ao tuong', 'bot ao',
+          'khong khen', 'ko khen', 'k khen', 'eo khen', 'deo khen', 'mien khen', 'nghi khen', 'khong thich', 'ko thich', 'k thich',
+          'toi te', 'kem', 'kem coi', 'yeu kem', 'ngheo', 'hen', 'do hoi', 'bat tai', 'vo duyen', 'nhạt', 'nhat nheo',
+          'xau tinh', 'ki bo', 'keo kiet', 'gian lan', 'luu manh', 'xau ho', 'ugly', 'stupid', 'dumb', 'bad', 'worst', 'trash', 'loser'
+        ];
+        for (const bad of insultTerms) {
+          if (safe.includes(` ${bad} `)) return true;
+        }
+        const negatedPraise = /\b(?:khong|ko|k|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao)\s+(?:co\s+|he\s+|duoc\s+|phai\s+)?(?:dep|xinh|gioi|thong minh|dinh|pro|vip|xin|tuyet|ngau|cute|de thuong|tot|hay|so 1|nhat|hoan hao|soai ca|nam than|thien tai|chat|xuat sac|dang yeu|uy tin|sieu|tai|ga lang|tinh te)\b/;
+        return negatedPraise.test(safe);
+      }
+
+      // Unlock button click -> Check insult -> 1.5s Confetti + Success Message + Notify Lâm + Close Overlay
       if (btnVerifyUnlock) {
         btnVerifyUnlock.addEventListener('click', () => {
           if (verifyUnlockedBusy) return;
           const nameVal = (verifyNameInput ? verifyNameInput.value : '').trim();
           const msgVal = (verifyMsgInput ? verifyMsgInput.value : '').trim();
+          const msgWarn = document.getElementById('lamVerifyMsgWarn');
+          const msgBox = document.getElementById('lamVerifyMsgBox');
 
           // Secret shortcut if Lâm types lam36 inside either input
           if (nameVal.toLowerCase() === OWNER_SECRET_CODE || msgVal.toLowerCase() === OWNER_SECRET_CODE) {
@@ -7531,12 +7594,38 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             return;
           }
 
+          // Block insults / criticism in name or message!
+          if (detectInsultInMessage(nameVal) || detectInsultInMessage(msgVal)) {
+            const roastMsgs = [
+              '🚫 Phát hiện chê bai / cà khịa anh Lâm! Không mở đề cho đâu nha — xóa hoặc khen lại tử tế đi!',
+              '⚠️ Hệ thống phát hiện lời nhắn sai sự thật (dám chê anh Lâm)! Sửa lại lời khen mới được vào làm bài!',
+              '😤 Ơ kìa nhắn chê anh Lâm mà đòi vào làm đề à? Sửa lại cho ngoan thì hệ thống mới mở khóa nha!'
+            ];
+            if (msgWarn) {
+              msgWarn.textContent = roastMsgs[Math.floor(Math.random() * roastMsgs.length)];
+              msgWarn.classList.remove('hidden');
+            }
+            if (msgBox) {
+              msgBox.classList.remove('gate-shake');
+              void msgBox.offsetWidth;
+              msgBox.classList.add('gate-shake');
+            }
+            // Snitch to Lâm once per unique insult message!
+            const insultSig = `${nameVal}|${msgVal}`;
+            if (insultSig !== lastSnitchedInsult) {
+              lastSnitchedInsult = insultSig;
+              sendNotificationToLam(nameVal || 'Bạn ẩn danh', `[BỊ CHẶN VÌ DÁM CHÊ] ${msgVal || nameVal}`, trollPullCount);
+            }
+            return;
+          }
+
+          if (msgWarn) { msgWarn.textContent = ''; msgWarn.classList.add('hidden'); }
+
           verifyUnlockedBusy = true;
           [1, 2, 3].forEach(idx => {
             const sl = document.getElementById(`lamSlider${idx}`);
-            const vl = document.getElementById(`lamSliderVal${idx}`);
             if (sl) sl.value = '100';
-            if (vl) vl.textContent = '100%';
+            updateSliderBadgeStyle(idx, 100);
           });
 
           btnVerifyUnlock.disabled = true;
@@ -7574,17 +7663,17 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         });
       }
 
-      // Show overlay immediately on page load unless Owner VIP or already verified in this session
-      let alreadyVerifiedSession = false;
-      try { alreadyVerifiedSession = sessionStorage.getItem(VERIFY_SESSION_KEY) === '1'; } catch (_) {}
-      if (!isOwnerVip() && !alreadyVerifiedSession) {
-        openVerifyOverlay();
-      }
-
-      // Desktop & Mobile Nav tabs
+      // Desktop & Mobile Nav tabs (ambush with Verification Overlay right when entering an exam!)
       const openExamView = () => {
         switchTab('exam');
-        if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) startTimer();
+        if (window._quizlabShouldShowVerifyOverlay()) {
+          clearTimer();
+          window._quizlabTriggerVerifyOverlay(() => {
+            if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) startTimer();
+          });
+        } else if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) {
+          startTimer();
+        }
       };
       document.getElementById('tabBtnStudio').addEventListener('click', () => switchTab('studio'));
       document.getElementById('tabBtnExam').addEventListener('click', openExamView);
