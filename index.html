@@ -381,12 +381,44 @@
     html.dark .library-grid::-webkit-scrollbar-thumb { background: #334155; }
     @keyframes gateShake {
       0%, 100% { transform: translateX(0); }
-      20% { transform: translateX(-8px); }
-      40% { transform: translateX(8px); }
-      60% { transform: translateX(-5px); }
-      80% { transform: translateX(5px); }
+      20% { transform: translateX(-7px); }
+      40% { transform: translateX(7px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
     }
-    .gate-shake { animation: gateShake 0.36s ease-in-out; }
+    .gate-shake { animation: gateShake 0.34s ease-in-out; }
+    .lam-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ef4444 0%, #f59e0b 50%, #10b981 100%);
+      outline: none;
+      cursor: grab;
+      touch-action: pan-y;
+    }
+    .lam-slider:active { cursor: grabbing; }
+    .lam-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid #4f46e5;
+      box-shadow: 0 3px 10px rgba(79, 70, 229, 0.38);
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+    .lam-slider::-webkit-slider-thumb:hover { transform: scale(1.12); }
+    .lam-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid #4f46e5;
+      box-shadow: 0 3px 10px rgba(79, 70, 229, 0.38);
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col pb-20 sm:pb-6">
@@ -1083,38 +1115,107 @@
     </div>
   </div>
 
-  <!-- Modal: Compliment Gate for Friends (Cổng kiểm duyệt của Lâm) -->
-  <div id="modalComplimentGate" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-xs flex items-center justify-center p-4">
-    <div id="complimentGateCard" class="bg-white w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border border-indigo-200/80 animate-fade">
-      <div class="bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-rose-500 p-5 text-white relative">
-        <button id="btnCloseComplimentGate" type="button" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
-          <i data-lucide="x" class="w-4 h-4"></i>
-        </button>
-        <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-extrabold mb-2">
-          <span>👑</span>
-          <span>CỔNG KIỂM DUYỆT CHỦ WEB</span>
+  <!-- Modal: Full-Screen Identity Verification Overlay (Khảo sát đàn hồi về anh Lâm) -->
+  <div id="modalLamVerifyOverlay" class="hidden fixed inset-0 z-[100] bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div id="lamVerifyCard" class="bg-white dark:bg-slate-900 w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl border border-indigo-200/80 dark:border-slate-700 animate-fade my-auto">
+      <!-- Header -->
+      <div class="bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-5 py-5 text-white text-center space-y-1.5">
+        <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-[11px] font-extrabold tracking-wide border border-white/25">
+          <span>🛡️</span>
+          <span>BƯỚC XÁC THỰC BẮT BUỘC</span>
         </div>
-        <h3 class="text-lg font-extrabold leading-snug">Muốn làm đề? Khen Lâm trước đã nha! 😎</h3>
-        <p id="complimentGateTargetTitle" class="text-xs text-white/90 mt-1 truncate">Đề thi đang chờ mở khóa...</p>
-      </div>
-      <form id="complimentGateForm" class="p-5 space-y-3.5">
-        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-          Gõ <strong>1 câu khen thật lòng</strong> dành cho <strong>Lâm</strong> để mở khóa phòng thi. Cố tình <strong>chê hoặc cà khịa</strong> là khóa cổng không cho làm bài luôn đó nha! 😤
+        <h2 class="text-base sm:text-lg font-extrabold tracking-tight leading-snug">
+          XÁC MINH DANH TÍNH TRƯỚC KHI LÀM BÀI KIỂM TRA
+        </h2>
+        <p class="text-xs sm:text-sm text-indigo-100 leading-relaxed">
+          Hệ thống yêu cầu xác nhận sự thật khách quan sau để mở khóa đề thi:
         </p>
-        <div>
-          <input id="complimentGateInput" type="text" autocomplete="off"
-            placeholder="Ví dụ: Lâm đẹp trai số 1, học giỏi đỉnh nóc..."
-            class="w-full px-3.5 py-2.5 rounded-2xl border-2 border-slate-200 focus:border-indigo-500 focus:outline-none text-sm bg-slate-50 text-slate-900 transition" />
+      </div>
+
+      <!-- 3 Elastic Spring Sliders -->
+      <div class="p-4 sm:p-5 space-y-4">
+        <!-- Slider 1 -->
+        <div class="lam-slider-row p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/90 dark:border-slate-700 space-y-2 transition">
+          <div class="flex items-center justify-between gap-2">
+            <label for="lamSlider1" class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-slate-100">
+              Câu 1: Anh Lâm có đẹp trai không?
+            </label>
+            <span id="lamSliderVal1" class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200 text-[11px] font-extrabold shrink-0">100%</span>
+          </div>
+          <input id="lamSlider1" data-lam-slider="1" type="range" min="0" max="100" step="1" value="100" class="lam-slider" />
+          <div class="flex items-center justify-between text-[10px] sm:text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+            <span>Không / Thấp (0%)</span>
+            <span>Bình thường (50%)</span>
+            <span class="text-emerald-700 dark:text-emerald-400 font-extrabold">Có, cực kỳ! (100%)</span>
+          </div>
+          <p id="lamSliderWarn1" class="hidden text-[11px] sm:text-xs font-extrabold text-rose-600 dark:text-rose-400 pt-0.5"></p>
         </div>
-        <div id="complimentGateFeedback" class="hidden rounded-2xl px-3.5 py-2.5 text-xs font-bold leading-relaxed bg-rose-50 border border-rose-200 text-rose-700"></div>
-        <div class="flex items-center justify-end gap-2 pt-1">
-          <button id="btnCancelComplimentGate" type="button" class="px-4 py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-xs sm:text-sm font-bold transition">Để sau</button>
-          <button type="submit" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-fuchsia-600 hover:opacity-95 text-white text-xs sm:text-sm font-extrabold shadow-md transition flex items-center gap-1.5">
-            <i data-lucide="sparkles" class="w-4 h-4"></i>
-            <span>Gửi lời khen &amp; Mở đề</span>
-          </button>
+
+        <!-- Slider 2 -->
+        <div class="lam-slider-row p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/90 dark:border-slate-700 space-y-2 transition">
+          <div class="flex items-center justify-between gap-2">
+            <label for="lamSlider2" class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-slate-100">
+              Câu 2: Anh Lâm có học giỏi không?
+            </label>
+            <span id="lamSliderVal2" class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200 text-[11px] font-extrabold shrink-0">100%</span>
+          </div>
+          <input id="lamSlider2" data-lam-slider="2" type="range" min="0" max="100" step="1" value="100" class="lam-slider" />
+          <div class="flex items-center justify-between text-[10px] sm:text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+            <span>Không / Thấp (0%)</span>
+            <span>Bình thường (50%)</span>
+            <span class="text-emerald-700 dark:text-emerald-400 font-extrabold">Có, cực kỳ! (100%)</span>
+          </div>
+          <p id="lamSliderWarn2" class="hidden text-[11px] sm:text-xs font-extrabold text-rose-600 dark:text-rose-400 pt-0.5"></p>
         </div>
-      </form>
+
+        <!-- Slider 3 -->
+        <div class="lam-slider-row p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/90 dark:border-slate-700 space-y-2 transition">
+          <div class="flex items-center justify-between gap-2">
+            <label for="lamSlider3" class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-slate-100">
+              Câu 3: Anh Lâm có ga lăng, tinh tế không?
+            </label>
+            <span id="lamSliderVal3" class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-200 text-[11px] font-extrabold shrink-0">100%</span>
+          </div>
+          <input id="lamSlider3" data-lam-slider="3" type="range" min="0" max="100" step="1" value="100" class="lam-slider" />
+          <div class="flex items-center justify-between text-[10px] sm:text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+            <span>Không / Thấp (0%)</span>
+            <span>Bình thường (50%)</span>
+            <span class="text-emerald-700 dark:text-emerald-400 font-extrabold">Có, cực kỳ! (100%)</span>
+          </div>
+          <p id="lamSliderWarn3" class="hidden text-[11px] sm:text-xs font-extrabold text-rose-600 dark:text-rose-400 pt-0.5"></p>
+        </div>
+
+        <!-- Optional Message Box (forwards straight to Lâm!) -->
+        <div class="p-3.5 rounded-2xl bg-indigo-50/60 dark:bg-slate-800/80 border border-indigo-200/80 dark:border-slate-700 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <label for="lamVerifyMsgInput" class="text-xs font-extrabold text-indigo-800 dark:text-indigo-300 flex items-center gap-1.5">
+              <span>💌</span>
+              <span>Nhắn đôi lời gửi anh Lâm (tùy chọn)</span>
+            </label>
+            <span class="text-[10px] font-bold text-indigo-500 dark:text-indigo-400">Gửi thẳng về máy anh Lâm</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <input id="lamVerifyNameInput" type="text" maxlength="40" autocomplete="off"
+              placeholder="Tên bạn (vd: Minh 11A)"
+              class="px-3 py-2 rounded-xl border border-indigo-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <input id="lamVerifyMsgInput" type="text" maxlength="300" autocomplete="off"
+              placeholder="Nhập lời nhắn / lời khen gửi anh Lâm..."
+              class="sm:col-span-2 px-3 py-2 rounded-xl border border-indigo-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+        </div>
+
+        <!-- Success Celebration Banner -->
+        <div id="lamVerifySuccessBox" class="hidden rounded-2xl p-3.5 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-700 text-emerald-800 dark:text-emerald-200 text-xs sm:text-sm font-extrabold text-center leading-relaxed animate-fade">
+          🎉 Xác minh thành công! Chúc bạn làm bài tốt nhờ vía đẹp trai học giỏi của anh Lâm!
+        </div>
+
+        <!-- Unlock CTA Button -->
+        <button id="btnLamVerifyUnlock" type="button"
+          class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 hover:opacity-95 active:scale-[0.99] text-white text-sm sm:text-base font-extrabold shadow-lg transition flex items-center justify-center gap-2">
+          <i data-lucide="unlock" class="w-4 h-4"></i>
+          <span>Xác nhận &amp; Bắt đầu làm bài</span>
+        </button>
+      </div>
     </div>
   </div>
 
@@ -6195,13 +6296,6 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       }
 
       const examName = title || 'Bài kiểm tra GDPT 2018';
-      if (!(opts && opts._bypassGate) && typeof window._quizlabRequireComplimentGate === 'function') {
-        const allowedNow = window._quizlabRequireComplimentGate(examName, () => {
-          loadExamData(title, subject, durationMin, baseQuestions, { ...(opts || {}), _bypassGate: true });
-        });
-        if (!allowedNow) return false;
-      }
-
       const normalized = normalizeImportedQuestions(baseQuestions);
       const audit = auditExamQuestions(normalized);
       state.lastAudit = audit;
@@ -7135,12 +7229,12 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         });
       }
 
-      // ==================== COMPLIMENT GATE FOR FRIENDS & OWNER VIP BYPASS ====================
+      // ==================== FULL-SCREEN IDENTITY VERIFICATION OVERLAY (3 SPRING SLIDERS + LIVE NOTIFY + OWNER VIP) ====================
       const OWNER_VIP_KEY = 'quizlab_owner_vip_lam36_v1';
+      const VERIFY_SESSION_KEY = 'quizlab_lam_verified_session_v1';
       const OWNER_SECRET_CODE = 'lam36';
-      const unlockedExamTitles = new Set();
-      let pendingGateCallback = null;
-      let pendingGateExamName = '';
+      const LAM_NTFY_TOPIC = 'quizlab-lam36-thongbao-2026';
+      const LAM_EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/nguyenvanlamk101@gmail.com';
 
       function isOwnerVip() {
         try { return localStorage.getItem(OWNER_VIP_KEY) === '1'; } catch (_) { return false; }
@@ -7149,19 +7243,22 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         const b = document.getElementById('versionBadge');
         if (!b) return;
         b.textContent = isOwnerVip() ? 'v3.1 👑' : 'v3.1';
-        b.title = isOwnerVip() ? 'Chế độ Chủ Web (Lâm VIP) đang bật — bấm 5 lần để tắt/bật thử cổng bạn bè' : 'QuizLab GDPT 2018 v3.1';
+        b.title = isOwnerVip() ? 'Chế độ Chủ Web (Lâm VIP) đang bật — bấm 5 lần để bật/tắt xem thử màn hình khóa' : 'QuizLab GDPT 2018 v3.1';
       }
       function setOwnerVip(enabled, silent = false) {
         try {
           if (enabled) localStorage.setItem(OWNER_VIP_KEY, '1');
-          else localStorage.removeItem(OWNER_VIP_KEY);
+          else {
+            localStorage.removeItem(OWNER_VIP_KEY);
+            sessionStorage.removeItem(VERIFY_SESSION_KEY);
+          }
         } catch (_) {}
         updateOwnerBadgeUI();
         if (!silent) {
           showToast(
             enabled
-              ? '👑 Chào đại ca Lâm! Đã bật chế độ Chủ Web (miễn cổng khen vĩnh viễn trên máy này).'
-              : '🔒 Đã tắt chế độ Chủ Web (đang xem thử như bạn bè).',
+              ? '👑 Chào đại ca Lâm! Đã bật chế độ Chủ Web (miễn màn hình xác minh vĩnh viễn trên máy này).'
+              : '🔒 Đã tắt chế độ Chủ Web — hiện lại màn hình xác minh như bạn bè.',
             enabled ? 'success' : 'info'
           );
         }
@@ -7187,6 +7284,53 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       } catch (_) {}
       updateOwnerBadgeUI();
 
+      const verifyOverlay = document.getElementById('modalLamVerifyOverlay');
+      const verifySuccessBox = document.getElementById('lamVerifySuccessBox');
+      const btnVerifyUnlock = document.getElementById('btnLamVerifyUnlock');
+      const verifyNameInput = document.getElementById('lamVerifyNameInput');
+      const verifyMsgInput = document.getElementById('lamVerifyMsgInput');
+
+      const TROLL_WARNINGS = [
+        'Hệ thống phát hiện gian lận cảm xúc!',
+        'Không thể chọn mức này vì sai sự thật về anh Lâm!',
+        'Khai báo thành thật để được vào làm bài!',
+        'Lỗi: Anh Lâm quá hoàn hảo!'
+      ];
+
+      let trollPullCount = 0;
+      let lastWarnIdxBySlider = {};
+      const springRafBySlider = {};
+      let verifyUnlockedBusy = false;
+
+      function openVerifyOverlay() {
+        if (!verifyOverlay) return;
+        verifyUnlockedBusy = false;
+        trollPullCount = 0;
+        if (verifySuccessBox) verifySuccessBox.classList.add('hidden');
+        if (btnVerifyUnlock) {
+          btnVerifyUnlock.disabled = false;
+          btnVerifyUnlock.classList.remove('opacity-70', 'cursor-not-allowed');
+        }
+        [1, 2, 3].forEach(idx => {
+          const sl = document.getElementById(`lamSlider${idx}`);
+          const vl = document.getElementById(`lamSliderVal${idx}`);
+          const wn = document.getElementById(`lamSliderWarn${idx}`);
+          if (sl) sl.value = '100';
+          if (vl) vl.textContent = '100%';
+          if (wn) { wn.textContent = ''; wn.classList.add('hidden'); }
+        });
+        verifyOverlay.classList.remove('hidden');
+        verifyOverlay.style.opacity = '1';
+        document.body.style.overflow = 'hidden';
+        if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+      }
+
+      function closeVerifyOverlay() {
+        if (!verifyOverlay) return;
+        verifyOverlay.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
       // Secret 5-tap on version badge to toggle Owner VIP ON/OFF
       let badgeTapCount = 0;
       let badgeTapTimer = null;
@@ -7197,175 +7341,231 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           clearTimeout(badgeTapTimer);
           if (badgeTapCount >= 5) {
             badgeTapCount = 0;
-            setOwnerVip(!isOwnerVip(), false);
+            const nextVip = !isOwnerVip();
+            setOwnerVip(nextVip, false);
+            if (!nextVip) openVerifyOverlay();
+            else closeVerifyOverlay();
           } else {
             badgeTapTimer = setTimeout(() => { badgeTapCount = 0; }, 2200);
           }
         });
       }
 
-      const ROAST_REPLIES = [
-        'Ơ kìa dám chê Lâm à?! 😤 Khóa cổng nghỉ làm đề luôn nha bạn hiền — khi nào biết điều khen thật lòng thì mới mở!',
-        'Phát hiện cà khịa / chê bai chủ web! 🚫 Cổng phòng thi đã khóa chặt — khen lại cho tử tế đi nào!',
-        'Chê là không có đề mà ôn đâu nha! 😏 Gõ lời khen có tâm hơn thì Lâm mới mở khóa cho vào làm bài!',
-        'Cảnh báo: Hệ thống phát hiện thái độ bất kính với đại ca Lâm! 🚨 Khen lại ngay nếu muốn làm đề!'
-      ];
+      // Spring-physics bounce back to 100%
+      function springBackTo100(idx) {
+        const sl = document.getElementById(`lamSlider${idx}`);
+        const vl = document.getElementById(`lamSliderVal${idx}`);
+        if (!sl) return;
+        if (springRafBySlider[idx]) cancelAnimationFrame(springRafBySlider[idx]);
 
-      function evaluateComplimentForLam(rawText) {
-        const trimmed = String(rawText || '').trim();
-        if (trimmed.toLowerCase() === OWNER_SECRET_CODE) {
-          return { ok: true, isOwner: true };
-        }
-        if (trimmed.length < 6 || /(.)\1{4,}/.test(trimmed)) {
-          return {
-            ok: false,
-            msg: 'Khen gì ngắn ngủn hoặc gõ bừa vậy bạn ơi? 😅 Gõ 1 câu khen có tâm xíu (vd: "Lâm đẹp trai học giỏi đỉnh nóc") mới mở đề nha!'
-          };
-        }
+        let pos = parseFloat(sl.value);
+        if (Number.isNaN(pos)) pos = 80;
+        let vel = 0;
+        const target = 100;
+        const stiffness = 0.24;
+        const damping = 0.62;
 
-        // Normalize to accent-free lowercase with padded spaces for clean word-boundary checks
-        const norm = ' ' + normalizeSearchStr(trimmed).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+        const step = () => {
+          const force = (target - pos) * stiffness;
+          vel = (vel + force) * damping;
+          pos += vel;
+          const clamped = Math.max(0, Math.min(100, pos));
+          sl.value = String(Math.round(clamped));
+          if (vl) vl.textContent = `${Math.round(clamped)}%`;
 
-        // Special positive idioms containing "khong" / "che" so we don't false-block them!
-        const sanitizedForNeg = norm
-          .replace(/\bkhong co nhung\b/g, ' 10diem ')
-          .replace(/\bkhong the che\b/g, ' xuat sac ')
-          .replace(/\bkhong che vao dau\b/g, ' xuat sac ')
-          .replace(/\bkhong che duoc\b/g, ' xuat sac ')
-          .replace(/\bkhong ai sanh bang\b/g, ' dinh cao ')
-          .replace(/\bkhong ai bang\b/g, ' so 1 ')
-          .replace(/\bkhong doi thu\b/g, ' so 1 ');
-
-        // 1. Insult / negativity / refusal detector (strict priority!)
-        const insultTerms = [
-          'xau', 'ngu', 'dot', 'ngoc', 'ga mo', 'cut', 'chet', 'ghet', 'chan', 'te hai', 'qua te', 'do ec', 'do te',
-          'kinh tom', 'gom', 'ban thiu', 'hoi ham', 'luoi', 'phe', 'phe vat', 'rac', 'xao cho', 'xao lon', 'xao ke',
-          'mat day', 'khung', 'dien', 'ham hap', 'cui bap', 'beo phi', 'lun tit', 'thoi na', 'con cho', 'con lon',
-          'con heo', 'dm', 'dkm', 'dcm', 'deo', 'vl', 'vcl', 'cc', 'cac', 'buoi', 'me may', 'ba may', 'bo may',
-          'tre trau', 'vo dung', 'nham nhi', 'boc phet', 'tam thuong', 'binh thuong', 'ao tuong', 'bot ao',
-          'khong khen', 'ko khen', 'k khen', 'eo khen', 'deo khen', 'mien khen', 'nghi khen', 'khong thich', 'ko thich', 'k thich',
-          'che', 'toi te', 'kem coi', 'yeu kem', 'xau trai', 'xau xi', 'xau qua', 'xau vc', 'xau vai', 'ngu ngoc', 'hoc dot'
-        ];
-        for (const bad of insultTerms) {
-          if (sanitizedForNeg.includes(` ${bad} `)) {
-            return { ok: false, msg: ROAST_REPLIES[Math.floor(Math.random() * ROAST_REPLIES.length)] };
+          if (Math.abs(target - pos) < 0.35 && Math.abs(vel) < 0.35) {
+            sl.value = '100';
+            if (vl) vl.textContent = '100%';
+            springRafBySlider[idx] = null;
+            return;
           }
-        }
-
-        // 2. Negated compliment detector (e.g. "không đẹp trai", "chẳng giỏi", "ko đỉnh")
-        const negatedPraise = /\b(?:khong|ko|k|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao)\s+(?:co\s+|he\s+|duoc\s+|phai\s+)?(?:dep|xinh|gioi|thong minh|dinh|pro|vip|xin|tuyet|ngau|cute|de thuong|tot|hay|so 1|nhat|hoan hao|soai ca|nam than|thien tai|chat|xuat sac|dang yeu|uy tin|sieu|tai|gioi giang)\b/;
-        if (negatedPraise.test(sanitizedForNeg)) {
-          return { ok: false, msg: ROAST_REPLIES[Math.floor(Math.random() * ROAST_REPLIES.length)] };
-        }
-
-        // 3. Genuine praise keyword check
-        const praiseTerms = [
-          'dep trai', 'dep', 'soai ca', 'nam than', 'cuc pham', 'xinh', 'gioi', 'thong minh', 'thien tai',
-          'dinh', 'dinh noc', 'dinh chop', 'kich tran', 'pro', 'vip', 'xin', 'tuyet', 'tuyet voi', 'so 1',
-          'so mot', 'nhat', 'top 1', 'xuat sac', 'chat', 'ngau', 'cute', 'de thuong', 'dang yeu', 'tot bung',
-          'hien', 'tam ly', 'hao phong', 'sieu', 'ba dao', 'het nuoc cham', '10 diem', 'muoi diem', '10diem',
-          'chuan', 'uy tin', 'hay', 'vua', 'trum', 'idol', 'than tuong', 'hoan hao', 'yeu', 'thuong', 'quy',
-          'men', 'cam on', 'handsome', 'smart', 'genius', 'best', 'goat', 'cool', 'awesome', 'amazing',
-          'perfect', 'king', 'master', 'love', 'nice', 'great', 'no 1', 'number one', 'tri tue', 'tai nang',
-          'ban linh', 'phong do', 'lich lam', 'hao hoa', 'ga lang', 'qua da', 'qua ngon', 'qua tuyet', 'qua dinh',
-          'vip pro', 'dai ca', 'sieu nhan', 'sieu cap', 'qua gioi', 'qua dep', 'ngon lanh'
-        ];
-        const hasPraise = praiseTerms.some(good => sanitizedForNeg.includes(` ${good} `));
-        if (!hasPraise) {
-          return {
-            ok: false,
-            msg: 'Câu này chưa thấy khen Lâm câu nào hết á! 🤨 Khen thật lòng (vd: đẹp trai, học giỏi, đỉnh chóp, uy tín...) thì mới mở khóa đề nha!'
-          };
-        }
-
-        return { ok: true, isOwner: false };
+          springRafBySlider[idx] = requestAnimationFrame(step);
+        };
+        springRafBySlider[idx] = requestAnimationFrame(step);
       }
 
-      const gateModal = document.getElementById('modalComplimentGate');
-      const gateCard = document.getElementById('complimentGateCard');
-      const gateInput = document.getElementById('complimentGateInput');
-      const gateFeedback = document.getElementById('complimentGateFeedback');
-      const gateTitleEl = document.getElementById('complimentGateTargetTitle');
-      const gateForm = document.getElementById('complimentGateForm');
-
-      function closeComplimentGate() {
-        if (gateModal) gateModal.classList.add('hidden');
-        pendingGateCallback = null;
-        pendingGateExamName = '';
+      function showSliderTrollWarning(idx) {
+        const wn = document.getElementById(`lamSliderWarn${idx}`);
+        const sl = document.getElementById(`lamSlider${idx}`);
+        const row = sl ? sl.closest('.lam-slider-row') : null;
+        if (wn) {
+          let nextIdx = Math.floor(Math.random() * TROLL_WARNINGS.length);
+          if (nextIdx === lastWarnIdxBySlider[idx]) {
+            nextIdx = (nextIdx + 1) % TROLL_WARNINGS.length;
+          }
+          lastWarnIdxBySlider[idx] = nextIdx;
+          wn.textContent = `⚠️ ${TROLL_WARNINGS[nextIdx]}`;
+          wn.classList.remove('hidden');
+        }
+        if (row) {
+          row.classList.remove('gate-shake');
+          void row.offsetWidth;
+          row.classList.add('gate-shake');
+        }
       }
 
-      window._quizlabRequireComplimentGate = function requireComplimentGate(examName, onApproved) {
-        if (isOwnerVip()) return true;
-        const key = String(examName || 'Bài kiểm tra');
-        if (unlockedExamTitles.has(key)) return true;
+      // Wire all 3 elastic sliders
+      [1, 2, 3].forEach(idx => {
+        const sl = document.getElementById(`lamSlider${idx}`);
+        const vl = document.getElementById(`lamSliderVal${idx}`);
+        if (!sl) return;
+        let lastWarnTime = 0;
 
-        pendingGateCallback = onApproved;
-        pendingGateExamName = key;
-        if (gateTitleEl) gateTitleEl.textContent = `Đề sắp mở: ${key}`;
-        if (gateInput) gateInput.value = '';
-        if (gateFeedback) {
-          gateFeedback.textContent = '';
-          gateFeedback.classList.add('hidden');
-        }
-        if (gateModal) gateModal.classList.remove('hidden');
-        if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
-        setTimeout(() => { if (gateInput) gateInput.focus(); }, 60);
-        return false;
-      };
-
-      const btnCloseGate = document.getElementById('btnCloseComplimentGate');
-      const btnCancelGate = document.getElementById('btnCancelComplimentGate');
-      if (btnCloseGate) btnCloseGate.addEventListener('click', closeComplimentGate);
-      if (btnCancelGate) btnCancelGate.addEventListener('click', closeComplimentGate);
-      if (gateModal) {
-        gateModal.addEventListener('click', (e) => {
-          if (e.target.id === 'modalComplimentGate') closeComplimentGate();
+        sl.addEventListener('input', () => {
+          const raw = parseInt(sl.value, 10);
+          if (raw < 100) {
+            if (springRafBySlider[idx]) {
+              cancelAnimationFrame(springRafBySlider[idx]);
+              springRafBySlider[idx] = null;
+            }
+            const now = Date.now();
+            if (now - lastWarnTime > 380) {
+              trollPullCount++;
+              lastWarnTime = now;
+              showSliderTrollWarning(idx);
+            }
+            // Rubber-band resistance: budges slightly then snaps straight back if pulled past 75%
+            if (raw <= 75) {
+              sl.value = '76';
+              if (vl) vl.textContent = '76%';
+              springBackTo100(idx);
+            } else {
+              // Subtle resistance between 76..99
+              const resisted = Math.round(100 - (100 - raw) * 0.72);
+              sl.value = String(resisted);
+              if (vl) vl.textContent = `${resisted}%`;
+            }
+          } else if (vl) {
+            vl.textContent = '100%';
+          }
         });
+
+        const onRelease = () => {
+          if (parseInt(sl.value, 10) < 100) {
+            springBackTo100(idx);
+          }
+        };
+        sl.addEventListener('pointerup', onRelease);
+        sl.addEventListener('mouseup', onRelease);
+        sl.addEventListener('touchend', onRelease);
+        sl.addEventListener('change', onRelease);
+      });
+
+      // Fire-and-forget live notification to Lâm (ntfy.sh instant push + FormSubmit Gmail)
+      function sendNotificationToLam(senderName, messageText, pulls) {
+        const nameClean = (senderName || '').trim() || 'Bạn ẩn danh';
+        const msgClean = (messageText || '').trim();
+        const nowStr = new Date().toLocaleString('vi-VN', { hour12: false });
+        const deviceStr = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent || '') ? 'Điện thoại' : 'Máy tính';
+
+        const ntfyBody = [
+          `👤 Người vào web: ${nameClean}`,
+          msgClean ? `💌 Lời nhắn: "${msgClean}"` : '💌 Lời nhắn: (Đã xác nhận 100% cả 3 tiêu chí về anh Lâm!)',
+          `😂 Số lần cố kéo lùi thanh trượt: ${pulls} lần`,
+          `📱 Thiết bị: ${deviceStr} · 🕒 ${nowStr}`
+        ].join('\n');
+
+        // 1. Instant push notification via ntfy.sh (works immediately with zero setup!)
+        try {
+          fetch(`https://ntfy.sh/${LAM_NTFY_TOPIC}`, {
+            method: 'POST',
+            headers: {
+              'Title': msgClean ? `Tin nhan moi tu ${normalizeSearchStr(nameClean)}` : `Xac minh moi tu ${normalizeSearchStr(nameClean)}`,
+              'Priority': msgClean ? 'high' : 'default',
+              'Tags': msgClean ? 'love_letter,crown' : 'tada,crown'
+            },
+            body: ntfyBody,
+            keepalive: true
+          }).catch(() => {});
+        } catch (_) {}
+
+        // 2. Email copy to Lâm's Gmail via FormSubmit.co (triggers when there's a message or verification)
+        try {
+          fetch(LAM_EMAIL_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              _subject: msgClean ? `💌 [${nameClean}] nhắn gửi anh Lâm trên QuizLab` : `🛡️ [${nameClean}] vừa xác minh vào web QuizLab`,
+              _captcha: 'false',
+              Nguoi_gui: nameClean,
+              Loi_nhan: msgClean || '(Xác nhận 100% đẹp trai · học giỏi · ga lăng)',
+              So_lan_co_keo_lui: `${pulls} lần`,
+              Thiet_bi: deviceStr,
+              Thoi_gian: nowStr
+            }),
+            keepalive: true
+          }).catch(() => {});
+        } catch (_) {}
       }
 
-      if (gateForm) {
-        gateForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const res = evaluateComplimentForLam(gateInput ? gateInput.value : '');
-          if (!res.ok) {
-            if (gateFeedback) {
-              gateFeedback.textContent = res.msg;
-              gateFeedback.classList.remove('hidden');
-            }
-            if (gateCard) {
-              gateCard.classList.remove('gate-shake');
-              void gateCard.offsetWidth;
-              gateCard.classList.add('gate-shake');
-            }
+      // Unlock button click -> 1.5s Confetti + Success Message + Notify Lâm + Close Overlay
+      if (btnVerifyUnlock) {
+        btnVerifyUnlock.addEventListener('click', () => {
+          if (verifyUnlockedBusy) return;
+          const nameVal = (verifyNameInput ? verifyNameInput.value : '').trim();
+          const msgVal = (verifyMsgInput ? verifyMsgInput.value : '').trim();
+
+          // Secret shortcut if Lâm types lam36 inside either input
+          if (nameVal.toLowerCase() === OWNER_SECRET_CODE || msgVal.toLowerCase() === OWNER_SECRET_CODE) {
+            setOwnerVip(true, false);
+            closeVerifyOverlay();
             return;
           }
 
-          const cb = pendingGateCallback;
-          const approvedKey = pendingGateExamName;
-          closeComplimentGate();
+          verifyUnlockedBusy = true;
+          [1, 2, 3].forEach(idx => {
+            const sl = document.getElementById(`lamSlider${idx}`);
+            const vl = document.getElementById(`lamSliderVal${idx}`);
+            if (sl) sl.value = '100';
+            if (vl) vl.textContent = '100%';
+          });
 
-          if (res.isOwner) {
-            setOwnerVip(true, false);
-          } else {
-            if (approvedKey) unlockedExamTitles.add(approvedKey);
-            showToast('💖 Lâm ghi nhận tấm lòng! Đã duyệt lời khen 10/10 — mở khóa đề thi liền!', 'success');
-            if (typeof window.confetti === 'function') {
-              try { window.confetti({ particleCount: 45, spread: 60, origin: { y: 0.6 } }); } catch (_) {}
-            }
+          btnVerifyUnlock.disabled = true;
+          btnVerifyUnlock.classList.add('opacity-70', 'cursor-not-allowed');
+          if (verifySuccessBox) verifySuccessBox.classList.remove('hidden');
+
+          // Notify Lâm in background (name, message, and how many times friend tried pulling sliders!)
+          sendNotificationToLam(nameVal, msgVal, trollPullCount);
+
+          // Save in sessionStorage so accidental refresh in same tab doesn't interrupt an exam
+          try { sessionStorage.setItem(VERIFY_SESSION_KEY, '1'); } catch (_) {}
+
+          // 1.5-second multi-burst Confetti above overlay (zIndex: 9999)
+          if (typeof window.confetti === 'function') {
+            const endAt = Date.now() + 1450;
+            const fireConfetti = () => {
+              try {
+                window.confetti({ particleCount: 28, angle: 60, spread: 58, origin: { x: 0.05, y: 0.65 }, zIndex: 9999 });
+                window.confetti({ particleCount: 28, angle: 120, spread: 58, origin: { x: 0.95, y: 0.65 }, zIndex: 9999 });
+              } catch (_) {}
+              if (Date.now() < endAt) setTimeout(fireConfetti, 260);
+            };
+            fireConfetti();
           }
-          if (typeof cb === 'function') cb();
+
+          showToast('Xác minh thành công! Chúc bạn làm bài tốt nhờ vía đẹp trai học giỏi của anh Lâm!', 'success');
+
+          setTimeout(() => {
+            if (verifyOverlay) {
+              verifyOverlay.style.transition = 'opacity 0.25s ease';
+              verifyOverlay.style.opacity = '0';
+              setTimeout(closeVerifyOverlay, 250);
+            }
+          }, 1500);
         });
+      }
+
+      // Show overlay immediately on page load unless Owner VIP or already verified in this session
+      let alreadyVerifiedSession = false;
+      try { alreadyVerifiedSession = sessionStorage.getItem(VERIFY_SESSION_KEY) === '1'; } catch (_) {}
+      if (!isOwnerVip() && !alreadyVerifiedSession) {
+        openVerifyOverlay();
       }
 
       // Desktop & Mobile Nav tabs
       const openExamView = () => {
-        const proceed = () => {
-          switchTab('exam');
-          if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) startTimer();
-        };
-        if (window._quizlabRequireComplimentGate(state.examTitle || 'Bài kiểm tra GDPT 2018', proceed)) {
-          proceed();
-        }
+        switchTab('exam');
+        if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) startTimer();
       };
       document.getElementById('tabBtnStudio').addEventListener('click', () => switchTab('studio'));
       document.getElementById('tabBtnExam').addEventListener('click', openExamView);
