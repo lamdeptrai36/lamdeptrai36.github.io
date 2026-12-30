@@ -27,7 +27,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
-  <script src="outline11-data.js?v=3.7"></script>
+  <script src="outline11-data.js?v=3.8"></script>
   <style>
     :root {
       --quiz-scale: 1;
@@ -393,7 +393,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-extrabold text-slate-900 truncate leading-tight tracking-tight">QuizLab GDPT 2018</h1>
-            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.7</span>
+            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.8</span>
           </div>
           <p class="text-[11px] text-slate-500 truncate hidden sm:block">Kho đề • Đề cương CK1 lớp 11 (9 môn) • Tự học • AI</p>
         </div>
@@ -5861,7 +5861,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           incompleteP2.push(`Câu ${displayNum} (${Array.isArray(q.subItems) ? q.subItems.length : 0} ý)`);
         }
 
-        const hasDiagram = Boolean((q.diagramKey && DIAGRAMS[q.diagramKey]) || (q.diagramId && DIAGRAMS[q.diagramId]) || q.imageUrl || /<img|<svg|\[\[IMG:/i.test(q.stem || ''));
+        const hasDiagram = Boolean((q.diagramKey && DIAGRAMS[q.diagramKey]) || (q.diagramId && DIAGRAMS[q.diagramId]) || q.imageUrl || (Array.isArray(q.images) && q.images.length > 0) || /<img|<svg|\[\[IMG:/i.test(q.stem || ''));
         if (!hasDiagram && imageHintRegex.test(q.stem || '')) {
           const marker = `[CẦN CHÈN ẢNH CÂU ${displayNum}]`;
           if (!q.stem.includes('[CẦN CHÈN ẢNH')) {
@@ -6537,9 +6537,28 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         const hintLevel = state.hintStep[q.id] || 0;
         const ev = state.submitted ? evaluateQuestion(q) : null;
 
-        // Diagram block (manual DIAGRAMS, uploaded q.imageUrl, or Auto 3D Solid Geometry SVG if no uploaded image exists!)
+        // Helper to render q.images array (base64 data URLs or { dataUrl, alt } objects)
+        const embeddedImagesHtml = (Array.isArray(q.images) && q.images.length > 0)
+          ? q.images.map((item, idx) => {
+              const src = typeof item === 'string' ? item : (item && (item.dataUrl || item.src || item.url) || '');
+              if (!src) return '';
+              const caption = (typeof item === 'object' && item && item.alt)
+                ? item.alt
+                : (q.images.length > 1 ? `Hình minh họa ${idx + 1}` : 'Đồ thị / Hình minh họa');
+              return `
+                <figure class="exam-media-figure">
+                  <img src="${escapeHtml(src)}" alt="${escapeHtml(caption)}" data-zoom-url="${escapeHtml(src)}" class="cursor-zoom-in" loading="lazy" />
+                  <div class="flex items-center justify-between mt-1.5 px-1">
+                    <span class="text-[11px] text-slate-500">${escapeHtml(caption)}</span>
+                    <button type="button" data-zoom-url="${escapeHtml(src)}" class="text-[11px] font-semibold text-indigo-600 hover:underline shrink-0 ml-2">Phóng to</button>
+                  </div>
+                </figure>`;
+            }).join('')
+          : '';
+
+        // Diagram block (manual DIAGRAMS, embedded q.images, uploaded q.imageUrl, or Auto 3D Solid Geometry SVG if no image exists!)
         const diagKey = q.diagramKey || q.diagramId;
-        const hasUploadedImg = /\[\[IMG:/i.test(q.stem || '');
+        const hasUploadedImg = /\[\[IMG:/i.test(q.stem || '') || Boolean(embeddedImagesHtml);
         let diagramHtml = '';
         if (diagKey && DIAGRAMS[diagKey]) {
           diagramHtml = `
@@ -6552,6 +6571,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                 <button type="button" data-zoom-diagram="${diagKey}" class="text-[11px] font-semibold text-indigo-600 hover:underline shrink-0 ml-2">Phóng to</button>
               </div>
             </div>`;
+        } else if (embeddedImagesHtml) {
+          diagramHtml = embeddedImagesHtml;
         } else if (q.imageUrl && !hasUploadedImg) {
           diagramHtml = `
             <figure class="exam-media-figure">
@@ -7091,7 +7112,9 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       const OUTLINE11_ESSAY_DONE_KEY = 'quizlab_outline11_essay_done_v1';
       let outlineActiveSubjectId = 'ck1-toan-11';
       let outlineSubTab = 'quiz';        // 'quiz' | 'key' | 'essay'
-      let outlineQuizMode = 'practice';  // 'practice' (Ôn kỹ, không tráo, ∞) | 'exam' (Thi thử, tráo & tính giờ)
+      let outlineQuizMode = 'practice';  // 'practice' (Ôn kỹ, không tính giờ ∞) | 'exam' (Thi thử, tính giờ)
+      let outlineShuffleOptions = true;  // MẶC ĐỊNH BẬT: Tráo đáp án A-D ở cả Ôn kỹ & Thi thử!
+      let outlineShuffleQuestions = false; // Tự bật khi chọn Thi thử, hoặc bật/tắt tùy ý
       let outlineKeyPartFilter = 'all';  // 'all' | '1' | '2' | '3'
       let outlineKeySearch = '';
       let outlineEssayChapterFilter = 'all';
@@ -7117,10 +7140,30 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           .join('<br>');
       }
 
+      function renderOutlineImagesHtml(item) {
+        const imgs = Array.isArray(item && item.images) ? item.images : [];
+        if (!imgs.length) return '';
+        return imgs.map((img, idx) => {
+          const src = typeof img === 'string' ? img : (img && (img.dataUrl || img.src || img.url) || '');
+          if (!src) return '';
+          const caption = (typeof img === 'object' && img && img.alt)
+            ? img.alt
+            : (imgs.length > 1 ? `Hình minh họa ${idx + 1}` : 'Đồ thị / Hình minh họa');
+          return `
+            <figure class="exam-media-figure my-2">
+              <img src="${escapeHtml(src)}" alt="${escapeHtml(caption)}" data-zoom-url="${escapeHtml(src)}" class="cursor-zoom-in" loading="lazy" />
+              <div class="flex items-center justify-between mt-1.5 px-1">
+                <span class="text-[11px] text-slate-500">${escapeHtml(caption)}</span>
+                <button type="button" data-zoom-url="${escapeHtml(src)}" class="text-[11px] font-semibold text-indigo-600 hover:underline shrink-0 ml-2">Phóng to</button>
+              </div>
+            </figure>`;
+        }).join('');
+      }
+
       function getMajorChapter(ch) {
         const s = String(ch || 'Tổng hợp').trim();
-        const m = s.match(/^(Chương\s+[IVX0-9]+|Chủ đề\s+[0-9]+)/i);
-        return m ? m[1] : s.split(' - ')[0];
+        const m = s.match(/^(Chương\s+[IVX0-9]+|Chủ đề\s+[0-9]+|CĐ\s*[0-9]+)/i);
+        return m ? m[1].replace(/\s+/g, ' ') : s.split(/\s*[-:]\s*/)[0];
       }
 
       function getShortKeySummary(q) {
@@ -7197,14 +7240,18 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       }
 
       function triggerOutlineDownloadTxt(subj) {
-        if (subj.id === 'ck1-toan-11') {
+        const staticMap = {
+          'ck1-toan-11': 'de-cuong-toan-11-ck1-dap-an.txt',
+          'ck1-vatli-11': 'de-cuong-vatli-11-ck1-dap-an.txt'
+        };
+        if (staticMap[subj.id] && location.protocol.startsWith('http')) {
           const a = document.createElement('a');
-          a.href = 'de-cuong-toan-11-ck1-dap-an.txt';
-          a.download = 'de-cuong-toan-11-ck1-dap-an.txt';
+          a.href = staticMap[subj.id];
+          a.download = staticMap[subj.id];
           document.body.appendChild(a);
           a.click();
           a.remove();
-          showToast('Đang tải file chữ Đề cương + Đáp án Toán 11 (.TXT)!', 'success');
+          showToast(`Đang tải file chữ Đề cương + Đáp án ${subj.subject} (.TXT)!`, 'success');
           return;
         }
         const txt = buildOutlineTxtContent(subj);
@@ -7212,7 +7259,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `de-cuong-${subj.id}-dap-an.txt`;
+        a.download = staticMap[subj.id] || `de-cuong-${subj.id}-dap-an.txt`;
         document.body.appendChild(a);
         a.click();
         a.remove();
@@ -7256,12 +7303,16 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           subj.subject,
           duration,
           questionsSubset,
-          { shuffleQuestions: isExam, shuffleOptions: isExam }
+          { shuffleQuestions: outlineShuffleQuestions, shuffleOptions: outlineShuffleOptions }
         );
+        const shuffleNotes = [];
+        if (outlineShuffleOptions) shuffleNotes.push('đã tráo đáp án A–D');
+        if (outlineShuffleQuestions) shuffleNotes.push('đã tráo thứ tự câu');
+        if (!shuffleNotes.length) shuffleNotes.push('giữ nguyên thứ tự gốc');
         showToast(
           isExam
-            ? `Bắt đầu Thi thử (${questionsSubset.length} câu · ${duration} phút · đã tráo câu & đáp án)!`
-            : `Bắt đầu Ôn kỹ (${questionsSubset.length} câu · giữ đúng thứ tự đề · không giới hạn giờ)!`,
+            ? `Bắt đầu Thi thử (${questionsSubset.length} câu · ${duration} phút · ${shuffleNotes.join(', ')})!`
+            : `Bắt đầu Ôn kỹ (${questionsSubset.length} câu · không giới hạn giờ · ${shuffleNotes.join(', ')})!`,
           'success'
         );
       }
@@ -7287,6 +7338,9 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           const isReady = s.status === 'ready';
           const qCount = (s.questions || []).length;
           const eCount = (s.essays || []).length;
+          const subLine = isReady
+            ? (eCount > 0 ? `${qCount} TN · ${eCount} TL` : `${qCount} câu TN`)
+            : 'Chờ gửi đề';
           return `
             <button type="button" data-outline-subj="${escapeHtml(s.id)}"
               class="relative p-2.5 rounded-xl border text-left transition flex flex-col gap-1 ${
@@ -7301,8 +7355,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                 <span class="w-2 h-2 rounded-full ${isReady ? (isActive ? 'bg-emerald-300' : 'bg-emerald-500') : 'bg-slate-300'}"></span>
               </div>
               <div class="text-xs font-extrabold leading-tight truncate">${escapeHtml(s.shortName || s.subject)}</div>
-              <div class="text-[10px] font-semibold truncate ${isActive ? 'text-indigo-100' : (isReady ? 'text-emerald-700' : 'text-slate-400')}">
-                ${isReady ? `${qCount} TN · ${eCount} TL` : 'Chờ gửi đề'}
+              <div class="text-[10px] font-semibold truncate ${isActive ? 'text-indigo-100' : (isReady ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-400')}">
+                ${subLine}
               </div>
             </button>
           `;
@@ -7377,24 +7431,53 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             `;
           }).join('');
 
+          const shuffleBadgeParts = [];
+          if (outlineShuffleOptions) shuffleBadgeParts.push('TRÁO ĐÁP ÁN A–D');
+          if (outlineShuffleQuestions) shuffleBadgeParts.push('TRÁO THỨ TỰ CÂU');
+          const shuffleBadgeText = shuffleBadgeParts.length ? shuffleBadgeParts.join(' & ') : 'GIỮ NGUYÊN THỨ TỰ GỐC';
+
           bodyHtml = `
             <div class="space-y-4">
-              <!-- Mode Switcher: Ôn kỹ vs Thi thử -->
-              <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div>
-                  <div class="text-xs font-extrabold uppercase tracking-wide text-indigo-600">Chế độ làm Trắc nghiệm (chỉ Phần I · II · III)</div>
-                  <p class="text-xs text-slate-500 mt-0.5">Phần IV Tự luận đã được tách riêng ở mục bên cạnh, không trộn vào bài làm.</p>
+              <!-- Mode Switcher + Shuffle Controls -->
+              <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <div class="text-xs font-extrabold uppercase tracking-wide text-indigo-600">Chế độ làm Trắc nghiệm (chỉ Phần I · II · III)</div>
+                    <p class="text-xs text-slate-500 mt-0.5">Phần IV Tự luận tách riêng; mặc định bật <strong>Tráo đáp án A–D</strong> để tránh học vẹt vị trí.</p>
+                  </div>
+                  <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200 self-start sm:self-auto shrink-0">
+                    <button type="button" data-outline-mode="practice"
+                      class="px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1.5 ${!isExam ? 'bg-white text-emerald-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
+                      <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+                      <span>Ôn kỹ (∞ giờ)</span>
+                    </button>
+                    <button type="button" data-outline-mode="exam"
+                      class="px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1.5 ${isExam ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
+                      <i data-lucide="timer" class="w-3.5 h-3.5"></i>
+                      <span>Thi thử (tính giờ)</span>
+                    </button>
+                  </div>
                 </div>
-                <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200 self-start sm:self-auto shrink-0">
-                  <button type="button" data-outline-mode="practice"
-                    class="px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1.5 ${!isExam ? 'bg-white text-emerald-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
-                    <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
-                    <span>Ôn kỹ (giữ thứ tự, ∞)</span>
+                <div class="flex flex-wrap items-center gap-2 pt-2.5 border-t border-slate-100">
+                  <button type="button" data-outline-toggle-shuffle="options"
+                    class="px-3 py-1.5 rounded-xl text-xs font-extrabold border transition flex items-center gap-1.5 ${
+                      outlineShuffleOptions
+                        ? 'bg-emerald-50 border-emerald-300 text-emerald-800 dark:bg-emerald-950/50 dark:border-emerald-700 dark:text-emerald-200'
+                        : 'bg-slate-50 border-slate-200 text-slate-600 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-300'
+                    }">
+                    <i data-lucide="${outlineShuffleOptions ? 'check-square' : 'square'}" class="w-3.5 h-3.5"></i>
+                    <i data-lucide="shuffle" class="w-3.5 h-3.5"></i>
+                    <span>Tráo đáp án A–D</span>
                   </button>
-                  <button type="button" data-outline-mode="exam"
-                    class="px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1.5 ${isExam ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
-                    <i data-lucide="timer" class="w-3.5 h-3.5"></i>
-                    <span>Thi thử (tráo câu &amp; tính giờ)</span>
+                  <button type="button" data-outline-toggle-shuffle="questions"
+                    class="px-3 py-1.5 rounded-xl text-xs font-extrabold border transition flex items-center gap-1.5 ${
+                      outlineShuffleQuestions
+                        ? 'bg-indigo-50 border-indigo-300 text-indigo-800 dark:bg-indigo-950/50 dark:border-indigo-700 dark:text-indigo-200'
+                        : 'bg-slate-50 border-slate-200 text-slate-600 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-300'
+                    }">
+                    <i data-lucide="${outlineShuffleQuestions ? 'check-square' : 'square'}" class="w-3.5 h-3.5"></i>
+                    <i data-lucide="arrow-up-down" class="w-3.5 h-3.5"></i>
+                    <span>Tráo thứ tự câu hỏi</span>
                   </button>
                 </div>
               </div>
@@ -7405,8 +7488,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                   class="sm:col-span-2 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-indigo-600 to-sky-600 hover:from-indigo-700 hover:to-sky-700 text-white shadow-md text-left transition flex items-center justify-between gap-4">
                   <div class="space-y-1">
                     <div class="inline-flex items-center gap-1.5 text-[11px] font-bold px-2 py-0.5 rounded-full bg-white/20">
-                      <i data-lucide="zap" class="w-3 h-3 text-amber-300"></i>
-                      <span>${isExam ? 'CHẾ ĐỘ THI THỬ · TRÁO CÂU & ĐÁP ÁN' : 'CHẾ ĐỘ ÔN KỸ · GIỮ ĐÚNG THỨ TỰ CÂU 1–' + allQs.length}</span>
+                      <i data-lucide="shuffle" class="w-3 h-3 text-amber-300"></i>
+                      <span>${isExam ? 'THI THỬ' : 'ÔN KỸ'} · ${shuffleBadgeText}</span>
                     </div>
                     <div class="text-base sm:text-lg font-extrabold">Làm trọn bộ Trắc nghiệm (${allQs.length} câu: Phần I + II + III)</div>
                     <div class="text-xs text-indigo-100">Gồm ${p1.length} câu 4 chọn 1 · ${p2.length} câu Đúng/Sai (${p2.length * 4} ý) · ${p3.length} câu Trả lời ngắn · 0 câu Tự luận.</div>
@@ -7421,7 +7504,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                   <div>
                     <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700">PHẦN I</span>
                     <div class="text-sm font-extrabold text-slate-900 mt-1.5">Trắc nghiệm 4 chọn 1 (${p1.length} câu)</div>
-                    <div class="text-xs text-slate-500 mt-0.5">Câu 1 – Câu ${p1.length} · Có lời giải chi tiết từng câu</div>
+                    <div class="text-xs text-slate-500 mt-0.5">Câu 1 – Câu ${p1.length} · ${outlineShuffleOptions ? 'Tự động tráo A–D cân bằng' : 'Giữ thứ tự đáp án gốc'}</div>
                   </div>
                   <i data-lucide="arrow-right-circle" class="w-5 h-5 text-indigo-500 shrink-0"></i>
                 </button>
@@ -7451,7 +7534,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                   <div>
                     <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 text-amber-900">PHẦN IV · TÁCH RIÊNG</span>
                     <div class="text-sm font-extrabold text-slate-900 mt-1.5">Ôn Tự luận riêng (${essays.length} câu)</div>
-                    <div class="text-xs text-amber-800 mt-0.5">Đã ôn ${essayDoneCount}/${essays.length} câu · Bấm để mở khu Tự luận</div>
+                    <div class="text-xs text-amber-800 mt-0.5">${essays.length > 0 ? `Đã ôn ${essayDoneCount}/${essays.length} câu · Bấm để mở khu Tự luận` : 'Môn này chưa có Phần IV Tự luận'}</div>
                   </div>
                   <i data-lucide="pen-tool" class="w-5 h-5 text-amber-600 shrink-0"></i>
                 </button>
@@ -7528,6 +7611,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                   <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold">Đáp án: ${escapeHtml(ansLabel)}</span>
                 </div>
                 <div class="text-xs sm:text-sm text-slate-800 leading-relaxed">${formatMathLines(q.stem)}</div>
+                ${renderOutlineImagesHtml(q)}
                 <details class="pt-1">
                   <summary class="cursor-pointer text-xs font-bold text-indigo-600 hover:text-indigo-800 select-none">Xem chi tiết &amp; lời giải</summary>
                   ${detailInner}
@@ -7542,7 +7626,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
               <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
                 <div class="flex items-center justify-between gap-2">
                   <h4 class="text-xs sm:text-sm font-extrabold text-slate-900">Bảng tra nhanh Đáp án chuẩn (Câu 1 – ${allQs.length})</h4>
-                  <span class="text-[11px] font-bold text-emerald-700">✓ Đã kiểm chứng Python</span>
+                  <span class="text-[11px] font-bold text-emerald-700">✓ Đã kiểm chứng</span>
                 </div>
                 <div class="space-y-2">
                   <div>
@@ -7582,6 +7666,19 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
               <div class="space-y-2.5">${cardsHtml || '<div class="bg-white rounded-2xl border border-slate-200 p-6 text-center text-xs text-slate-500">Không tìm thấy câu hỏi phù hợp.</div>'}</div>
             </div>
           `;
+        } else if (essays.length === 0) {
+          bodyHtml = `
+            <div class="bg-white rounded-2xl border border-dashed border-amber-300 p-6 sm:p-8 text-center space-y-3 shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mx-auto">
+                <i data-lucide="pen-tool" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-base font-extrabold text-slate-900">Đề cương ${escapeHtml(subj.subject)} chưa có Phần IV Tự luận</h4>
+              <p class="text-xs sm:text-sm text-slate-600 max-w-md mx-auto">Môn này hiện gồm trọn bộ <strong>${allQs.length} câu Trắc nghiệm (Phần I · II · III)</strong>. Bạn có thể luyện tập ngay ở mục Trắc nghiệm hoặc bổ sung câu Tự luận sau.</p>
+              <button type="button" data-outline-subtab="quiz" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-xs transition">
+                Quay lại ôn Trắc nghiệm (${allQs.length} câu)
+              </button>
+            </div>
+          `;
         } else {
           // Sub-tab 3: PHẦN IV - ÔN TỰ LUẬN RIÊNG
           const essayChapters = Array.from(new Set(essays.map(e => e.chapter || 'Tự luận')));
@@ -7615,6 +7712,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                 </div>
 
                 <div class="text-sm sm:text-[15px] text-slate-900 leading-relaxed font-medium">${formatMathLines(e.stem)}</div>
+                ${renderOutlineImagesHtml(e)}
 
                 <div class="pt-1 flex items-center gap-2">
                   <button type="button" data-outline-essay-toggle="${escapeHtml(e.id)}"
@@ -7772,6 +7870,17 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           const subj = list.find(s => s.id === outlineActiveSubjectId) || list[0];
           if (!subj) return;
 
+          const zoomUrlBtn = e.target.closest('[data-zoom-url]');
+          if (zoomUrlBtn) {
+            const url = zoomUrlBtn.getAttribute('data-zoom-url');
+            if (url) {
+              document.getElementById('zoomCaption').textContent = 'Đồ thị / Hình minh họa phóng to';
+              document.getElementById('zoomSvgHost').innerHTML = `<img src="${escapeHtml(url)}" alt="Hình minh họa" class="max-w-full max-h-[68vh] object-contain rounded-lg bg-white p-1" />`;
+              document.getElementById('modalZoom').classList.remove('hidden');
+            }
+            return;
+          }
+
           const subTabBtn = e.target.closest('[data-outline-subtab]');
           if (subTabBtn) {
             outlineSubTab = subTabBtn.getAttribute('data-outline-subtab');
@@ -7782,6 +7891,16 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           const modeBtn = e.target.closest('[data-outline-mode]');
           if (modeBtn) {
             outlineQuizMode = modeBtn.getAttribute('data-outline-mode');
+            outlineShuffleQuestions = (outlineQuizMode === 'exam');
+            window.renderOutline11All();
+            return;
+          }
+
+          const shufBtn = e.target.closest('[data-outline-toggle-shuffle]');
+          if (shufBtn) {
+            const which = shufBtn.getAttribute('data-outline-toggle-shuffle');
+            if (which === 'options') outlineShuffleOptions = !outlineShuffleOptions;
+            else if (which === 'questions') outlineShuffleQuestions = !outlineShuffleQuestions;
             window.renderOutline11All();
             return;
           }
@@ -8683,8 +8802,16 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       document.getElementById('btnConfirmSubmitNow').addEventListener('click', finalizeSubmission);
 
       // Retry & Shuffle
-      document.getElementById('btnRetryShuffleTop').addEventListener('click', () => resetAndShuffleAttempt(true));
-      document.getElementById('btnRetryShuffleResult').addEventListener('click', () => resetAndShuffleAttempt(true));
+      document.getElementById('btnRetryShuffleTop').addEventListener('click', () => {
+        state.shuffleOptionsEnabled = true;
+        state.shuffleQuestionsEnabled = true;
+        resetAndShuffleAttempt(true);
+      });
+      document.getElementById('btnRetryShuffleResult').addEventListener('click', () => {
+        state.shuffleOptionsEnabled = true;
+        state.shuffleQuestionsEnabled = true;
+        resetAndShuffleAttempt(true);
+      });
       document.getElementById('btnExportExam').addEventListener('click', exportExamTxt);
       const btnExpJson = document.getElementById('btnExportJson');
       if (btnExpJson) btnExpJson.addEventListener('click', exportExamJson);
@@ -9246,7 +9373,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
 
       function detectMissingVisualReference(q) {
         const stem = String((q && q.stem) || '');
-        const hasDiagram = Boolean((q && ((q.diagramKey && DIAGRAMS[q.diagramKey]) || (q.diagramId && DIAGRAMS[q.diagramId]) || q.imageUrl || /<img|<svg|\[\[TABLE:|\[\[IMG:/i.test(stem))));
+        const hasDiagram = Boolean((q && ((q.diagramKey && DIAGRAMS[q.diagramKey]) || (q.diagramId && DIAGRAMS[q.diagramId]) || q.imageUrl || (Array.isArray(q.images) && q.images.length > 0) || /<img|<svg|\[\[TABLE:|\[\[IMG:/i.test(stem))));
         if (hasDiagram) return false;
         return /(?:hình\s+vẽ\s+(?:bên|dưới|sau|trên)|đồ\s+thị\s+(?:bên|dưới|sau|như\s+hình)|như\s+hình\s+(?:bên|vẽ)|quan\s+sát\s+hình|bảng\s+biến\s+thiên\s+sau|hình\s+bên\s+dưới)/i.test(stem);
       }

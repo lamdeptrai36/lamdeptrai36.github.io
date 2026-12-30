@@ -1,0 +1,681 @@
+======================================================================
+ĐỀ CƯƠNG ÔN TẬP CUỐI HK I — VẬT LÍ 11 (CHÍNH THỨC)
+THPT Số 2 Trần Cao Vân · 2026–2027
+Đáp án đã kiểm chứng chi tiết — QuizLab GDPT 2018
+======================================================================
+
+PHẦN I. TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (60 câu)
+----------------------------------------------------------------------
+Câu 1. [CĐ1: Dao động điều hòa] Dao động nào sau đây là dao động tự do?
+   A. Dao động của chiếc xích đu sau khi được đẩy nhẹ một lần rồi thả cho tự chuyển động (bỏ qua ma sát).  <-- ĐÚNG
+   B. Dao động của màng loa khi đang phát ra một bản nhạc.
+   C. Dao động của thân xe máy khi đang nổ máy đứng yên.
+   D. Dao động của con lắc đồng hồ đang chạy nhờ dây cót cung cấp năng lượng đều đặn.
+   => Đáp án: A
+      - Giải thích: khi bỏ qua ma sát và thả tự do sau kích thích ban đầu, xích đu chỉ chịu tác dụng của nội lực (trọng lực và lực căng dây) nên dao động với tần số riêng. Loại B và C vì chịu ngoại lực biến thiên tuần hoàn (dao động cưỡng bức). Loại D vì được bù năng lượng đều đặn mỗi chu kì (dao động duy trì).
+
+Câu 2. [CĐ1: Dao động điều hòa] Một vật dao động điều hòa có đồ thị li độ – thời gian (x – t) dạng hình sin nằm trong khoảng từ −8 cm đến +8 cm. Biên độ dao động A của vật là:
+   A. 16 cm.
+   B. 8 cm.  <-- ĐÚNG
+   C. 4 cm.
+   D. 32 cm.
+   => Đáp án: B
+      - Đúng là 8 cm vì li độ dao động trong khoảng [−A; +A] = [−8; +8] cm nên biên độ A = 8 cm. Loại 16 cm vì đó là chiều dài quỹ đạo L = 2A. Loại 4 cm vì đó là A/2. Loại 32 cm vì đó là 4A (quãng đường trong 1 chu kì).
+
+Câu 3. [CĐ1: Dao động điều hòa] Quan sát đồ thị (x – t) hình sin của một vật dao động điều hòa, khoảng thời gian ngắn nhất giữa hai lần liên tiếp vật đi qua vị trí biên dương là 0,5 s. Chu kì dao động T của vật bằng:
+   A. 0,25 s.
+   B. 1,0 s.
+   C. 0,5 s.  <-- ĐÚNG
+   D. 2,0 s.
+   => Đáp án: C
+      - Đúng là 0,5 s vì khoảng thời gian ngắn nhất giữa hai lần liên tiếp vật ở biên dương đúng bằng 1 chu kì T = 0,5 s. Loại 0,25 s (chỉ là T/2). Loại 1,0 s (là 2T). Loại 2,0 s (là giá trị nghịch đảo tần số f = 1/T = 2 Hz).
+
+Câu 4. [CĐ1: Dao động điều hòa] Một con lắc lò xo dao động điều hòa thực hiện 10 dao động toàn phần trong thời gian 5 s. Chu kì dao động của con lắc là:
+   A. 2 s.
+   B. 5 s.
+   C. 0,2 s.
+   D. 0,5 s.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là 0,5 s vì T = Δt / N = 5 / 10 = 0,5 s. Loại 2 s vì đó là tần số f = N / Δt = 2 Hz. Loại 5 s vì đó là tổng thời gian đo. Loại 0,2 s do nhầm công thức.
+
+Câu 5. [CĐ1: Dao động điều hòa] Đồ thị li độ – thời gian (x – t) của một vật dao động điều hòa cho thấy vật đạt li độ cực đại tại t = 0 và lặp lại trạng thái này lần đầu tiên tại t = 0,2 s. Tần số dao động f của vật là:
+   A. 0,2 Hz.
+   B. 5 Hz.  <-- ĐÚNG
+   C. 10 Hz.
+   D. 2,5 Hz.
+   => Đáp án: B
+      - Đúng là 5 Hz vì từ biên dương lặp lại biên dương lần đầu là T = 0,2 s ⇒ f = 1/T = 1/0,2 = 5 Hz. Loại 0,2 Hz (nhầm chu kì thành tần số). Loại 10 Hz (nhầm T = 0,1 s). Loại 2,5 Hz (nhầm T = 0,4 s).
+
+Câu 6. [CĐ1: Dao động điều hòa] Trong dao động điều hòa, đại lượng nào sau đây cho biết tại thời điểm ban đầu (t = 0) vật đang ở đâu và sẽ chuyển động về phía nào?
+   A. Biên độ.
+   B. Chu kì.
+   C. Pha ban đầu.  <-- ĐÚNG
+   D. Tần số góc.
+   => Đáp án: C
+      - Đúng là pha ban đầu (φ) vì tại t = 0 pha bằng φ xác định cả li độ x₀ = A·cos(φ) và dấu vận tốc v₀ = −ωA·sin(φ). Loại biên độ (chỉ cho biết li độ cực đại). Loại chu kì và tần số góc (đặc trưng cho tốc độ lặp lại của dao động).
+
+Câu 7. [CĐ1: Dao động điều hòa] Trong chuyển động của pit-tông trong xi-lanh của một động cơ đốt trong, pit-tông dao động điều hòa trên đoạn thẳng dài 12 cm. Biên độ dao động của một điểm trên mặt pit-tông là:
+   A. 24 cm.
+   B. 12 cm.
+   C. 3 cm.
+   D. 6 cm.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là 6 cm vì quỹ đạo dài L = 2A = 12 cm ⇒ A = 6 cm. Loại 12 cm (nhầm L = A). Loại 24 cm (nhân đôi sai). Loại 3 cm (chia 4 sai).
+
+Câu 8. [CĐ1: Dao động điều hòa] Hệ thức liên hệ giữa tần số góc ω, chu kì T và tần số f của một vật dao động điều hòa là:
+   A. ω = 2π / T = 2πf  <-- ĐÚNG
+   B. ω = 2πT = 2π / f
+   C. ω = π / T = πf
+   D. ω = T / (2π) = 1 / (2πf)
+   => Đáp án: A
+      - Đúng là ω = 2π/T = 2πf (vì f = 1/T). Loại B vì đảo ngược mối liên hệ T và f. Loại C vì thiếu hệ số 2 (một chu kì quét góc 2π). Loại D vì đảo ngược toàn bộ phân thức.
+
+Câu 9. [CĐ1: Dao động điều hòa] Hai dao động điều hòa cùng chu kì có phương trình x1 = A1cos(ωt + φ1) và x2 = A2cos(ωt + φ2). Độ lệch pha giữa hai dao động này được xác định bởi:
+   A. Δφ = ωt.
+   B. Δφ = φ₁ + φ₂.
+   C. Δφ = φ₁ − φ₂.  <-- ĐÚNG
+   D. Δφ = φ₁ / φ₂.
+   => Đáp án: C
+      - Đúng là Δφ = φ₁ − φ₂ vì (ωt + φ₁) − (ωt + φ₂) = φ₁ − φ₂ (không đổi theo thời gian). Loại A vì ωt chỉ là pha biến thiên theo thời gian. Loại B vì cộng pha không phải hiệu pha. Loại D vì độ lệch pha không phải thương số.
+
+Câu 10. [CĐ1: Dao động điều hòa] Một vật dao động điều hòa theo phương trình x = 4cos(2πt + π/6) (cm). Tần số góc ω và pha ban đầu φ của dao động lần lượt là:
+   A. ω = 4 rad/s; φ = 2π rad.
+   B. ω = π/6 rad/s; φ = 2π rad.
+   C. ω = 2π rad/s; φ = 4 rad.
+   D. ω = 2π rad/s; φ = π/6 rad.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là ω = 2π rad/s và φ = π/6 rad. Loại A vì nhầm biên độ A = 4 thành ω. Loại B vì đảo chỗ ω và φ. Loại C vì nhầm biên độ A = 4 thành φ.
+
+Câu 11. [CĐ2: Năng lượng dao động] Khi một vật dao động điều hòa đi qua vị trí cân bằng thì:
+   A. động năng đạt giá trị cực đại, thế năng bằng không.  <-- ĐÚNG
+   B. thế năng đạt giá trị cực đại, động năng bằng không.
+   C. động năng và thế năng đều đạt giá trị cực đại.
+   D. động năng và thế năng đều bằng không.
+   => Đáp án: A
+      - Đúng là A vì tại VTCB x = 0 nên W_t = 0, đồng thời tốc độ đạt cực đại nên W_đ = W_đmax = W. Loại B vì đó là trạng thái ở hai vị trí biên. Loại C và D vì vi phạm định luật bảo toàn cơ năng W = W_đ + W_t = const.
+
+Câu 12. [CĐ2: Năng lượng dao động] Khi vật dao động điều hòa chuyển động đến hai vị trí biên (x = ±A) thì:
+   A. động năng đạt giá trị cực đại.
+   B. thế năng đạt giá trị cực đại.  <-- ĐÚNG
+   C. cơ năng bằng không.
+   D. thế năng bằng một nửa cơ năng.
+   => Đáp án: B
+      - Đúng là B vì tại x = ±A, vận tốc bằng 0 (W_đ = 0) nên toàn bộ cơ năng chuyển thành thế năng cực đại W_t = W. Loại A vì W_đmax ở VTCB. Loại C vì cơ năng luôn bảo toàn > 0. Loại D vì W_t = W/2 tại x = ±A/√2.
+
+Câu 13. [CĐ2: Năng lượng dao động] Trong dao động điều hòa (bỏ qua ma sát), đại lượng nào sau đây luôn được bảo toàn theo thời gian?
+   A. Động năng.
+   B. Thế năng.
+   C. Vận tốc.
+   D. Cơ năng.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là cơ năng (W = ½kA² = const). Loại động năng và thế năng vì chúng biến thiên tuần hoàn ngược chiều nhau. Loại vận tốc vì biến thiên điều hòa theo thời gian.
+
+Câu 14. [CĐ2: Năng lượng dao động] Một con lắc lò xo có độ cứng k dao động điều hòa theo phương ngang. Chọn mốc thế năng tại vị trí cân bằng, thế năng của con lắc ở li độ x là:
+   A. W_t = ½kx².  <-- ĐÚNG
+   B. W_t = kx².
+   C. W_t = ½kx.
+   D. W_t = ½mv².
+   => Đáp án: A
+      - Đúng là W_t = ½kx². Loại B vì thiếu hệ số ½. Loại C vì thiếu bình phương ở x. Loại D vì ½mv² là công thức động năng.
+
+Câu 15. [CĐ2: Năng lượng dao động] Đồ thị biểu diễn sự biến thiên của động năng Wđ và thế năng Wt theo li độ x trong dao động điều hòa là các đường cong đối xứng. Tại vị trí x = 0, đường biểu diễn thế năng có giá trị bằng:
+   A. W.
+   B. 0.  <-- ĐÚNG
+   C. W / 2.
+   D. W / 4.
+   => Đáp án: B
+      - Đúng là 0 vì W_t = ½k·0² = 0 tại VTCB x = 0. Loại W vì đó là giá trị động năng tại x = 0 (và thế năng tại biên). Loại W/2 (tại x = ±A/√2). Loại W/4 (tại x = ±A/2).
+
+Câu 16. [CĐ3: Tắt dần, cưỡng bức, cộng hưởng] Dao động của một chiếc võng đưa một lần rồi dừng lại dần sau một thời gian là ví dụ về:
+   A. dao động điều hòa.
+   B. dao động cưỡng bức.
+   C. dao động tắt dần.  <-- ĐÚNG
+   D. hiện tượng cộng hưởng.
+   => Đáp án: C
+      - Đúng là dao động tắt dần vì biên độ giảm dần theo thời gian do ma sát và lực cản không khí. Loại dao động điều hòa (biên độ không đổi). Loại dao động cưỡng bức (có ngoại lực tuần hoàn). Loại cộng hưởng (tần số cưỡng bức bằng tần số riêng).
+
+Câu 17. [CĐ3: Tắt dần, cưỡng bức, cộng hưởng] Bộ phận giảm xóc được lắp đặt ở xe máy, ô tô hoạt động dựa trên ứng dụng của:
+   A. dao động tắt dần.  <-- ĐÚNG
+   B. hiện tượng cộng hưởng.
+   C. dao động điều hòa.
+   D. hiện tượng giao thoa.
+   => Đáp án: A
+      - Đúng là dao động tắt dần (ứng dụng có lợi) nhờ lực cản dầu thủy lực giúp xe nhanh chóng ổn định. Loại cộng hưởng (gây rung lắc mạnh, có hại cho xe). Loại dao động điều hòa và giao thoa vì không mô tả cơ chế dập tắt dao động.
+
+Câu 18. [CĐ3: Tắt dần, cưỡng bức, cộng hưởng] Màng loa của chiếc loa điện động rung liên tục theo tần số tín hiệu điện biến thiên tuần hoàn do mạch khuếch đại truyền tới. Dao động của màng loa lúc này là:
+   A. dao động tự do.
+   B. dao động cưỡng bức.  <-- ĐÚNG
+   C. dao động tắt dần.
+   D. dao động điều hòa.
+   => Đáp án: B
+      - Đúng là dao động cưỡng bức vì màng loa chịu lực từ biến thiên tuần hoàn theo tín hiệu điện từ mạch khuếch đại. Loại tự do và tắt dần vì có lực ngoài duy trì. Loại điều hòa vì tín hiệu nhạc có nhiều tần số phức hợp.
+
+Câu 19. [CĐ3: Tắt dần, cưỡng bức, cộng hưởng] Hộp đàn của đàn ghi-ta, đàn vi-ô-lông được cấu tạo để không khí bên trong tăng cường âm phát ra từ dây đàn là ứng dụng thực tế của:
+   A. dao động tắt dần.
+   B. chuyển động tròn đều.
+   C. hiện tượng cộng hưởng.  <-- ĐÚNG
+   D. sự phản xạ ánh sáng.
+   => Đáp án: C
+      - Đúng là hiện tượng cộng hưởng âm giúp khuếch đại biên độ âm phát ra từ dây đàn. Loại A, B, D vì không liên quan đến cơ chế tăng cường âm của hộp cộng hưởng.
+
+Câu 20. [CĐ3: Tắt dần, cưỡng bức, cộng hưởng] Nguyên tắc hoạt động của lò vi sóng làm nóng thức ăn dựa vào hiện tượng nào tác dụng lên các phân tử nước trong thực phẩm?
+   A. Dao động tắt dần.
+   B. Giao thoa sóng cơ.
+   C. Sóng dừng.
+   D. Hiện tượng cộng hưởng.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là hiện tượng cộng hưởng: phân tử nước hấp thụ mạnh năng lượng sóng vi ba khi có cộng hưởng, dao động mạnh và sinh nhiệt làm nóng thức ăn. Loại A, B, C vì không giải thích cơ chế hấp thụ năng lượng chọn lọc của phân tử nước.
+
+Câu 21. [CĐ4: Sóng cơ & Sóng âm] Hiện tượng nào sau đây chứng tỏ sóng cơ truyền năng lượng?
+   A. Sóng nước lan truyền làm chiếc phao nổi trên mặt hồ nhấp nhô lên xuống tại chỗ.  <-- ĐÚNG
+   B. Dòng nước sông chảy xiết cuốn trôi cành cây trôi đi xa.
+   C. Gió thổi làm lá cây rụng bay dọc theo mặt đường.
+   D. Viên bi lăn trên mặt bàn nhẵn từ đầu này sang đầu kia.
+   => Đáp án: A
+      - Đúng là A vì sóng nước làm phao nhận năng lượng và nhấp nhô lên xuống tại chỗ mà không bị dịch chuyển xa. Loại B, C, D vì đó là sự chuyển động tịnh tiến của vật chất (dòng chảy, gió, vật rắn).
+
+Câu 22. [CĐ4: Sóng cơ & Sóng âm] Khi sóng cơ truyền qua một môi trường đàn hồi, mối liên hệ giữa chu kì sóng T và chu kì dao động Tpt của mỗi phần tử môi trường là:
+   A. T > T_pt.
+   B. T < T_pt.
+   C. T = 2T_pt.
+   D. T = T_pt.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là T = T_pt. Loại A, B, C vì mọi phần tử môi trường bị kích thích dao động cưỡng bức đúng bằng chu kì của sóng.
+
+Câu 23. [CĐ4: Sóng cơ & Sóng âm] Bước sóng λ là:
+   A. quãng đường sóng truyền được trong một giây.
+   B. độ dịch chuyển lớn nhất của phần tử sóng khỏi vị trí cân bằng.
+   C. quãng đường sóng truyền được trong một chu kì.  <-- ĐÚNG
+   D. số dao động của phần tử sóng thực hiện trong một giây.
+   => Đáp án: C
+      - Đúng là C: quãng đường sóng truyền được trong một chu kì (hoặc khoảng cách giữa hai điểm gần nhất trên cùng phương truyền dao động cùng pha). Loại A (tốc độ sóng v). Loại B (biên độ A). Loại D (tần số f).
+
+Câu 24. [CĐ4: Sóng cơ & Sóng âm] Công thức liên hệ đúng giữa tốc độ truyền sóng v, bước sóng λ và tần số sóng f là:
+   A. v = λf.  <-- ĐÚNG
+   B. v = λ / f.
+   C. v = f / λ.
+   D. v = λf².
+   => Đáp án: A
+      - Đúng là v = λf (suy ra từ v = λ/T và f = 1/T). Loại B, C, D vì sai thứ nguyên (đơn vị tốc độ là m/s = m · s⁻¹).
+
+Câu 25. [CĐ4: Sóng cơ & Sóng âm] Năng lượng sóng truyền qua một đơn vị diện tích vuông góc với phương truyền sóng trong một đơn vị thời gian được gọi là:
+   A. biên độ sóng.
+   B. tần số sóng.
+   C. cường độ sóng.  <-- ĐÚNG
+   D. bước sóng.
+   => Đáp án: C
+      - Đúng là cường độ sóng (I = P/S). Loại biên độ (li độ cực đại). Loại tần số (số dao động/giây). Loại bước sóng (quãng đường truyền trong 1 chu kì).
+
+Câu 26. [CĐ4: Sóng cơ & Sóng âm] Quan sát đồ thị độ dịch chuyển – khoảng cách (u – x) của một sóng hình sin tại một thời điểm thấy độ cao đỉnh sóng so với vị trí cân bằng là 4 cm và khoảng cách giữa hai đỉnh sóng liên tiếp là 25 cm. Biên độ sóng A và bước sóng λ lần lượt là:
+   A. A = 8 cm; λ = 25 cm.
+   B. A = 4 cm; λ = 50 cm.
+   C. A = 25 cm; λ = 4 cm.
+   D. A = 4 cm; λ = 25 cm.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là A = 4 cm; λ = 25 cm. Loại A (nhân đôi A sai). Loại B (nhân đôi λ sai). Loại C (đảo ngược A và λ).
+
+Câu 27. [CĐ4: Sóng cơ & Sóng âm] Trong hệ SI, đơn vị của cường độ sóng I là:
+   A. W/m².  <-- ĐÚNG
+   B. J/m.
+   C. W·m².
+   D. J·s.
+   => Đáp án: A
+      - Đúng là W/m² (công suất W chia diện tích m²). Loại B, C, D vì sai thứ nguyên của cường độ sóng.
+
+Câu 28. [CĐ4: Sóng cơ & Sóng âm] Sóng cơ có tần số f = 10 Hz và bước sóng λ = 0,5 m. Tốc độ truyền sóng v bằng:
+   A. 20 m/s.
+   B. 5 m/s.  <-- ĐÚNG
+   C. 0,05 m/s.
+   D. 2 m/s.
+   => Đáp án: B
+      - Đúng là v = λf = 0,5 × 10 = 5 m/s. Loại 20 m/s (lấy f/λ). Loại 0,05 m/s (lấy λ/f). Loại 2 m/s (tính nhầm).
+
+Câu 29. [CĐ4: Sóng cơ & Sóng âm] Khi truyền một sóng cơ từ môi trường này sang môi trường khác, đại lượng nào sau đây của sóng luôn không thay đổi?
+   A. Tốc độ truyền sóng.
+   B. Bước sóng.
+   C. Tần số sóng.  <-- ĐÚNG
+   D. Biên độ sóng.
+   => Đáp án: C
+      - Đúng là tần số sóng (f) luôn không đổi khi sóng truyền qua mặt phân cách hai môi trường. Loại tốc độ và bước sóng (đều thay đổi theo môi trường). Loại biên độ (có thể giảm dần do hấp thụ/mất mát năng lượng).
+
+Câu 30. [CĐ4: Sóng cơ & Sóng âm] Một sóng nước lan truyền với tốc độ v = 40 cm/s và chu kì T = 0,2 s. Bước sóng λ của sóng nước này bằng:
+   A. 200 cm.
+   B. 20 cm.
+   C. 4 cm.
+   D. 8 cm.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là λ = v·T = 40 × 0,2 = 8 cm. Loại 200 cm (lấy v/T). Loại 20 cm và 4 cm (nhầm hệ số).
+
+Câu 31. [CĐ4: Sóng cơ & Sóng âm] Sóng ngang là sóng trong đó các phần tử của môi trường dao động theo phương:
+   A. trùng với phương truyền sóng.
+   B. vuông góc với phương truyền sóng.  <-- ĐÚNG
+   C. tạo góc 45° với phương truyền sóng.
+   D. bất kì trong không gian.
+   => Đáp án: B
+      - Đúng là B: vuông góc với phương truyền sóng. Loại A (định nghĩa sóng dọc). Loại C và D (sai định nghĩa).
+
+Câu 32. [CĐ4: Sóng cơ & Sóng âm] Sóng âm truyền trong không khí là ví dụ điển hình về loại sóng nào?
+   A. Sóng ngang.
+   B. Sóng dừng.
+   C. Sóng điện từ.
+   D. Sóng dọc.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là sóng dọc vì các phân tử không khí dao động nén – dãn dọc theo phương truyền âm. Loại sóng ngang (chỉ truyền trong rắn và trên mặt thoáng chất lỏng). Loại sóng điện từ (sóng âm là sóng cơ). Loại sóng dừng (hiện tượng giao thoa riêng).
+
+Câu 33. [CĐ4: Sóng cơ & Sóng âm] Dụng cụ nào sau đây thường được sử dụng trực tiếp để quan sát đồ thị (u – t) và đo chu kì, tần số của sóng âm trong bài thực hành?
+   A. Dao động kí điện tử (hoặc bộ thiết bị số hóa có cảm biến âm thanh).  <-- ĐÚNG
+   B. Nhiệt kế thủy ngân.
+   C. Cân đồng hồ lò xo.
+   D. Lực kế ống.
+   => Đáp án: A
+      - Đúng là A (dao động kí điện tử / cảm biến âm thanh số hóa). Loại B (đo nhiệt độ), C (đo khối lượng), D (đo lực).
+
+Câu 34. [CĐ4: Sóng cơ & Sóng âm] Trên màn hình dao động kí, một chu kì hoàn chỉnh của sóng âm chiếm 5 ô ngang, biết mỗi ô ngang ứng với khoảng thời gian 0,4 ms. Chu kì T của sóng âm là:
+   A. 20 ms.
+   B. 12,5 ms.
+   C. 0,8 ms.
+   D. 2,0 ms.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là T = 5 × 0,4 = 2,0 ms. Loại 20 ms (quên dấu phẩy). Loại 12,5 ms (lấy 5/0,4). Loại 0,8 ms (tính sai).
+
+Câu 35. [CĐ4: Sóng cơ & Sóng âm] Sóng âm nghe được đối với tai người bình thường có tần số nằm trong khoảng nào?
+   A. Từ 20 Hz đến 20000 Hz.  <-- ĐÚNG
+   B. Từ 0 Hz đến 20 Hz.
+   C. Lớn hơn 20000 Hz.
+   D. Từ 2 Hz đến 200 Hz.
+   => Đáp án: A
+      - Đúng là 20 Hz đến 20000 Hz. Loại B (hạ âm). Loại C (siêu âm). Loại D (chỉ là một dải hẹp tần số thấp).
+
+Câu 36. [CĐ4: Sóng cơ & Sóng âm] Điểm khác nhau cơ bản nhất để phân biệt sóng dọc và sóng ngang là:
+   A. tần số dao động của nguồn phát.
+   B. phương dao động của các phần tử môi trường so với phương truyền sóng.  <-- ĐÚNG
+   C. bản chất năng lượng do sóng mang theo.
+   D. hình dạng đồ thị (u – t) của từng phần tử.
+   => Đáp án: B
+      - Đúng là B: phương dao động so với phương truyền sóng (trùng nhau là sóng dọc, vuông góc là sóng ngang). Loại A, C, D vì cả hai đều có thể có cùng tần số, cùng mang năng lượng dao động cơ, cùng đồ thị (u–t) hình sin.
+
+Câu 37. [CĐ4: Sóng cơ & Sóng âm] Quan sát hình ảnh chuyển động của các vòng lò xo khi tay đẩy dọc theo trục lò xo, ta thấy xuất hiện các vùng lò xo bị nén và dãn xen kẽ lan truyền đi. Hiện tượng này mô tả:
+   A. sóng dọc truyền trên lò xo.  <-- ĐÚNG
+   B. sóng ngang truyền trên dây.
+   C. sóng điện từ truyền trong chân không.
+   D. sự giao thoa của hai sóng ánh sáng.
+   => Đáp án: A
+      - Đúng là sóng dọc truyền trên lò xo (đặc trưng bởi các vùng nén – dãn xen kẽ). Loại B (sóng ngang không tạo vùng nén–dãn dọc trục). Loại C và D (là sóng điện từ/ánh sáng).
+
+Câu 38. [CĐ4: Sóng cơ & Sóng âm] Một sóng âm có tần số không đổi, nhưng biên độ sóng âm tăng lên gấp đôi. Khi âm này truyền tới tai người nghe, cảm giác về âm sẽ thay đổi như thế nào?
+   A. Âm nghe cao hơn (bổng hơn).
+   B. Âm nghe trầm hơn.
+   C. Âm nghe to hơn.  <-- ĐÚNG
+   D. Âm nghe nhỏ đi.
+   => Đáp án: C
+      - Đúng là âm nghe to hơn vì biên độ tăng làm cường độ âm tăng (I ∝ A²). Loại A và B vì độ cao phụ thuộc tần số (mà tần số không đổi). Loại D vì biên độ tăng không làm âm nhỏ đi.
+
+Câu 39. [CĐ4: Sóng cơ & Sóng âm] Hai nhạc cụ cùng phát ra âm thanh có cùng biên độ, nhưng nhạc cụ thứ nhất phát âm có tần số 440 Hz và nhạc cụ thứ hai phát âm có tần số 880 Hz. Phát biểu nào sau đây đúng?
+   A. Âm do nhạc cụ thứ hai phát ra nghe to hơn.
+   B. Hai âm nghe có độ cao như nhau.
+   C. Âm do nhạc cụ thứ nhất nghe cao hơn.
+   D. Âm do nhạc cụ thứ hai phát ra nghe cao hơn (bổng hơn).  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là D vì 880 Hz > 440 Hz nên âm thứ hai cao hơn (cao hơn đúng 1 quãng tám). Loại A vì cùng biên độ nên độ to tương đương. Loại B và C vì trái ngược với quy luật độ cao – tần số.
+
+Câu 40. [CĐ4: Sóng cơ & Sóng âm] So sánh điểm giống nhau giữa sóng dọc trên lò xo và sóng ngang trên mặt nước:
+   A. Cả hai đều chỉ truyền được trong chất khí.
+   B. Cả hai đều truyền năng lượng đi xa mà không mang các phần tử môi trường đi cùng.  <-- ĐÚNG
+   C. Cả hai đều làm phần tử môi trường dao động vuông góc với phương truyền sóng.
+   D. Cả hai đều truyền được trong chân không với tốc độ 3·10⁸ m/s.
+   => Đáp án: B
+      - Đúng là B vì mọi sóng cơ đều truyền năng lượng và pha dao động mà không vận chuyển vật chất đi theo sóng. Loại A (sai môi trường). Loại C (chỉ đúng với sóng ngang). Loại D (chỉ đúng với sóng điện từ).
+
+Câu 41. [CĐ5: Sóng điện từ] Trong chân không, tốc độ truyền của tất cả các sóng điện từ đều bằng:
+   A. c = 3·10⁸ m/s.  <-- ĐÚNG
+   B. v = 340 m/s.
+   C. v = 1500 m/s.
+   D. c = 3·10⁵ m/s.
+   => Đáp án: A
+      - Đúng là c = 3·10⁸ m/s. Loại 340 m/s (tốc độ âm trong không khí). Loại 1500 m/s (tốc độ âm trong nước). Loại 3·10⁵ m/s (đúng phải là 3·10⁵ km/s = 3·10⁸ m/s).
+
+Câu 42. [CĐ5: Sóng điện từ] Phát biểu nào sau đây đúng khi nói về tốc độ truyền sóng điện từ trong chân không?
+   A. Tia gamma truyền nhanh hơn sóng vô tuyến.
+   B. Ánh sáng đỏ truyền nhanh hơn ánh sáng tím.
+   C. Mọi bức xạ điện từ (từ sóng vô tuyến đến tia gamma) đều truyền với cùng tốc độ c.  <-- ĐÚNG
+   D. Sóng có tần số càng lớn thì truyền càng chậm.
+   => Đáp án: C
+      - Đúng là C: mọi sóng điện từ đều truyền với tốc độ c = 3·10⁸ m/s trong chân không. Loại A, B, D vì trong chân không tốc độ không phụ thuộc vào bước sóng hay tần số.
+
+Câu 43. [CĐ5: Sóng điện từ] Sóng điện từ nào sau đây có bước sóng ngắn nhất trong thang sóng điện từ?
+   A. Sóng vô tuyến.
+   B. Tia hồng ngoại.
+   C. Tia tử ngoại.
+   D. Tia gamma (γ).  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là tia gamma (γ) có bước sóng ngắn nhất (< 10⁻¹² m, năng lượng và tần số lớn nhất). Loại A (dài nhất). Loại B và C (bước sóng dài hơn tia X và tia gamma).
+
+Câu 44. [CĐ5: Sóng điện từ] Sóng điện từ nào sau đây có bước sóng dài nhất trong thang sóng điện từ?
+   A. Tia X.
+   B. Sóng vô tuyến.  <-- ĐÚNG
+   C. Ánh sáng nhìn thấy.
+   D. Tia tử ngoại.
+   => Đáp án: B
+      - Đúng là sóng vô tuyến (bước sóng từ cỡ mm đến hàng km). Loại A, C, D vì đều có bước sóng ngắn hơn sóng vô tuyến rất nhiều.
+
+Câu 45. [CĐ5: Sóng điện từ] Trong thang sóng điện từ, ánh sáng nhìn thấy trong chân không có bước sóng nằm trong khoảng nào?
+   A. Từ 0,38 μm đến 0,76 μm.  <-- ĐÚNG
+   B. Từ 1 mm đến 100 km.
+   C. Từ 30 pm đến 3 nm.
+   D. Từ 10⁻⁵ nm đến 0,1 nm.
+   => Đáp án: A
+      - Đúng là 0,38 μm đến 0,76 μm (380 nm đến 760 nm). Loại B (sóng vô tuyến). Loại C (tia X). Loại D (tia gamma).
+
+Câu 46. [CĐ5: Sóng điện từ] Dãy bức xạ nào sau đây được sắp xếp đúng theo thứ tự bước sóng giảm dần?
+   A. Tia X, tia tử ngoại, ánh sáng nhìn thấy, tia hồng ngoại, sóng vô tuyến.
+   B. Sóng vô tuyến, tia hồng ngoại, ánh sáng nhìn thấy, tia tử ngoại, tia X.  <-- ĐÚNG
+   C. Ánh sáng nhìn thấy, tia hồng ngoại, sóng vô tuyến, tia tử ngoại, tia X.
+   D. Tia tử ngoại, tia hồng ngoại, ánh sáng nhìn thấy, tia X, sóng vô tuyến.
+   => Đáp án: B
+      - Đúng là B: Sóng vô tuyến > Hồng ngoại > Ánh sáng nhìn thấy > Tử ngoại > Tia X. Loại A (xếp tăng dần). Loại C và D (thứ tự lộn xộn).
+
+Câu 47. [CĐ5: Sóng điện từ] Bức xạ điện từ có bước sóng nằm trong khoảng từ 1 nm đến 380 nm thuộc vùng nào trong thang sóng điện từ?
+   A. Tia hồng ngoại.
+   B. Sóng vi ba.
+   C. Tia tử ngoại.  <-- ĐÚNG
+   D. Sóng vô tuyến.
+   => Đáp án: C
+      - Đúng là tia tử ngoại (1 nm – 380 nm). Loại hồng ngoại (> 760 nm). Loại sóng vi ba (1 mm – 1 m). Loại sóng vô tuyến (> 1 mm).
+
+Câu 48. [CĐ5: Sóng điện từ] Bức xạ nào dưới đây có bước sóng thuộc vùng tia X (tia Rơn-ghen)?
+   A. 500 nm.
+   B. 5 μm.
+   C. 3 cm.
+   D. 0,5 nm.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là 0,5 nm (nằm trong vùng tia X). Loại 500 nm (ánh sáng nhìn thấy). Loại 5 μm (tia hồng ngoại). Loại 3 cm (sóng vô tuyến / vi ba).
+
+Câu 49. [CĐ5: Sóng điện từ] Hệ thức đúng để tính bước sóng λ của một sóng điện từ truyền trong chân không có tần số f là:
+   A. λ = c / f.  <-- ĐÚNG
+   B. λ = c·f.
+   C. λ = f / c.
+   D. λ = c + f.
+   => Đáp án: A
+      - Đúng là λ = c/f. Loại B, C, D vì sai phép toán và thứ nguyên.
+
+Câu 50. [CĐ5: Sóng điện từ] Trong các loại sóng điện từ sau, sóng nào được sử dụng trong y học để chụp ảnh chẩn đoán xương và kiểm tra hành lí ở sân bay?
+   A. Sóng vô tuyến.
+   B. Tia X.  <-- ĐÚNG
+   C. Tia hồng ngoại.
+   D. Ánh sáng nhìn thấy.
+   => Đáp án: B
+      - Đúng là tia X nhờ khả năng đâm xuyên mạnh qua mô mềm và làm đen phim/cảm biến ảnh. Loại vô tuyến, hồng ngoại và ánh sáng nhìn thấy vì không đâm xuyên qua cơ thể để tạo ảnh xương.
+
+Câu 51. [CĐ6: Giao thoa sóng] Hai nguồn sóng kết hợp là hai nguồn dao động:
+   A. cùng biên độ và khác tần số.
+   B. cùng phương, cùng tần số và có hiệu số pha không đổi theo thời gian.  <-- ĐÚNG
+   C. vuông phương và cùng tốc độ truyền sóng.
+   D. có tần số khác nhau và pha ban đầu bằng không.
+   => Đáp án: B
+      - Đúng là B: cùng phương, cùng tần số và hiệu số pha không đổi theo thời gian. Loại A và D (khác tần số thì không thể kết hợp). Loại C (vuông phương không giao thoa tạo vân như chuẩn SGK).
+
+Câu 52. [CĐ6: Giao thoa sóng] Hiện tượng hai sóng kết hợp gặp nhau tạo nên các gợn sóng ổn định (những điểm dao động cực đại và những điểm đứng yên xen kẽ) được gọi là:
+   A. hiện tượng cộng hưởng.
+   B. hiện tượng dao động tắt dần.
+   C. hiện tượng giao thoa sóng.  <-- ĐÚNG
+   D. hiện tượng siêu dẫn.
+   => Đáp án: C
+      - Đúng là hiện tượng giao thoa sóng. Loại A, B, D vì đó là các hiện tượng vật lí hoàn toàn khác.
+
+Câu 53. [CĐ6: Giao thoa sóng] Trong thí nghiệm Young về giao thoa ánh sáng đơn sắc qua hai khe hẹp, khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp trên màn quan sát gọi là:
+   A. bước sóng λ.
+   B. độ lệch pha Δφ.
+   C. biên độ sóng A.
+   D. khoảng vân i.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là khoảng vân i. Loại λ (bước sóng). Loại Δφ (độ lệch pha). Loại A (biên độ).
+
+Câu 54. [CĐ6: Giao thoa sóng] Hiện tượng giao thoa ánh sáng trong thí nghiệm khe Young là bằng chứng thực nghiệm khẳng định:
+   A. ánh sáng có tính chất sóng.  <-- ĐÚNG
+   B. ánh sáng không truyền được trong chân không.
+   C. ánh sáng là sóng dọc.
+   D. ánh sáng không mang năng lượng.
+   => Đáp án: A
+      - Đúng là A: ánh sáng có tính chất sóng. Loại B (ánh sáng truyền tốt trong chân không). Loại C (ánh sáng là sóng ngang điện từ). Loại D (ánh sáng mang năng lượng).
+
+Câu 55. [CĐ6: Giao thoa sóng] Trong thí nghiệm giao thoa sóng trên mặt nước với hai nguồn kết hợp, điều kiện cần thiết để quan sát được hệ vân giao thoa ổn định là:
+   A. hai nguồn dao động mạnh với biên độ rất lớn.
+   B. hai nguồn phải đặt cách nhau một khoảng rất lớn.
+   C. hai sóng phát ra phải là hai sóng kết hợp (cùng tần số, độ lệch pha không đổi).  <-- ĐÚNG
+   D. mặt nước phải có độ sâu thay đổi liên tục.
+   => Đáp án: C
+      - Đúng là C: hai sóng phát ra phải là hai sóng kết hợp (cùng tần số, hiệu số pha không đổi). Loại A, B, D vì không phải điều kiện cần để tạo vân ổn định (mặt nước sâu thay đổi còn làm biến dạng vân).
+
+Câu 56. [CĐ6: Giao thoa sóng] Trong thí nghiệm Young về giao thoa ánh sáng đơn sắc, tại một điểm trên màn quan sát có vạch tối (vân tối) là do tại điểm đó:
+   A. hai sóng ánh sáng gặp nhau dao động cùng pha và tăng cường lẫn nhau.
+   B. ánh sáng bị phản xạ hoàn toàn trước khi tới màn.
+   C. chỉ có một sóng ánh sáng đi tới màn.
+   D. hai sóng ánh sáng gặp nhau dao động ngược pha và triệt tiêu lẫn nhau.  <-- ĐÚNG
+   => Đáp án: D
+      - Đúng là D: hai sóng gặp nhau ngược pha và triệt tiêu nhau. Loại A (đó là điều kiện tạo vân sáng). Loại B và C (không giải thích được sự xuất hiện đều đặn xen kẽ các vân tối).
+
+Câu 57. [CĐ6: Giao thoa sóng] Trong thí nghiệm giao thoa sóng mặt nước bằng hai nguồn đồng bộ S1, S2, các đường cong nét liền là quỹ tích những điểm dao động với biên độ cực đại. Tại các điểm thuộc các đường này, hai sóng từ S1 và S2 truyền tới:
+   A. luôn dao động vuông pha với nhau.
+   B. luôn dao động ngược pha với nhau.
+   C. luôn dao động cùng pha (đồng pha) với nhau.  <-- ĐÚNG
+   D. không truyền qua nhau được.
+   => Đáp án: C
+      - Đúng là C: hai sóng truyền tới luôn dao động cùng pha nên tăng cường lẫn nhau tạo biên độ cực đại. Loại A (vuông pha không cực đại). Loại B (ngược pha là cực tiểu đứng yên). Loại D (sóng chồng chất độc lập bình thường).
+
+Câu 58. [CĐ6: Giao thoa sóng] Trong thí nghiệm Young với ánh sáng đơn sắc màu đỏ có bước sóng λ, nếu ta thay nguồn sáng đơn sắc bằng nguồn sáng có bước sóng nhỏ hơn (ánh sáng màu lục) mà giữ nguyên khoảng cách hai khe a và khoảng cách màn D thì khoảng vân i trên màn sẽ:
+   A. tăng lên.
+   B. không thay đổi.
+   C. giảm xuống.  <-- ĐÚNG
+   D. bằng không.
+   => Đáp án: C
+      - Đúng là giảm xuống vì i tỉ lệ thuận với λ (khi a, D không đổi). Loại tăng lên (ngược quy luật). Loại không thay đổi và bằng không (sai công thức i = λD/a).
+
+Câu 59. [CĐ6: Giao thoa sóng] Trong thí nghiệm giao thoa hai loa phát âm giống nhau đặt trước một micro di chuyển theo đường thẳng song song với hai loa, có những vị trí nghe âm rất nhỏ (hoặc không nghe thấy) nằm xen kẽ những vị trí nghe âm rất to. Nguyên nhân của hiện tượng này là:
+   A. âm thanh bị hấp thụ hoàn toàn tại một số vị trí cố định trong không khí.
+   B. sự giao thoa của hai sóng âm kết hợp tạo ra các điểm cực đại (âm to) và cực tiểu (âm nhỏ).  <-- ĐÚNG
+   C. sóng âm chỉ truyền theo một đường thẳng duy nhất.
+   D. không khí giữa hai loa bị chân không hóa.
+   => Đáp án: B
+      - Đúng là B: giao thoa hai sóng âm kết hợp tạo các vị trí cực đại (âm to) và cực tiểu (âm nhỏ) xen kẽ. Loại A, C, D vì đều sai bản chất vật lí.
+
+Câu 60. [CĐ6: Giao thoa sóng] Trong thí nghiệm Young về giao thoa ánh sáng, nếu sử dụng nguồn sáng là ánh sáng trắng thay cho ánh sáng đơn sắc thì vân sáng chính giữa tại tâm màn quan sát có màu gì?
+   A. Màu đỏ.
+   B. Màu trắng.  <-- ĐÚNG
+   C. Màu tím.
+   D. Không có vân sáng.
+   => Đáp án: B
+      - Đúng là màu trắng vì tại x = 0 (hiệu đường đi d₂ − d₁ = 0), vân sáng bậc 0 của tất cả các ánh sáng đơn sắc đều trùng nhau, tổng hợp lại cho vân sáng trắng. Loại A, C, D vì các ánh sáng đơn sắc chỉ tách màu từ bậc 1 trở đi.
+
+PHẦN II. TRẮC NGHIỆM ĐÚNG / SAI (10 câu)
+----------------------------------------------------------------------
+Câu 61. [CĐ1: Đồ thị DĐĐH] Đồ thị li độ – thời gian (x – t) của một vật dao động điều hòa là một đường hình sin có biên độ 6 cm. Quan sát đồ thị thấy tại t = 0 vật ở vị trí x = +6 cm, tại t = 0,25 s vật qua vị trí cân bằng lần đầu tiên và tại t = 1,0 s vật hoàn thành đúng một chu kì trở về x = +6 cm.
+   a) [ĐÚNG] Biên độ dao động của vật là A = 6 cm và chu kì dao động là T = 1,0 s. (Biết)
+      Giải thích: Đúng: Giá trị cực đại của li độ là A = 6 cm và thời gian hoàn thành đúng 1 chu kì là T = 1,0 s.
+   b) [SAI] Tần số dao động của vật bằng f = 2 Hz. (Biết)
+      Giải thích: Sai: Tần số f = 1/T = 1/1,0 = 1 Hz (không phải 2 Hz).
+   c) [ĐÚNG] Tần số góc ω = 2π rad/s và pha ban đầu φ = 0 rad, do đó phương trình dao động là x = 6cos(2πt) (cm). (Hiểu)
+      Giải thích: Đúng: ω = 2π/T = 2π rad/s. Tại t = 0, x = +A ⇒ cos(φ) = 1 ⇒ φ = 0 rad. Vậy x = 6cos(2πt) (cm).
+   d) [SAI] Tại thời điểm t = 1/6 s, vận tốc tức thời của vật có giá trị bằng +6π√3 cm/s. (Vận dụng)
+      Giải thích: Sai: v(t) = x'(t) = −12π·sin(2πt). Tại t = 1/6 s: v = −12π·sin(π/3) = −6π√3 cm/s (vật đang đi theo chiều âm từ biên dương về VTCB, nên dấu phải âm).
+   => Tóm tắt: Đ-S-Đ-S
+
+Câu 62. [CĐ1: Đồ thị DĐĐH] Một con lắc đơn dao động điều hòa được khảo sát qua đồ thị (x – t) hình sin. Trên đồ thị đọc được li độ dao động cực đại là +10 cm, cực tiểu là −10 cm. Tại thời điểm t = 0, vật đi qua vị trí cân bằng theo chiều dương và thực hiện một dao động toàn phần mất 2,0 s.
+   a) [SAI] Khi vật đi qua vị trí cân bằng, li độ của vật có độ lớn bằng 10 cm. (Biết)
+      Giải thích: Sai: Khi qua VTCB thì li độ x = 0 (còn 10 cm là biên độ dao động A).
+   b) [ĐÚNG] Chu kì dao động của con lắc là T = 2,0 s và tần số là f = 0,5 Hz. (Biết)
+      Giải thích: Đúng: T = 2,0 s ⇒ f = 1/T = 1/2,0 = 0,5 Hz.
+   c) [SAI] Tốc độ của vật khi đi qua vị trí cân bằng đạt cực đại bằng 20π cm/s. (Hiểu)
+      Giải thích: Sai: ω = 2π/T = π rad/s ⇒ v_max = ωA = π·10 = 10π cm/s (không phải 20π cm/s).
+   d) [ĐÚNG] Tại thời điểm t = 0,5 s, vật đang ở vị trí biên dương và có gia tốc a = −10π² cm/s². (Vận dụng)
+      Giải thích: Đúng: t = 0,5 s = T/4 ⇒ vật ở biên dương x = +10 cm ⇒ a = −ω²x = −π²·10 = −10π² cm/s².
+   => Tóm tắt: S-Đ-S-Đ
+
+Câu 63. [CĐ1: Đồ thị DĐĐH] Đồ thị li độ – thời gian (x – t) của một vật dao động điều hòa là một đường hình sin có chu kì T = 0,4 s và biên độ A = 5 cm. Tại thời điểm ban đầu t = 0, vật đang ở vị trí biên âm (x = −5 cm).
+   a) [ĐÚNG] Tại t = 0, vật có li độ x = −5 cm nên pha ban đầu của dao động là φ = π rad. (Biết)
+      Giải thích: Đúng: Ở biên âm x = −A ⇒ cos(φ) = −1 ⇒ φ = π rad.
+   b) [ĐÚNG] Tần số góc của dao động bằng ω = 5π rad/s. (Biết)
+      Giải thích: Đúng: ω = 2π/T = 2π/0,4 = 5π rad/s.
+   c) [SAI] Tại thời điểm t = 0,2 s, vật đang chuyển động qua vị trí cân bằng theo chiều dương. (Hiểu)
+      Giải thích: Sai: Tại t = 0,2 s = T/2, vật ở biên dương (x = +5 cm) và vận tốc bằng 0.
+   d) [SAI] Độ lớn gia tốc của vật tại thời điểm t = 0,1 s là 125π² cm/s². (Vận dụng)
+      Giải thích: Sai: Tại t = 0,1 s = T/4, vật đang đi qua VTCB (x = 0) nên |a| = ω²|x| = 0 (còn 125π² cm/s² là gia tốc cực đại ở hai biên).
+   => Tóm tắt: Đ-Đ-S-S
+
+Câu 64. [CĐ1: Đồ thị DĐĐH] Một vật dao động điều hòa có đồ thị li độ – thời gian (x – t) đạt giá trị cực đại x = +4 cm lần đầu tiên ở thời điểm t = 0,2 s và lần thứ hai ở thời điểm t = 1,0 s.
+   a) [SAI] Chu kì dao động của vật bằng 1,0 s. (Biết)
+      Giải thích: Sai: Khoảng thời gian giữa hai lần liên tiếp đạt cực đại là T = 1,0 − 0,2 = 0,8 s.
+   b) [SAI] Biên độ dao động của vật bằng 8 cm. (Biết)
+      Giải thích: Sai: Li độ cực đại là +4 cm nên biên độ A = 4 cm (không phải 8 cm).
+   c) [ĐÚNG] Phương trình dao động của vật là x = 4cos(2,5πt − π/2) (cm). (Hiểu)
+      Giải thích: Đúng: ω = 2π/0,8 = 2,5π rad/s. Tại t = 0 vật qua VTCB theo chiều dương nên φ = −π/2 rad ⇒ x = 4cos(2,5πt − π/2) (cm).
+   d) [ĐÚNG] Vận tốc của vật tại thời điểm t = 0,4 s là v = −10π cm/s. (Vận dụng)
+      Giải thích: Đúng: v(t) = −10π·sin(2,5πt − π/2) = 10π·cos(2,5πt). Tại t = 0,4 s: v = 10π·cos(π) = −10π cm/s.
+   => Tóm tắt: S-S-Đ-Đ
+
+Câu 65. [CĐ1: Đồ thị DĐĐH] Đồ thị li độ – thời gian (x – t) của một con lắc lò xo cho biết tại t = 0, li độ của vật là x = +5 cm. Đến thời điểm t = 0,25 s, vật đi qua vị trí có li độ x = 0 lần thứ nhất và đến t = 0,5 s vật ở vị trí x = −5 cm.
+   a) [ĐÚNG] Biên độ dao động của con lắc là A = 5 cm và chu kì T = 1,0 s. (Biết)
+      Giải thích: Đúng: A = 5 cm. Từ biên dương về biên âm mất T/2 = 0,5 s ⇒ T = 1,0 s.
+   b) [SAI] Tại thời điểm t = 0,5 s, vật đang có vận tốc cực đại. (Biết)
+      Giải thích: Sai: Tại t = 0,5 s vật đang ở biên âm (x = −5 cm) nên vận tốc v = 0.
+   c) [SAI] Tốc độ cực đại của vật là vmax = 5π cm/s. (Hiểu)
+      Giải thích: Sai: ω = 2π/T = 2π rad/s ⇒ v_max = ωA = 2π·5 = 10π cm/s.
+   d) [ĐÚNG] Tại thời điểm t = 1/3 s, gia tốc của vật là a = +10π² cm/s². (Vận dụng)
+      Giải thích: Đúng: x(t) = 5cos(2πt) ⇒ a(t) = −ω²x = −20π²·cos(2πt). Tại t = 1/3 s: cos(2π/3) = −½ ⇒ a = +10π² cm/s².
+   => Tóm tắt: Đ-S-S-Đ
+
+Câu 66. [CĐ7: Sóng dừng] Trong thí nghiệm tạo sóng dừng trên sợi dây đàn hồi PQ dài L = 1,2 m, hai đầu P, Q cố định. Khi bộ rung hoạt động ở tần số f = 20 Hz, quan sát hình ảnh trên dây thấy có 3 bụng sóng và 4 nút sóng (kể cả hai đầu P, Q).
+   a) [SAI] Trên sợi dây lúc này có 4 bụng sóng và 3 nút sóng. (Biết)
+      Giải thích: Sai: Đề bài và hình vẽ cho thấy rõ có 3 bụng sóng và 4 nút sóng.
+   b) [ĐÚNG] Sóng dừng trên dây hình thành do sự giao thoa giữa sóng tới và sóng phản xạ truyền ngược chiều nhau trên dây. (Biết)
+      Giải thích: Đúng: Đây là bản chất hình thành sóng dừng.
+   c) [ĐÚNG] Bước sóng của sóng truyền trên dây là λ = 0,8 m. (Hiểu)
+      Giải thích: Đúng: Hai đầu cố định có 3 bó ⇒ L = 3·(λ/2) = 1,2 m ⇒ λ = 0,8 m.
+   d) [SAI] Tốc độ truyền sóng trên dây là v = 24 m/s. (Vận dụng)
+      Giải thích: Sai: v = λ·f = 0,8 × 20 = 16 m/s (không phải 24 m/s).
+   => Tóm tắt: S-Đ-Đ-S
+
+Câu 67. [CĐ7: Sóng dừng] Một sợi dây đàn hồi AB dài L = 90 cm có hai đầu cố định. Khi kích thích cho dây dao động với tần số f = 50 Hz, trên dây hình thành sóng dừng ổn định gồm 3 bó sóng giống nhau.
+   a) [ĐÚNG] Trên dây có tất cả 4 nút sóng (tính cả hai đầu A và B). (Biết)
+      Giải thích: Đúng: Số nút = số bó + 1 = 3 + 1 = 4 nút sóng.
+   b) [SAI] Khoảng cách giữa hai nút sóng liên tiếp bằng một bước sóng λ. (Biết)
+      Giải thích: Sai: Hai nút sóng liên tiếp cách nhau nửa bước sóng (λ/2).
+   c) [ĐÚNG] Bước sóng của sóng trên dây bằng λ = 60 cm. (Hiểu)
+      Giải thích: Đúng: L = 3·(λ/2) = 90 cm ⇒ λ = 60 cm.
+   d) [SAI] Giữ nguyên tốc độ truyền sóng trên dây, muốn trên dây xuất hiện 5 bó sóng thì phải giảm tần số xuống 30 Hz. (Vận dụng)
+      Giải thích: Sai: f tỉ lệ thuận với số bó k ⇒ f' = (5/3)·50 ≈ 83,3 Hz (phải tăng tần số, không phải giảm xuống 30 Hz).
+   => Tóm tắt: Đ-S-Đ-S
+
+Câu 68. [CĐ7: Sóng dừng] Một dây đàn hồi dài L = 1,0 m có hai đầu cố định. Hình vẽ sóng dừng trên dây cho thấy giữa hai đầu dây có 4 bụng sóng dao động với biên độ cực đại khi tần số nguồn rung là f = 40 Hz.
+   a) [SAI] Các điểm luôn đứng yên trên dây được gọi là bụng sóng. (Biết)
+      Giải thích: Sai: Điểm luôn đứng yên gọi là nút sóng (điểm dao động biên độ cực đại mới là bụng sóng).
+   b) [ĐÚNG] Tổng số nút sóng trên dây (kể cả hai đầu dây) là 5 nút sóng. (Biết)
+      Giải thích: Đúng: 4 bụng sóng ⇒ số nút = 4 + 1 = 5 nút sóng.
+   c) [SAI] Khoảng cách giữa hai bụng sóng liên tiếp trên dây là 50 cm. (Hiểu)
+      Giải thích: Sai: L = 4·(λ/2) = 2λ = 1,0 m ⇒ λ = 0,5 m = 50 cm. Khoảng cách giữa 2 bụng liên tiếp là λ/2 = 25 cm.
+   d) [ĐÚNG] Tốc độ truyền sóng trên dây bằng v = 20 m/s. (Vận dụng)
+      Giải thích: Đúng: v = λ·f = 0,5 × 40 = 20 m/s.
+   => Tóm tắt: S-Đ-S-Đ
+
+Câu 69. [CĐ7: Sóng dừng] Quan sát hình ảnh sóng dừng trên một sợi dây dài L = 1,5 m có hai đầu cố định, người ta đếm được 6 nút sóng (kể cả hai đầu dây) khi máy phát tần số chỉ f = 50 Hz.
+   a) [ĐÚNG] Trên dây có 5 bụng sóng (bó sóng). (Biết)
+      Giải thích: Đúng: Có 6 nút sóng (kể cả hai đầu cố định) ⇒ số bó/bụng sóng là 6 − 1 = 5.
+   b) [ĐÚNG] Hai nút sóng liên tiếp cách nhau một khoảng bằng λ/2, xen giữa chúng là một bụng sóng. (Biết)
+      Giải thích: Đúng: Đặc điểm cấu tạo của mỗi bó sóng dừng.
+   c) [SAI] Bước sóng của sóng trên dây bằng λ = 0,3 m. (Hiểu)
+      Giải thích: Sai: L = 5·(λ/2) = 1,5 m ⇒ λ = 0,6 m (không phải 0,3 m).
+   d) [SAI] Nếu tăng tần số lên f' = 60 Hz (tốc độ truyền sóng không đổi) thì trên dây có 7 bụng sóng. (Vận dụng)
+      Giải thích: Sai: k'/k = f'/f ⇒ k' = 5 × (60/50) = 6 bụng sóng (không phải 7 bụng).
+   => Tóm tắt: Đ-Đ-S-S
+
+Câu 70. [CĐ7: Sóng dừng] Trong thí nghiệm sóng dừng trên một sợi dây đàn hồi MN dài L = 0,8 m có hai đầu cố định, máy rung hoạt động ở tần số f = 25 Hz. Hình ảnh quan sát được cho thấy có 2 bụng sóng và 3 nút sóng (kể cả M, N).
+   a) [SAI] Sóng dừng là sự tổng hợp của một sóng chạy và một sóng đứng yên không lan truyền. (Biết)
+      Giải thích: Sai: Sóng dừng là kết quả giao thoa giữa sóng tới và sóng phản xạ cùng tần số truyền ngược chiều nhau.
+   b) [SAI] Khoảng cách từ một nút sóng đến một bụng sóng liền kề bằng λ/2. (Biết)
+      Giải thích: Sai: Khoảng cách từ 1 nút đến 1 bụng liền kề bằng λ/4 (còn λ/2 là khoảng cách 2 nút hoặc 2 bụng liên tiếp).
+   c) [ĐÚNG] Bước sóng của sóng trên dây là λ = 0,8 m. (Hiểu)
+      Giải thích: Đúng: 2 bó sóng ⇒ L = 2·(λ/2) = λ = 0,8 m.
+   d) [ĐÚNG] Tốc độ truyền sóng trên dây là v = 20 m/s và để trên dây chỉ còn 1 bụng sóng thì cần giảm tần số xuống 12,5 Hz. (Vận dụng)
+      Giải thích: Đúng: v = λ·f = 0,8 × 25 = 20 m/s. Khi k' = 1: f' = f/2 = 12,5 Hz.
+   => Tóm tắt: S-S-Đ-Đ
+
+PHẦN III. TRẮC NGHIỆM TRẢ LỜI NGẮN (20 câu)
+----------------------------------------------------------------------
+Câu 71. [CĐ2: Năng lượng dao động] Một con lắc lò xo gồm lò xo có độ cứng k = 100 N/m và vật nhỏ dao động điều hòa với biên độ A = 4 cm. Cơ năng dao động của con lắc bằng bao nhiêu Jun (J)?
+   => Đáp số: 0,08
+      - Đáp số: 0,08 J. Đổi A = 4 cm = 0,04 m. Cơ năng: W = ½kA² = ½ × 100 × (0,04)² = 0,08 J.
+
+Câu 72. [CĐ2: Năng lượng dao động] Một con lắc lò xo có độ cứng k = 50 N/m dao động điều hòa. Đồ thị động năng và thế năng theo li độ cho thấy hai đường đồ thị cắt nhau tại vị trí có li độ x = ±2 cm. Cơ năng của con lắc bằng bao nhiêu Jun (J)?
+   => Đáp số: 0,02
+      - Đáp số: 0,02 J. Tại x = ±2 cm = ±0,02 m, hai đường cắt nhau nên W_đ = W_t ⇒ W = 2W_t = 2·(½kx²) = kx² = 50 × (0,02)² = 0,02 J.
+
+Câu 73. [CĐ2: Năng lượng dao động] Một vật có khối lượng m = 200 g dao động điều hòa với tần số góc ω = 10 rad/s và biên độ A = 5 cm. Động năng cực đại của vật bằng bao nhiêu Jun (J)?
+   => Đáp số: 0,025
+      - Đáp số: 0,025 J. Đổi m = 0,2 kg, A = 0,05 m. Động năng cực đại: W_đmax = ½mω²A² = ½ × 0,2 × 10² × (0,05)² = 0,025 J.
+
+Câu 74. [CĐ2: Năng lượng dao động] Một con lắc lò xo có cơ năng W = 0,12 J. Tại thời điểm vật có li độ x mà thế năng bằng 1/3 cơ năng, động năng của con lắc lúc này bằng bao nhiêu Jun (J)?
+   => Đáp số: 0,08
+      - Đáp số: 0,08 J. W_t = (1/3)W = 0,04 J ⇒ W_đ = W − W_t = 0,12 − 0,04 = 0,08 J.
+
+Câu 75. [CĐ2: Năng lượng dao động] Một con lắc lò xo có độ cứng k = 80 N/m dao động điều hòa với biên độ A = 10 cm. Khi vật ở li độ x = 5 cm, thế năng của con lắc bằng bao nhiêu Jun (J)?
+   => Đáp số: 0,1
+      - Đáp số: 0,1 J. Đổi x = 5 cm = 0,05 m. Thế năng: W_t = ½kx² = ½ × 80 × (0,05)² = 0,1 J.
+
+Câu 76. [CĐ4: Thực hành dao động kí] Trong bài thực hành đo tần số sóng âm, màn hình dao động kí hiển thị đồ thị (u – t) của một sóng âm. Biết mỗi cạnh ô vuông theo phương ngang ứng với 0,5 ms và một chu kì sóng hoàn chỉnh chiếm đúng 6 ô vuông ngang. Chu kì T của sóng âm bằng bao nhiêu ms?
+   => Đáp số: 3
+      - Đáp số: 3 ms. T = 6 × 0,5 = 3 ms.
+
+Câu 77. [CĐ4: Thực hành dao động kí] Quan sát màn hình dao động kí hiển thị sóng âm có tỉ lệ thời gian trên mỗi ô ngang là 2 ms/ô. Nếu độ dài của một chu kì sóng trên màn hình chiếm đúng 4,5 ô ngang thì chu kì T của sóng âm bằng bao nhiêu ms?
+   => Đáp số: 9
+      - Đáp số: 9 ms. T = 4,5 × 2 = 9 ms.
+
+Câu 78. [CĐ4: Thực hành dao động kí] Trên màn hình dao động kí, một chu kì sóng âm chiếm đúng 5 ô ngang, biết mỗi ô ngang tương ứng với 1 ms. Chu kì T của sóng âm bằng bao nhiêu ms?
+   => Đáp số: 5
+      - Đáp số: 5 ms. T = 5 × 1 = 5 ms.
+
+Câu 79. [CĐ4: Thực hành dao động kí] Trong thí nghiệm đo tần số âm thoa bằng dao động kí, khoảng cách ngang ứng với 2 chu kì liên tiếp của sóng âm chiếm 8 ô vuông, mỗi ô ngang ứng với 0,5 ms. Chu kì T của sóng âm bằng bao nhiêu ms?
+   => Đáp số: 2
+      - Đáp số: 2 ms. 2T = 8 × 0,5 = 4 ms ⇒ T = 2 ms (tương ứng 4 ô trên đồ thị).
+
+Câu 80. [CĐ4: Thực hành dao động kí] Màn hình dao động kí có thang đo thời gian 0,25 ms/ô. Một chu kì của sóng âm hiển thị trọn vẹn trong 8 ô ngang. Chu kì T của sóng âm bằng bao nhiêu ms?
+   => Đáp số: 2
+      - Đáp số: 2 ms. T = 8 × 0,25 = 2 ms.
+
+Câu 81. [CĐ5: Sóng điện từ] Một đài phát thanh phát sóng vô tuyến trong chân không với tần số f = 10 MHz (với 1 MHz = 10⁶ Hz). Biết tốc độ ánh sáng trong chân không c = 3·10⁸ m/s. Bước sóng của sóng vô tuyến này bằng bao nhiêu mét (m)?
+   => Đáp số: 30
+      - Đáp số: 30 m. λ = c/f = (3·10⁸)/(10·10⁶) = 30 m.
+
+Câu 82. [CĐ5: Sóng điện từ] Một sóng vi ba dùng trong thông tin vệ tinh truyền trong chân không với tần số f = 15 GHz (với 1 GHz = 10⁹ Hz). Biết c = 3·10⁸ m/s. Bước sóng của sóng vi ba này bằng bao nhiêu cm?
+   => Đáp số: 2
+      - Đáp số: 2 cm. λ = c/f = (3·10⁸)/(15·10⁹) = 0,02 m = 2 cm.
+
+Câu 83. [CĐ5: Sóng điện từ] Một đài phát sóng phát ra sóng vô tuyến có bước sóng λ = 300 m trong chân không. Biết c = 3·10⁸ m/s. Tần số của sóng này bằng bao nhiêu MHz?
+   => Đáp số: 1
+      - Đáp số: 1 MHz. f = c/λ = (3·10⁸)/300 = 10⁶ Hz = 1 MHz.
+
+Câu 84. [CĐ5: Sóng điện từ] Ánh sáng nhìn thấy màu vàng truyền trong chân không có bước sóng λ = 0,6 μm (với 1 μm = 10⁻⁶ m). Biết c = 3·10⁸ m/s. Tần số của bức xạ này có dạng a·10¹⁴ Hz. Giá trị của a bằng bao nhiêu?
+   => Đáp số: 5
+      - Đáp số: 5. f = c/λ = (3·10⁸)/(0,6·10⁻⁶) = 5·10¹⁴ Hz ⇒ a = 5.
+
+Câu 85. [CĐ5: Sóng điện từ] Một bức xạ tia X truyền trong chân không có tần số f = 1,5·10¹⁸ Hz. Biết c = 3·10⁸ m/s. Bước sóng của tia X này bằng bao nhiêu nm (với 1 nm = 10⁻⁹ m)?
+   => Đáp số: 0,2
+      - Đáp số: 0,2 nm. λ = c/f = (3·10⁸)/(1,5·10¹⁸) = 2·10⁻¹⁰ m = 0,2 nm.
+
+Câu 86. [CĐ7: Sóng dừng & Đo tốc độ âm] Trong bài thực hành đo tốc độ truyền âm trong không khí bằng ống cộng hưởng sóng dừng, học sinh sử dụng nguồn âm tần số f = 500 Hz. Kết quả đo trung bình chiều dài cột khí tại hai vị trí liên tiếp nghe âm to nhất lần lượt là l̄1 = 17,0 cm và l̄2 = 51,0 cm. Tốc độ truyền âm thu được bằng bao nhiêu m/s?
+   => Đáp số: 340
+      - Đáp số: 340 m/s. λ/2 = l̄₂ − l̄₁ = 51,0 − 17,0 = 34,0 cm ⇒ λ = 68,0 cm = 0,68 m. Tốc độ truyền âm: v = λ·f = 0,68 × 500 = 340 m/s.
+
+Câu 87. [CĐ7: Sóng dừng & Đo tốc độ âm] Thực hành đo tốc độ truyền âm bằng ống cộng hưởng với âm thoa có tần số f = 440 Hz. Học sinh đo được hai vị trí cộng hưởng liên tiếp ứng với chiều dài cột khí trung bình là l̄1 = 19,0 cm và l̄2 = 58,0 cm. Tốc độ truyền âm trong thí nghiệm này bằng bao nhiêu m/s (làm tròn đến hàng đơn vị)?
+   => Đáp số: 343
+      - Đáp số: 343 m/s. λ/2 = 58,0 − 19,0 = 39,0 cm ⇒ λ = 0,78 m ⇒ v = 0,78 × 440 = 343,2 m/s ≈ 343 m/s.
+
+Câu 88. [CĐ7: Sóng dừng & Đo tốc độ âm] Trong thí nghiệm đo tốc độ truyền âm trong không khí (Bài 15), nguồn phát âm đặt ở tần số f = 680 Hz. Qua 3 lần đo chiều dài cột khí khi âm to nhất lần thứ nhất thu được các giá trị l1: 12,4 cm; 12,5 cm; 12,6 cm; và lần thứ hai thu được l2: 37,4 cm; 37,5 cm; 37,6 cm. Tốc độ truyền âm tính từ giá trị trung bình bằng bao nhiêu m/s?
+   => Đáp số: 340
+      - Đáp số: 340 m/s. l̄₁ = (12,4+12,5+12,6)/3 = 12,5 cm; l̄₂ = (37,4+37,5+37,6)/3 = 37,5 cm. λ/2 = 37,5 − 12,5 = 25 cm ⇒ λ = 0,5 m ⇒ v = 0,5 × 680 = 340 m/s.
+
+Câu 89. [CĐ7: Sóng dừng & Đo tốc độ âm] Một ống khí một đầu kín, một đầu hở dùng để đo tốc độ truyền âm với nguồn phát có tần số f = 850 Hz. Khoảng cách dịch chuyển pit-tông giữa vị trí nghe âm to nhất lần thứ nhất và lần thứ ba là 40 cm. Tốc độ truyền âm trong không khí bằng bao nhiêu m/s?
+   => Đáp số: 340
+      - Đáp số: 340 m/s. l₃ − l₁ = 2·(λ/2) = λ = 40 cm = 0,4 m ⇒ v = λ·f = 0,4 × 850 = 340 m/s.
+
+Câu 90. [CĐ7: Sóng dừng & Đo tốc độ âm] Một sợi dây đàn hồi dài L = 1,2 m có hai đầu cố định. Khi rung với tần số f = 40 Hz thì trên dây tạo thành sóng dừng với 4 bó sóng. Tốc độ truyền sóng trên dây bằng bao nhiêu m/s?
+   => Đáp số: 24
+      - Đáp số: 24 m/s. L = 4·(λ/2) = 2λ = 1,2 m ⇒ λ = 0,6 m ⇒ v = λ·f = 0,6 × 40 = 24 m/s.
