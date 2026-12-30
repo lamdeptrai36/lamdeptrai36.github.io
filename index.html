@@ -7560,6 +7560,23 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           if (safe.includes(` ${bad} `)) return true;
         }
 
+        // Chặn viết liền không dấu để lách bộ lọc (vd: "lamcuteo", "xautrai", "lamngu", "chimbe"...)
+        const joined = safe.replace(/\s+/g, '');
+        const joinedInsults = [
+          'cuteo', 'cube', 'cunho', 'cungang', 'chimbe', 'chimteo', 'chimnho',
+          'xautrai', 'xauxi', 'xauqua', 'xauvl', 'xauvc', 'xauvai', 'xautinh',
+          'lamxau', 'lamngu', 'lamdot', 'lamngoc', 'lamga', 'lambeo', 'lamlun',
+          'lamhoi', 'lamthoi', 'lamrac', 'lamphe', 'lamcui', 'lamcho', 'lamheo',
+          'lamdien', 'lamkhung', 'lamxao', 'lamche', 'lamgay', 'lammom', 'lamngao',
+          'thangngu', 'thangcho', 'condien', 'concho', 'conlon', 'conheo',
+          'khongdep', 'kodep', 'kdep', 'hongdep', 'hokdep', 'hemdep',
+          'khonggioi', 'kogioi', 'kgioi', 'khongkhen', 'kokhen', 'kkhen',
+          'khenchoco', 'tuluyen', 'aotuong', 'bocphet', 'duoccaimom'
+        ];
+        for (const jbad of joinedInsults) {
+          if (joined.includes(jbad)) return true;
+        }
+
         const praiseWord = '(?:dep|xinh|gioi|thong minh|dinh|pro|vip|xin|tuyet|ngau|cute|de thuong|tot|hay|so 1|nhat|hoan hao|soai ca|nam than|thien tai|chat|xuat sac|dang yeu|uy tin|sieu|tai|ga lang|tinh te)';
         // 1. Phủ định TRƯỚC từ khen (vd: "không đẹp trai", "chẳng giỏi", "đâu có đẹp", "hổng đẹp", "làm gì đẹp", "chưa chắc giỏi")
         const negBefore = new RegExp(`\\b(?:khong|ko|k|k0|0|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao|het|mat|bot|hong|hok|hem|nghi|mien)\\s+(?:co\\s+|he\\s+|duoc\\s+|phai\\s+|thay\\s+|gi\\s+|chac\\s+)?${praiseWord}\\b`);
