@@ -7236,11 +7236,14 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       }
 
       // ==================== FULL-SCREEN IDENTITY VERIFICATION OVERLAY (3 SPRING SLIDERS + LIVE NOTIFY + OWNER VIP) ====================
-      const OWNER_VIP_KEY = 'quizlab_owner_vip_lam36_v1';
+      const OWNER_VIP_KEY = 'quizlab_owner_vip_lam36_v2';
       const VERIFY_SESSION_KEY = 'quizlab_lam_verified_session_v1';
-      const OWNER_SECRET_CODE = 'lam36';
+      const OWNER_SECRET_CODE = 'lamvip36';
       const LAM_NTFY_TOPIC = 'quizlab-lam36-thongbao-2026';
       const LAM_EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/nguyenvanlamk101@gmail.com';
+
+      // Purge old v1 VIP key so any friend who previously got "v3.1 👑" is immediately reset!
+      try { localStorage.removeItem('quizlab_owner_vip_lam36_v1'); } catch (_) {}
 
       function isOwnerVip() {
         try { return localStorage.getItem(OWNER_VIP_KEY) === '1'; } catch (_) { return false; }
@@ -7248,8 +7251,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       function updateOwnerBadgeUI() {
         const b = document.getElementById('versionBadge');
         if (!b) return;
-        b.textContent = isOwnerVip() ? 'v3.1 👑' : 'v3.1';
-        b.title = isOwnerVip() ? 'Chế độ Chủ Web (Lâm VIP) đang bật — bấm 5 lần để bật/tắt xem thử màn hình khóa' : 'QuizLab GDPT 2018 v3.1';
+        b.textContent = 'v3.1';
+        b.title = 'QuizLab GDPT 2018 v3.1';
       }
       function setOwnerVip(enabled, silent = false) {
         try {
@@ -7263,14 +7266,14 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         if (!silent) {
           showToast(
             enabled
-              ? '👑 Chào đại ca Lâm! Đã bật chế độ Chủ Web (miễn màn hình xác minh vĩnh viễn trên máy này).'
-              : '🔒 Đã tắt chế độ Chủ Web — hiện lại màn hình xác minh như bạn bè.',
+              ? 'Chào đại ca Lâm! Đã bật chế độ Chủ Web trên máy này.'
+              : 'Đã tắt chế độ Chủ Web (đang xem như bạn bè).',
             enabled ? 'success' : 'info'
           );
         }
       }
 
-      // Auto-activate Owner VIP via secret URL: ?boss=lam36 or ?owner=lam36
+      // Auto-activate Owner VIP via secret URL: ?boss=lamvip36
       try {
         const params = new URLSearchParams(window.location.search);
         const bossParam = (params.get('boss') || params.get('owner') || '').trim().toLowerCase();
@@ -7360,25 +7363,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         if (typeof cb === 'function') cb();
       }
 
-      // Secret 3-tap on lock screen badge ("BƯỚC XÁC THỰC BẮT BUỘC") to activate Owner VIP immediately!
-      let lockBadgeTaps = 0;
-      let lockBadgeTimer = null;
-      const lockBadgeEl = document.getElementById('lamVerifyBadgeSecret');
-      if (lockBadgeEl) {
-        lockBadgeEl.addEventListener('click', () => {
-          lockBadgeTaps++;
-          clearTimeout(lockBadgeTimer);
-          if (lockBadgeTaps >= 3) {
-            lockBadgeTaps = 0;
-            setOwnerVip(true, false);
-            closeVerifyOverlay();
-          } else {
-            lockBadgeTimer = setTimeout(() => { lockBadgeTaps = 0; }, 1800);
-          }
-        });
-      }
-
-      // Secret 5-tap on version badge to toggle Owner VIP ON/OFF
+      // Secret 5-tap on version badge (requires password when enabling so friends can never accidentally activate VIP)
       let badgeTapCount = 0;
       let badgeTapTimer = null;
       const versionBadgeEl = document.getElementById('versionBadge');
@@ -7388,10 +7373,15 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           clearTimeout(badgeTapTimer);
           if (badgeTapCount >= 5) {
             badgeTapCount = 0;
-            const nextVip = !isOwnerVip();
-            setOwnerVip(nextVip, false);
-            if (!nextVip) openVerifyOverlay();
-            else closeVerifyOverlay();
+            if (isOwnerVip()) {
+              setOwnerVip(false, false);
+            } else {
+              const code = (window.prompt('Nhập mã Chủ Web:') || '').trim().toLowerCase();
+              if (code === OWNER_SECRET_CODE) {
+                setOwnerVip(true, false);
+                closeVerifyOverlay();
+              }
+            }
           } else {
             badgeTapTimer = setTimeout(() => { badgeTapCount = 0; }, 2200);
           }
