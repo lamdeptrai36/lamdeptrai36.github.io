@@ -379,6 +379,14 @@
     .library-grid::-webkit-scrollbar { width: 6px; }
     .library-grid::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
     html.dark .library-grid::-webkit-scrollbar-thumb { background: #334155; }
+    @keyframes gateShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+    }
+    .gate-shake { animation: gateShake 0.36s ease-in-out; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col pb-20 sm:pb-6">
@@ -393,7 +401,7 @@
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
             <h1 class="text-sm sm:text-base font-extrabold text-slate-900 truncate leading-tight tracking-tight">QuizLab GDPT 2018</h1>
-            <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">v3.1</span>
+            <span id="versionBadge" class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0 cursor-pointer select-none">v3.1</span>
           </div>
           <p class="text-[11px] text-slate-500 truncate hidden sm:block">Kho đề • Đề cương CK1 lớp 11 (9 môn) • Tự học • AI</p>
         </div>
@@ -1072,6 +1080,41 @@
         <button id="btnCancelSubmit" type="button" class="px-4 py-2 rounded-xl border border-slate-200 text-slate-700 text-sm font-semibold hover:bg-slate-50">Kiểm tra lại</button>
         <button id="btnConfirmSubmitNow" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-bold hover:bg-indigo-700">Nộp bài ngay</button>
       </div>
+    </div>
+  </div>
+
+  <!-- Modal: Compliment Gate for Friends (Cổng kiểm duyệt của Lâm) -->
+  <div id="modalComplimentGate" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-xs flex items-center justify-center p-4">
+    <div id="complimentGateCard" class="bg-white w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border border-indigo-200/80 animate-fade">
+      <div class="bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-rose-500 p-5 text-white relative">
+        <button id="btnCloseComplimentGate" type="button" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-extrabold mb-2">
+          <span>👑</span>
+          <span>CỔNG KIỂM DUYỆT CHỦ WEB</span>
+        </div>
+        <h3 class="text-lg font-extrabold leading-snug">Muốn làm đề? Khen Lâm trước đã nha! 😎</h3>
+        <p id="complimentGateTargetTitle" class="text-xs text-white/90 mt-1 truncate">Đề thi đang chờ mở khóa...</p>
+      </div>
+      <form id="complimentGateForm" class="p-5 space-y-3.5">
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          Gõ <strong>1 câu khen thật lòng</strong> dành cho <strong>Lâm</strong> để mở khóa phòng thi. Cố tình <strong>chê hoặc cà khịa</strong> là khóa cổng không cho làm bài luôn đó nha! 😤
+        </p>
+        <div>
+          <input id="complimentGateInput" type="text" autocomplete="off"
+            placeholder="Ví dụ: Lâm đẹp trai số 1, học giỏi đỉnh nóc..."
+            class="w-full px-3.5 py-2.5 rounded-2xl border-2 border-slate-200 focus:border-indigo-500 focus:outline-none text-sm bg-slate-50 text-slate-900 transition" />
+        </div>
+        <div id="complimentGateFeedback" class="hidden rounded-2xl px-3.5 py-2.5 text-xs font-bold leading-relaxed bg-rose-50 border border-rose-200 text-rose-700"></div>
+        <div class="flex items-center justify-end gap-2 pt-1">
+          <button id="btnCancelComplimentGate" type="button" class="px-4 py-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-xs sm:text-sm font-bold transition">Để sau</button>
+          <button type="submit" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-fuchsia-600 hover:opacity-95 text-white text-xs sm:text-sm font-extrabold shadow-md transition flex items-center gap-1.5">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>Gửi lời khen &amp; Mở đề</span>
+          </button>
+        </div>
+      </form>
     </div>
   </div>
 
@@ -6148,14 +6191,22 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
     function loadExamData(title, subject, durationMin, baseQuestions, opts = null) {
       if (!baseQuestions || baseQuestions.length === 0) {
         showToast('Không tìm thấy đủ dữ liệu để tạo câu hỏi. Hãy dán thêm nội dung nhé!', 'error');
-        return;
+        return false;
+      }
+
+      const examName = title || 'Bài kiểm tra GDPT 2018';
+      if (!(opts && opts._bypassGate) && typeof window._quizlabRequireComplimentGate === 'function') {
+        const allowedNow = window._quizlabRequireComplimentGate(examName, () => {
+          loadExamData(title, subject, durationMin, baseQuestions, { ...(opts || {}), _bypassGate: true });
+        });
+        if (!allowedNow) return false;
       }
 
       const normalized = normalizeImportedQuestions(baseQuestions);
       const audit = auditExamQuestions(normalized);
       state.lastAudit = audit;
 
-      state.examTitle = title || 'Bài kiểm tra GDPT 2018';
+      state.examTitle = examName;
       state.subject = subject || 'Tổng hợp';
       state.durationMinutes = parseInt(durationMin, 10) || 0;
       state.rawQuestionsBase = normalized;
@@ -6172,6 +6223,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       if (typeof window._quizlabOnExamLoaded === 'function') {
         window._quizlabOnExamLoaded();
       }
+      return true;
     }
 
     function resetAndShuffleAttempt(showShuffleToast = true) {
@@ -7083,10 +7135,237 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         });
       }
 
+      // ==================== COMPLIMENT GATE FOR FRIENDS & OWNER VIP BYPASS ====================
+      const OWNER_VIP_KEY = 'quizlab_owner_vip_lam36_v1';
+      const OWNER_SECRET_CODE = 'lam36';
+      const unlockedExamTitles = new Set();
+      let pendingGateCallback = null;
+      let pendingGateExamName = '';
+
+      function isOwnerVip() {
+        try { return localStorage.getItem(OWNER_VIP_KEY) === '1'; } catch (_) { return false; }
+      }
+      function updateOwnerBadgeUI() {
+        const b = document.getElementById('versionBadge');
+        if (!b) return;
+        b.textContent = isOwnerVip() ? 'v3.1 👑' : 'v3.1';
+        b.title = isOwnerVip() ? 'Chế độ Chủ Web (Lâm VIP) đang bật — bấm 5 lần để tắt/bật thử cổng bạn bè' : 'QuizLab GDPT 2018 v3.1';
+      }
+      function setOwnerVip(enabled, silent = false) {
+        try {
+          if (enabled) localStorage.setItem(OWNER_VIP_KEY, '1');
+          else localStorage.removeItem(OWNER_VIP_KEY);
+        } catch (_) {}
+        updateOwnerBadgeUI();
+        if (!silent) {
+          showToast(
+            enabled
+              ? '👑 Chào đại ca Lâm! Đã bật chế độ Chủ Web (miễn cổng khen vĩnh viễn trên máy này).'
+              : '🔒 Đã tắt chế độ Chủ Web (đang xem thử như bạn bè).',
+            enabled ? 'success' : 'info'
+          );
+        }
+      }
+
+      // Auto-activate Owner VIP via secret URL: ?boss=lam36 or ?owner=lam36
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const bossParam = (params.get('boss') || params.get('owner') || '').trim().toLowerCase();
+        if (bossParam === OWNER_SECRET_CODE) {
+          setOwnerVip(true, false);
+          params.delete('boss');
+          params.delete('owner');
+          const cleanUrl = window.location.pathname + (params.toString() ? `?${params.toString()}` : '') + window.location.hash;
+          window.history.replaceState({}, '', cleanUrl);
+        } else if (bossParam === 'off') {
+          setOwnerVip(false, false);
+          params.delete('boss');
+          params.delete('owner');
+          const cleanUrl = window.location.pathname + (params.toString() ? `?${params.toString()}` : '') + window.location.hash;
+          window.history.replaceState({}, '', cleanUrl);
+        }
+      } catch (_) {}
+      updateOwnerBadgeUI();
+
+      // Secret 5-tap on version badge to toggle Owner VIP ON/OFF
+      let badgeTapCount = 0;
+      let badgeTapTimer = null;
+      const versionBadgeEl = document.getElementById('versionBadge');
+      if (versionBadgeEl) {
+        versionBadgeEl.addEventListener('click', () => {
+          badgeTapCount++;
+          clearTimeout(badgeTapTimer);
+          if (badgeTapCount >= 5) {
+            badgeTapCount = 0;
+            setOwnerVip(!isOwnerVip(), false);
+          } else {
+            badgeTapTimer = setTimeout(() => { badgeTapCount = 0; }, 2200);
+          }
+        });
+      }
+
+      const ROAST_REPLIES = [
+        'Ơ kìa dám chê Lâm à?! 😤 Khóa cổng nghỉ làm đề luôn nha bạn hiền — khi nào biết điều khen thật lòng thì mới mở!',
+        'Phát hiện cà khịa / chê bai chủ web! 🚫 Cổng phòng thi đã khóa chặt — khen lại cho tử tế đi nào!',
+        'Chê là không có đề mà ôn đâu nha! 😏 Gõ lời khen có tâm hơn thì Lâm mới mở khóa cho vào làm bài!',
+        'Cảnh báo: Hệ thống phát hiện thái độ bất kính với đại ca Lâm! 🚨 Khen lại ngay nếu muốn làm đề!'
+      ];
+
+      function evaluateComplimentForLam(rawText) {
+        const trimmed = String(rawText || '').trim();
+        if (trimmed.toLowerCase() === OWNER_SECRET_CODE) {
+          return { ok: true, isOwner: true };
+        }
+        if (trimmed.length < 6 || /(.)\1{4,}/.test(trimmed)) {
+          return {
+            ok: false,
+            msg: 'Khen gì ngắn ngủn hoặc gõ bừa vậy bạn ơi? 😅 Gõ 1 câu khen có tâm xíu (vd: "Lâm đẹp trai học giỏi đỉnh nóc") mới mở đề nha!'
+          };
+        }
+
+        // Normalize to accent-free lowercase with padded spaces for clean word-boundary checks
+        const norm = ' ' + normalizeSearchStr(trimmed).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+
+        // Special positive idioms containing "khong" / "che" so we don't false-block them!
+        const sanitizedForNeg = norm
+          .replace(/\bkhong co nhung\b/g, ' 10diem ')
+          .replace(/\bkhong the che\b/g, ' xuat sac ')
+          .replace(/\bkhong che vao dau\b/g, ' xuat sac ')
+          .replace(/\bkhong che duoc\b/g, ' xuat sac ')
+          .replace(/\bkhong ai sanh bang\b/g, ' dinh cao ')
+          .replace(/\bkhong ai bang\b/g, ' so 1 ')
+          .replace(/\bkhong doi thu\b/g, ' so 1 ');
+
+        // 1. Insult / negativity / refusal detector (strict priority!)
+        const insultTerms = [
+          'xau', 'ngu', 'dot', 'ngoc', 'ga mo', 'cut', 'chet', 'ghet', 'chan', 'te hai', 'qua te', 'do ec', 'do te',
+          'kinh tom', 'gom', 'ban thiu', 'hoi ham', 'luoi', 'phe', 'phe vat', 'rac', 'xao cho', 'xao lon', 'xao ke',
+          'mat day', 'khung', 'dien', 'ham hap', 'cui bap', 'beo phi', 'lun tit', 'thoi na', 'con cho', 'con lon',
+          'con heo', 'dm', 'dkm', 'dcm', 'deo', 'vl', 'vcl', 'cc', 'cac', 'buoi', 'me may', 'ba may', 'bo may',
+          'tre trau', 'vo dung', 'nham nhi', 'boc phet', 'tam thuong', 'binh thuong', 'ao tuong', 'bot ao',
+          'khong khen', 'ko khen', 'k khen', 'eo khen', 'deo khen', 'mien khen', 'nghi khen', 'khong thich', 'ko thich', 'k thich',
+          'che', 'toi te', 'kem coi', 'yeu kem', 'xau trai', 'xau xi', 'xau qua', 'xau vc', 'xau vai', 'ngu ngoc', 'hoc dot'
+        ];
+        for (const bad of insultTerms) {
+          if (sanitizedForNeg.includes(` ${bad} `)) {
+            return { ok: false, msg: ROAST_REPLIES[Math.floor(Math.random() * ROAST_REPLIES.length)] };
+          }
+        }
+
+        // 2. Negated compliment detector (e.g. "không đẹp trai", "chẳng giỏi", "ko đỉnh")
+        const negatedPraise = /\b(?:khong|ko|k|chang|cha|eo|deo|dung|dau co|lam gi|chua|nao)\s+(?:co\s+|he\s+|duoc\s+|phai\s+)?(?:dep|xinh|gioi|thong minh|dinh|pro|vip|xin|tuyet|ngau|cute|de thuong|tot|hay|so 1|nhat|hoan hao|soai ca|nam than|thien tai|chat|xuat sac|dang yeu|uy tin|sieu|tai|gioi giang)\b/;
+        if (negatedPraise.test(sanitizedForNeg)) {
+          return { ok: false, msg: ROAST_REPLIES[Math.floor(Math.random() * ROAST_REPLIES.length)] };
+        }
+
+        // 3. Genuine praise keyword check
+        const praiseTerms = [
+          'dep trai', 'dep', 'soai ca', 'nam than', 'cuc pham', 'xinh', 'gioi', 'thong minh', 'thien tai',
+          'dinh', 'dinh noc', 'dinh chop', 'kich tran', 'pro', 'vip', 'xin', 'tuyet', 'tuyet voi', 'so 1',
+          'so mot', 'nhat', 'top 1', 'xuat sac', 'chat', 'ngau', 'cute', 'de thuong', 'dang yeu', 'tot bung',
+          'hien', 'tam ly', 'hao phong', 'sieu', 'ba dao', 'het nuoc cham', '10 diem', 'muoi diem', '10diem',
+          'chuan', 'uy tin', 'hay', 'vua', 'trum', 'idol', 'than tuong', 'hoan hao', 'yeu', 'thuong', 'quy',
+          'men', 'cam on', 'handsome', 'smart', 'genius', 'best', 'goat', 'cool', 'awesome', 'amazing',
+          'perfect', 'king', 'master', 'love', 'nice', 'great', 'no 1', 'number one', 'tri tue', 'tai nang',
+          'ban linh', 'phong do', 'lich lam', 'hao hoa', 'ga lang', 'qua da', 'qua ngon', 'qua tuyet', 'qua dinh',
+          'vip pro', 'dai ca', 'sieu nhan', 'sieu cap', 'qua gioi', 'qua dep', 'ngon lanh'
+        ];
+        const hasPraise = praiseTerms.some(good => sanitizedForNeg.includes(` ${good} `));
+        if (!hasPraise) {
+          return {
+            ok: false,
+            msg: 'Câu này chưa thấy khen Lâm câu nào hết á! 🤨 Khen thật lòng (vd: đẹp trai, học giỏi, đỉnh chóp, uy tín...) thì mới mở khóa đề nha!'
+          };
+        }
+
+        return { ok: true, isOwner: false };
+      }
+
+      const gateModal = document.getElementById('modalComplimentGate');
+      const gateCard = document.getElementById('complimentGateCard');
+      const gateInput = document.getElementById('complimentGateInput');
+      const gateFeedback = document.getElementById('complimentGateFeedback');
+      const gateTitleEl = document.getElementById('complimentGateTargetTitle');
+      const gateForm = document.getElementById('complimentGateForm');
+
+      function closeComplimentGate() {
+        if (gateModal) gateModal.classList.add('hidden');
+        pendingGateCallback = null;
+        pendingGateExamName = '';
+      }
+
+      window._quizlabRequireComplimentGate = function requireComplimentGate(examName, onApproved) {
+        if (isOwnerVip()) return true;
+        const key = String(examName || 'Bài kiểm tra');
+        if (unlockedExamTitles.has(key)) return true;
+
+        pendingGateCallback = onApproved;
+        pendingGateExamName = key;
+        if (gateTitleEl) gateTitleEl.textContent = `Đề sắp mở: ${key}`;
+        if (gateInput) gateInput.value = '';
+        if (gateFeedback) {
+          gateFeedback.textContent = '';
+          gateFeedback.classList.add('hidden');
+        }
+        if (gateModal) gateModal.classList.remove('hidden');
+        if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+        setTimeout(() => { if (gateInput) gateInput.focus(); }, 60);
+        return false;
+      };
+
+      const btnCloseGate = document.getElementById('btnCloseComplimentGate');
+      const btnCancelGate = document.getElementById('btnCancelComplimentGate');
+      if (btnCloseGate) btnCloseGate.addEventListener('click', closeComplimentGate);
+      if (btnCancelGate) btnCancelGate.addEventListener('click', closeComplimentGate);
+      if (gateModal) {
+        gateModal.addEventListener('click', (e) => {
+          if (e.target.id === 'modalComplimentGate') closeComplimentGate();
+        });
+      }
+
+      if (gateForm) {
+        gateForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const res = evaluateComplimentForLam(gateInput ? gateInput.value : '');
+          if (!res.ok) {
+            if (gateFeedback) {
+              gateFeedback.textContent = res.msg;
+              gateFeedback.classList.remove('hidden');
+            }
+            if (gateCard) {
+              gateCard.classList.remove('gate-shake');
+              void gateCard.offsetWidth;
+              gateCard.classList.add('gate-shake');
+            }
+            return;
+          }
+
+          const cb = pendingGateCallback;
+          const approvedKey = pendingGateExamName;
+          closeComplimentGate();
+
+          if (res.isOwner) {
+            setOwnerVip(true, false);
+          } else {
+            if (approvedKey) unlockedExamTitles.add(approvedKey);
+            showToast('💖 Lâm ghi nhận tấm lòng! Đã duyệt lời khen 10/10 — mở khóa đề thi liền!', 'success');
+            if (typeof window.confetti === 'function') {
+              try { window.confetti({ particleCount: 45, spread: 60, origin: { y: 0.6 } }); } catch (_) {}
+            }
+          }
+          if (typeof cb === 'function') cb();
+        });
+      }
+
       // Desktop & Mobile Nav tabs
       const openExamView = () => {
-        switchTab('exam');
-        if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) startTimer();
+        const proceed = () => {
+          switchTab('exam');
+          if (!state.timerRunning && !state.submitted && state.durationMinutes > 0) startTimer();
+        };
+        if (window._quizlabRequireComplimentGate(state.examTitle || 'Bài kiểm tra GDPT 2018', proceed)) {
+          proceed();
+        }
       };
       document.getElementById('tabBtnStudio').addEventListener('click', () => switchTab('studio'));
       document.getElementById('tabBtnExam').addEventListener('click', openExamView);
@@ -7299,13 +7578,14 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           ? Math.max(15, Math.min(90, Math.round(questionsSubset.length * 1.1)))
           : 0;
         const modeTag = isExam ? 'Thi thử' : 'Ôn kỹ';
-        loadExamData(
+        const launched = loadExamData(
           `[${modeTag}] ${subj.subject} — ${subsetLabel}`,
           subj.subject,
           duration,
           questionsSubset,
           { shuffleQuestions: outlineShuffleQuestions, shuffleOptions: outlineShuffleOptions }
         );
+        if (!launched) return;
         const shuffleNotes = [];
         if (outlineShuffleOptions) shuffleNotes.push('đã tráo đáp án A–D');
         if (outlineShuffleQuestions) shuffleNotes.push('đã tráo thứ tự câu');
