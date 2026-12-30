@@ -2,9 +2,15 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M26 14v5M6 14l10-5 10 5-10 5-10-5zm4 2v4c2.5 2.5 9.5 2.5 12 0v-4' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
-  <title>Trình Tạo &amp; Làm Bài Kiểm Tra Chuẩn GDPT 2018</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="QuizLab 11" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <title>QuizLab GDPT 2018 — Ôn thi Lớp 11</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Math&display=swap" rel="stylesheet" />
@@ -424,22 +430,19 @@
 
   <!-- Top App Bar -->
   <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
-    <div class="max-w-7xl mx-auto px-3 sm:px-5 py-2 flex flex-wrap items-center justify-between gap-y-2 gap-x-3">
+    <div class="w-full max-w-[1600px] mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2">
       <div class="flex items-center gap-2 shrink-0">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-sky-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-sky-500 text-white flex items-center justify-center shrink-0 shadow-sm">
           <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
         </div>
-        <div class="shrink-0">
-          <div class="flex items-center gap-1.5">
-            <h1 class="text-sm sm:text-base font-extrabold text-slate-900 whitespace-nowrap leading-tight tracking-tight">QuizLab</h1>
-            <span id="versionBadge" class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0 cursor-pointer select-none">v3.1</span>
-          </div>
-          <p class="text-[10px] text-slate-500 whitespace-nowrap hidden 2xl:block">Kho đề • Đề cương CK1 lớp 11 • AI</p>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <h1 class="text-sm sm:text-base font-extrabold text-slate-900 whitespace-nowrap leading-tight tracking-tight">QuizLab</h1>
+          <span id="versionBadge" class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0 cursor-pointer select-none">v3.1</span>
         </div>
       </div>
 
-      <!-- Right Toolbar: Font Size + Quota + Top + Analytics + Admin + AI + Dark Mode + Desktop Tabs -->
-      <div class="flex items-center flex-wrap gap-1.5 shrink-0">
+      <!-- Right Toolbar: Font Size + Quota + Top + Analytics + PWA + Admin + AI + Dark Mode + Desktop Tabs -->
+      <div class="flex items-center gap-1.5 shrink-0">
         <!-- Font & Formula Size Control -->
         <div class="flex items-center bg-slate-100 rounded-xl p-0.5 border border-slate-200/80" title="Chỉnh cỡ chữ & công thức">
           <button id="btnFontDec" type="button" aria-label="Giảm cỡ chữ" class="px-1.5 py-1 rounded-lg text-xs font-bold text-slate-700 hover:bg-white transition">A−</button>
@@ -456,23 +459,27 @@
 
         <!-- Leaderboard Button (#1) -->
         <button id="btnOpenLeaderboard" type="button" title="Bảng xếp hạng Top điểm toàn trường"
-          class="h-8 px-2 rounded-xl bg-yellow-50 hover:bg-yellow-100 border border-yellow-200/90 text-yellow-800 flex items-center gap-1 text-xs font-extrabold transition shrink-0">
+          class="h-8 w-8 rounded-xl bg-yellow-50 hover:bg-yellow-100 border border-yellow-200/90 text-yellow-800 flex items-center justify-center text-sm font-extrabold transition shrink-0">
           <span>🏆</span>
-          <span class="hidden 2xl:inline">Top</span>
         </button>
 
         <!-- Analytics & Weak-Spot Trainer Button (#8) -->
         <button id="btnOpenAnalytics" type="button" title="Biểu đồ điểm số & Đề ôn riêng câu hay sai"
-          class="h-8 px-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200/90 text-emerald-800 flex items-center gap-1 text-xs font-extrabold transition shrink-0">
+          class="h-8 w-8 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200/90 text-emerald-800 flex items-center justify-center text-sm font-extrabold transition shrink-0">
           <span>📈</span>
-          <span class="hidden 2xl:inline">Điểm yếu</span>
+        </button>
+
+        <!-- Install PWA App Button (#4 PWA — hidden automatically when already running as installed App) -->
+        <button id="btnInstallPwa" type="button" title="Cài QuizLab thành App trên điện thoại / máy tính"
+          class="h-8 w-8 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200/90 text-sky-800 flex items-center justify-center text-sm font-extrabold transition shrink-0">
+          <span>📱</span>
         </button>
 
         <!-- Secret Owner Admin Button (#4 — ONLY visible for VIP lamvip36) -->
         <button id="btnOpenOwnerAdmin" type="button" title="Bảng Admin bí mật của Lâm (Doanh thu & Tạo mã tặng)"
           class="hidden h-8 px-2.5 rounded-xl bg-gradient-to-r from-rose-500 to-orange-500 hover:opacity-95 text-white flex items-center gap-1 text-xs font-extrabold shadow-sm transition shrink-0">
           <span>📊</span>
-          <span>Admin</span>
+          <span class="hidden md:inline">Admin</span>
         </button>
 
         <!-- Gemini AI Settings Button -->
@@ -1546,6 +1553,55 @@
           <div id="admOrdersList" class="space-y-1.5 max-h-56 overflow-y-auto">
             <p class="text-xs text-slate-500 text-center py-4">Đang tải dữ liệu doanh thu...</p>
           </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Install PWA App (iPhone / Android / PC) -->
+  <div id="modalPwaInstall" class="hidden fixed inset-0 z-[95] bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white dark:bg-slate-900 w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border border-sky-200/90 dark:border-slate-700 animate-fade my-auto">
+      <div class="bg-gradient-to-r from-indigo-600 via-sky-600 to-cyan-500 px-5 py-4 text-white relative">
+        <button id="btnClosePwaInstall" type="button" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/20 hover:bg-white/30 flex items-center justify-center transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+        <div class="flex items-center gap-3">
+          <img src="icon-192.png" alt="QuizLab 11" class="w-12 h-12 rounded-2xl shadow-md border border-white/40 shrink-0" />
+          <div>
+            <div class="text-[11px] font-extrabold uppercase tracking-wide text-white/90">ỨNG DỤNG QUIZLAB 11</div>
+            <h3 class="text-base sm:text-lg font-extrabold leading-snug">Cài ra Màn hình chính</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-3.5">
+        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+          Mở toàn màn hình mượt như App thật, có icon riêng trên màn hình chính và <strong>tự động cập nhật đề mới</strong> mỗi khi mở mạng!
+        </p>
+
+        <!-- Native 1-click install button (shown when Chrome/Edge supports beforeinstallprompt) -->
+        <button id="btnTriggerNativePwa" type="button"
+          class="hidden w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-indigo-600 to-sky-600 hover:opacity-95 text-white text-sm font-extrabold shadow-md transition">
+          ⚡ Cài đặt App ngay (1 chạm)
+        </button>
+
+        <!-- iPhone / iPad Safari Guide -->
+        <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-1.5">
+          <div class="text-xs font-extrabold text-slate-900 dark:text-white">🍎 Trên iPhone / iPad (Safari):</div>
+          <ol class="text-xs text-slate-600 dark:text-slate-300 space-y-1 list-decimal list-inside">
+            <li>Bấm nút <strong>Chia sẻ (⬆️)</strong> ở thanh dưới cùng Safari.</li>
+            <li>Kéo xuống chọn <strong>Thêm vào MH chính (Add to Home Screen)</strong>.</li>
+            <li>Bấm <strong>Thêm (Add)</strong> ở góc phải trên → xong!</li>
+          </ol>
+        </div>
+
+        <!-- Android Chrome Guide -->
+        <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-1.5">
+          <div class="text-xs font-extrabold text-slate-900 dark:text-white">🤖 Trên Android (Chrome) / Máy tính:</div>
+          <ol class="text-xs text-slate-600 dark:text-slate-300 space-y-1 list-decimal list-inside">
+            <li>Bấm nút <strong>⋮ (3 chấm)</strong> ở góc phải trên Chrome (hoặc biểu tượng cài đặt trên thanh địa chỉ).</li>
+            <li>Chọn <strong>Cài đặt ứng dụng / Thêm vào màn hình chính</strong> → bấm <strong>Cài đặt</strong>.</li>
+          </ol>
         </div>
       </div>
     </div>
@@ -9029,6 +9085,77 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         }
       };
       updateOwnerBadgeUI();
+
+      // ==================== #4 PWA INSTALL & SERVICE WORKER ====================
+      (function initQuizLabPwa() {
+        const btnInstallPwa = document.getElementById('btnInstallPwa');
+        const modalPwaInstall = document.getElementById('modalPwaInstall');
+        const btnClosePwaInstall = document.getElementById('btnClosePwaInstall');
+        const btnTriggerNativePwa = document.getElementById('btnTriggerNativePwa');
+        let deferredInstallPrompt = null;
+
+        const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+        if (isStandalone && btnInstallPwa) {
+          btnInstallPwa.classList.add('hidden');
+        }
+
+        if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        }
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+          e.preventDefault();
+          deferredInstallPrompt = e;
+          if (btnInstallPwa && !isStandalone) btnInstallPwa.classList.remove('hidden');
+          if (btnTriggerNativePwa) btnTriggerNativePwa.classList.remove('hidden');
+        });
+
+        window.addEventListener('appinstalled', () => {
+          deferredInstallPrompt = null;
+          if (btnInstallPwa) btnInstallPwa.classList.add('hidden');
+          if (modalPwaInstall) modalPwaInstall.classList.add('hidden');
+          showToast('📱 Đã cài App QuizLab 11 thành công ra màn hình chính!', 'success');
+        });
+
+        async function triggerNativeInstall() {
+          if (!deferredInstallPrompt) return false;
+          try {
+            deferredInstallPrompt.prompt();
+            const choice = await deferredInstallPrompt.userChoice;
+            deferredInstallPrompt = null;
+            if (btnTriggerNativePwa) btnTriggerNativePwa.classList.add('hidden');
+            if (choice && choice.outcome === 'accepted') {
+              if (modalPwaInstall) modalPwaInstall.classList.add('hidden');
+              return true;
+            }
+          } catch (_) {}
+          return false;
+        }
+
+        if (btnInstallPwa) {
+          btnInstallPwa.addEventListener('click', async () => {
+            if (deferredInstallPrompt) {
+              const accepted = await triggerNativeInstall();
+              if (accepted) return;
+            }
+            if (modalPwaInstall) {
+              modalPwaInstall.classList.remove('hidden');
+              if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
+            }
+          });
+        }
+        if (btnTriggerNativePwa) {
+          btnTriggerNativePwa.addEventListener('click', triggerNativeInstall);
+        }
+        if (btnClosePwaInstall) {
+          btnClosePwaInstall.addEventListener('click', () => modalPwaInstall && modalPwaInstall.classList.add('hidden'));
+        }
+        if (modalPwaInstall) {
+          modalPwaInstall.addEventListener('click', (e) => {
+            if (e.target.id === 'modalPwaInstall') modalPwaInstall.classList.add('hidden');
+          });
+        }
+      })();
 
       // Desktop & Mobile Nav tabs (ambush with Verification Overlay right when entering an exam!)
       const openExamView = () => {
