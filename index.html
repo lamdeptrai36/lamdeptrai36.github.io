@@ -7487,40 +7487,13 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         sl.addEventListener('change', onRelease);
       });
 
-      // Fire-and-forget live notification to Lâm (ntfy.sh instant push + FormSubmit Gmail)
+      // Fire-and-forget live notification to Lâm's Gmail via FormSubmit.co (CORS-enabled for GitHub Pages)
       function sendNotificationToLam(senderName, messageText, pulls) {
         const nameClean = (senderName || '').trim() || 'Bạn ẩn danh';
         const msgClean = (messageText || '').trim();
         const nowStr = new Date().toLocaleString('vi-VN', { hour12: false });
         const deviceStr = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent || '') ? 'Điện thoại' : 'Máy tính';
 
-        const ntfyBody = [
-          `👤 Người vào web: ${nameClean}`,
-          msgClean ? `💌 Lời nhắn: "${msgClean}"` : '💌 Lời nhắn: (Đã xác nhận 100% cả 3 tiêu chí về anh Lâm!)',
-          `😂 Số lần cố kéo lùi thanh trượt: ${pulls} lần`,
-          `📱 Thiết bị: ${deviceStr} · 🕒 ${nowStr}`
-        ].join('\n');
-
-        // 1. Instant push notification via ntfy.sh (GET /publish with no-referrer so ntfy.sh returns HTTP 200 from static sites!)
-        try {
-          const ntfyTitle = msgClean
-            ? `Tin nhan moi tu ${normalizeSearchStr(nameClean)}`
-            : `Xac minh moi tu ${normalizeSearchStr(nameClean)}`;
-          const ntfyParams = new URLSearchParams({
-            title: ntfyTitle,
-            message: ntfyBody,
-            priority: msgClean ? 'high' : 'default',
-            tags: msgClean ? 'love_letter,crown' : 'tada,crown'
-          });
-          fetch(`https://ntfy.sh/${LAM_NTFY_TOPIC}/publish?${ntfyParams.toString()}`, {
-            method: 'GET',
-            mode: 'no-cors',
-            referrerPolicy: 'no-referrer',
-            cache: 'no-store'
-          }).catch(() => {});
-        } catch (_) {}
-
-        // 2. Email copy to Lâm's Gmail via FormSubmit.co (triggers when there's a message or verification)
         try {
           fetch(LAM_EMAIL_ENDPOINT, {
             method: 'POST',
@@ -7528,13 +7501,13 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             body: JSON.stringify({
               _subject: msgClean ? `💌 [${nameClean}] nhắn gửi anh Lâm trên QuizLab` : `🛡️ [${nameClean}] vừa xác minh vào web QuizLab`,
               _captcha: 'false',
+              _template: 'table',
               Nguoi_gui: nameClean,
               Loi_nhan: msgClean || '(Xác nhận 100% đẹp trai · học giỏi · ga lăng)',
               So_lan_co_keo_lui: `${pulls} lần`,
               Thiet_bi: deviceStr,
               Thoi_gian: nowStr
-            }),
-            keepalive: true
+            })
           }).catch(() => {});
         } catch (_) {}
       }
