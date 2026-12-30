@@ -7481,15 +7481,18 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           `📱 Thiết bị: ${deviceStr} · 🕒 ${nowStr}`
         ].join('\n');
 
-        // 1. Instant push notification via ntfy.sh (works immediately with zero setup!)
+        // 1. Instant push notification via ntfy.sh (use query params so it is a CORS-safe simple POST with zero header encoding errors)
         try {
-          fetch(`https://ntfy.sh/${LAM_NTFY_TOPIC}`, {
+          const ntfyTitle = msgClean
+            ? `Tin nhan moi tu ${normalizeSearchStr(nameClean)}`
+            : `Xac minh moi tu ${normalizeSearchStr(nameClean)}`;
+          const ntfyParams = new URLSearchParams({
+            title: ntfyTitle,
+            priority: msgClean ? 'high' : 'default',
+            tags: msgClean ? 'love_letter,crown' : 'tada,crown'
+          });
+          fetch(`https://ntfy.sh/${LAM_NTFY_TOPIC}?${ntfyParams.toString()}`, {
             method: 'POST',
-            headers: {
-              'Title': msgClean ? `Tin nhan moi tu ${normalizeSearchStr(nameClean)}` : `Xac minh moi tu ${normalizeSearchStr(nameClean)}`,
-              'Priority': msgClean ? 'high' : 'default',
-              'Tags': msgClean ? 'love_letter,crown' : 'tada,crown'
-            },
             body: ntfyBody,
             keepalive: true
           }).catch(() => {});
