@@ -937,8 +937,8 @@
     <section id="viewExam" class="hidden space-y-4 animate-fade">
       <!-- Sticky Exam Status Bar -->
       <div class="sticky top-14 z-20 bg-white/95 backdrop-blur border border-slate-200 rounded-2xl p-3 sm:p-4 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <div class="min-w-0 flex-1">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <div class="min-w-0 w-full sm:w-auto sm:flex-1">
             <div class="flex items-center gap-2">
               <span id="examSubjectBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-700 shrink-0">Vật lí</span>
               <h2 id="examTitleDisplay" class="text-sm sm:text-base font-bold text-slate-900 truncate">Đề ôn tập GDPT 2018</h2>
@@ -952,7 +952,7 @@
           </div>
 
           <!-- Timer & Actions -->
-          <div class="flex items-center gap-2 shrink-0">
+          <div class="flex items-center justify-between sm:justify-end gap-1.5 sm:gap-2 shrink-0 w-full sm:w-auto">
             <div id="timerBox" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 font-mono text-sm font-bold">
               <i data-lucide="clock" class="w-4 h-4 text-indigo-600"></i>
               <span id="timerDisplay">45:00</span>
