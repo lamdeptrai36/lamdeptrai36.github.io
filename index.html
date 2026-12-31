@@ -801,6 +801,18 @@
     body.zen-mode #examMobileBar { top: 8px !important; }
 
     /* Active Library Filter & Status Tabs + AI status dot positioning */
+    .exam-qsubj-pill {
+      background-color: var(--bg-subtle);
+      color: var(--text-secondary);
+    }
+    .exam-qsubj-pill:hover {
+      background-color: var(--bg-hover);
+      color: var(--text-primary);
+    }
+    .exam-qsubj-pill.is-active {
+      background-color: var(--accent);
+      color: var(--text-on-accent);
+    }
     .lib-tab {
       background-color: var(--bg-subtle);
       color: var(--text-secondary);
@@ -841,7 +853,7 @@
 
   <!-- Top App Bar (Editorial Paper) -->
   <header class="sticky top-0 z-30 editorial-header" style="padding-top: env(safe-area-inset-top);">
-    <div class="w-full max-w-[1280px] mx-auto px-3 sm:px-6 py-1.5 flex items-center justify-between gap-2">
+    <div class="w-full max-w-[1440px] mx-auto px-3 sm:px-6 py-1.5 flex items-center justify-between gap-2">
       <!-- Brand Logo (2-line Editorial Wordmark) -->
       <div class="flex items-center gap-2.5 shrink-0">
         <div class="w-9 h-9 rounded-[10px] flex items-center justify-center shrink-0" style="background-color: var(--accent); color: var(--text-on-accent);">
@@ -875,6 +887,15 @@
           <i data-lucide="graduation-cap" class="w-[18px] h-[18px]" stroke-width="1.75"></i>
           <span class="ui-icon-label">Đề cương 11</span>
           <span id="navOutline11Badge" class="ui-icon-badge" style="background-color: var(--ok);">3/9</span>
+        </button>
+        <span class="w-px h-6 mx-0.5 shrink-0" style="background-color: var(--border-subtle);" aria-hidden="true"></span>
+        <button id="btnOpenAnalytics" type="button" class="ui-icon-btn" title="Thống kê tiến độ &amp; Ôn câu sai">
+          <i data-lucide="bar-chart-3" class="w-[18px] h-[18px]" stroke-width="1.75"></i>
+          <span class="ui-icon-label">Thống kê</span>
+        </button>
+        <button id="btnOpenLeaderboard" type="button" class="ui-icon-btn" title="Bảng xếp hạng Top điểm">
+          <i data-lucide="trophy" class="w-[18px] h-[18px]" stroke-width="1.75"></i>
+          <span class="ui-icon-label">Xếp hạng</span>
         </button>
       </nav>
 
@@ -918,11 +939,11 @@
     </div>
 
     <div class="grid grid-cols-2 gap-1.5">
-      <button id="btnOpenAnalytics" type="button" class="ui-icon-btn w-full border" style="border-color: var(--border-subtle);">
+      <button type="button" class="js-open-analytics md:hidden ui-icon-btn w-full border" style="border-color: var(--border-subtle);">
         <i data-lucide="bar-chart-3" class="w-[18px] h-[18px]" stroke-width="1.75"></i>
         <span class="ui-icon-label">Thống kê</span>
       </button>
-      <button id="btnOpenLeaderboard" type="button" class="ui-icon-btn w-full border" style="border-color: var(--border-subtle);">
+      <button type="button" class="js-open-leaderboard md:hidden ui-icon-btn w-full border" style="border-color: var(--border-subtle);">
         <i data-lucide="trophy" class="w-[18px] h-[18px]" stroke-width="1.75"></i>
         <span class="ui-icon-label">Xếp hạng</span>
       </button>
@@ -994,7 +1015,7 @@
   <div id="toastContainer" class="fixed bottom-20 sm:bottom-4 right-3 sm:right-4 z-50 flex flex-col gap-2 max-w-xs sm:max-w-sm pointer-events-none"></div>
 
   <!-- Main Content -->
-  <main class="flex-1 max-w-[1200px] w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
 
     <!-- ==================== VIEW 1: STUDIO TẠO ĐỀ TỪ FILE ==================== -->
     <section id="viewStudio" class="max-w-5xl mx-auto space-y-5 animate-fade">
@@ -1269,7 +1290,7 @@
     </section>
 
     <!-- ==================== VIEW 2: PHÒNG THI TƯƠNG TÁC (SAT BLUEBOOK 2-COL) ==================== -->
-    <section id="viewExam" class="hidden max-w-[1160px] mx-auto space-y-4 animate-fade">
+    <section id="viewExam" class="hidden max-w-[1400px] mx-auto space-y-4 animate-fade">
       <!-- Mobile / Tablet Compact Sticky Exam Bar (hidden on Desktop >= 1024px) -->
       <div id="examMobileBar" class="lg:hidden sticky top-[56px] z-20 rounded-[14px] p-2.5 sm:p-3 space-y-2" style="background-color: var(--header-bg); border: 1px solid var(--border-subtle); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);">
         <div class="flex items-center justify-between gap-2">
@@ -1322,10 +1343,22 @@
         </div>
       </div>
 
-      <!-- Desktop 2-Column SAT Bluebook Layout -->
-      <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_312px] gap-6 items-start">
-        <!-- LEFT: Reading Column (max-w-[740px] centered) -->
-        <div class="min-w-0 max-w-[740px] mx-auto w-full space-y-4">
+      <!-- Desktop 2-Column SAT Bluebook Layout (Wide Reading Column + Compact 248px Sticky Rail) -->
+      <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_248px] gap-5 items-start">
+        <!-- LEFT: Spacious Reading Column -->
+        <div class="min-w-0 w-full space-y-4">
+          <!-- Quick Toán / Lý / Hóa Exam Switcher right inside Phòng thi -->
+          <div id="examQuickBar" class="rounded-[14px] px-3.5 py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <div id="examQuickSubjTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+              <button type="button" data-qsubj="Toán học" class="exam-qsubj-pill is-active shrink-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition">Toán 11 (10)</button>
+              <button type="button" data-qsubj="Vật lí" class="exam-qsubj-pill shrink-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition">Vật lí 11 (10)</button>
+              <button type="button" data-qsubj="Hóa học" class="exam-qsubj-pill shrink-0 px-2.5 py-1 rounded-lg text-xs font-semibold transition">Hóa học 11 (11)</button>
+            </div>
+            <div class="flex items-center gap-2 min-w-0 flex-1 sm:max-w-md">
+              <select id="examQuickSelect" aria-label="Chọn nhanh đề Toán, Lý, Hóa" class="w-full rounded-[10px] border px-3 py-1.5 text-xs sm:text-sm font-semibold outline-none truncate" style="background-color: var(--bg-subtle); border-color: var(--border-strong); color: var(--text-primary);"></select>
+            </div>
+          </div>
+
           <!-- Section Filter Pills -->
           <div class="rounded-[14px] px-3.5 py-2.5" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
             <div id="filterBar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
@@ -1453,24 +1486,24 @@
           </div>
         </div>
 
-        <!-- RIGHT: Desktop Sticky Exam Rail (312px — SAT Bluebook style) -->
-        <aside id="examStickyRail" class="hidden lg:flex flex-col gap-3.5 sticky top-[76px]" aria-label="Bảng điều khiển phòng thi">
+        <!-- RIGHT: Compact Desktop Sticky Exam Rail (248px) -->
+        <aside id="examStickyRail" class="hidden lg:flex flex-col gap-2.5 sticky top-[76px]" aria-label="Bảng điều khiển phòng thi">
           <!-- Card 1: Exam Meta + Timer + Progress -->
-          <div class="rounded-[14px] p-4 space-y-3" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
+          <div class="rounded-[14px] p-3 space-y-2.5" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
             <div class="space-y-1">
-              <span id="examSubjectBadge" class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-md" style="background-color: var(--accent-soft); color: var(--accent-text);">Vật lí</span>
-              <h2 id="examTitleDisplay" class="text-sm font-bold leading-snug line-clamp-2" style="color: var(--text-primary);">Đề ôn tập GDPT 2018</h2>
+              <span id="examSubjectBadge" class="inline-block text-[10.5px] font-bold px-2 py-0.5 rounded-md" style="background-color: var(--accent-soft); color: var(--accent-text);">Toán học</span>
+              <h2 id="examTitleDisplay" class="text-[13px] font-bold leading-snug line-clamp-2" style="color: var(--text-primary);">Đề ôn số 1 Toán 11</h2>
             </div>
 
-            <div class="flex items-center justify-between gap-2 pt-1">
-              <div id="timerBox" class="flex items-center gap-1.5 px-3 py-1.5 rounded-[10px] font-mono text-sm font-bold" style="background-color: var(--bg-subtle); color: var(--text-primary);">
-                <i data-lucide="clock" class="w-4 h-4" style="color: var(--accent-text);" stroke-width="1.75"></i>
-                <span id="timerDisplay">45:00</span>
-                <button id="btnToggleTimer" type="button" title="Tạm dừng / Tiếp tục" class="ml-1 transition" style="color: var(--text-secondary);">
-                  <i data-lucide="pause" class="w-3.5 h-3.5" stroke-width="1.75"></i>
+            <div class="flex items-center justify-between gap-1.5">
+              <div id="timerBox" class="flex items-center gap-1 px-2.5 py-1 rounded-[9px] font-mono text-xs font-bold" style="background-color: var(--bg-subtle); color: var(--text-primary);">
+                <i data-lucide="clock" class="w-3.5 h-3.5" style="color: var(--accent-text);" stroke-width="1.75"></i>
+                <span id="timerDisplay">90:00</span>
+                <button id="btnToggleTimer" type="button" title="Tạm dừng / Tiếp tục" class="ml-0.5 transition" style="color: var(--text-secondary);">
+                  <i data-lucide="pause" class="w-3 h-3" stroke-width="1.75"></i>
                 </button>
               </div>
-              <span id="examProgressText" class="text-xs font-semibold" style="color: var(--text-secondary);">0/0 câu</span>
+              <span id="examProgressText" class="text-[11px] font-semibold" style="color: var(--text-secondary);">0/0 câu</span>
             </div>
 
             <div class="h-1.5 rounded-full overflow-hidden" style="background-color: var(--bg-subtle);">
@@ -1479,41 +1512,41 @@
           </div>
 
           <!-- Card 2: Live Question Navigator Grid -->
-          <div class="rounded-[14px] p-4 space-y-2.5" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
+          <div class="rounded-[14px] p-3 space-y-2" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold" style="color: var(--text-primary);">Mục lục câu hỏi</span>
-              <span class="text-[10px] font-medium" style="color: var(--text-muted);">Bấm để chuyển nhanh</span>
+              <span class="text-[11.5px] font-bold" style="color: var(--text-primary);">Mục lục câu hỏi</span>
+              <span class="text-[10px]" style="color: var(--text-muted);">Chuyển nhanh</span>
             </div>
-            <div class="flex flex-wrap items-center gap-2.5 text-[10px]" style="color: var(--text-muted);">
-              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs inline-block" style="background-color: var(--accent);"></span> Đã làm</span>
-              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs border inline-block" style="background-color: var(--bg-subtle); border-color: var(--border-strong);"></span> Chưa làm</span>
-              <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs inline-block" style="background-color: var(--warn);"></span> Cắm cờ</span>
+            <div class="flex flex-wrap items-center gap-2 text-[10px]" style="color: var(--text-muted);">
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-xs inline-block" style="background-color: var(--accent);"></span> Đã làm</span>
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-xs border inline-block" style="background-color: var(--bg-subtle); border-color: var(--border-strong);"></span> Chưa</span>
+              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-xs inline-block" style="background-color: var(--warn);"></span> Cờ</span>
             </div>
-            <div id="desktopNavGrid" class="grid grid-cols-5 gap-1.5 max-h-[250px] overflow-y-auto pr-0.5"></div>
+            <div id="desktopNavGrid" class="grid grid-cols-5 gap-1 max-h-[230px] overflow-y-auto pr-0.5"></div>
           </div>
 
           <!-- Card 3: Exam Tools (.ui-icon-btn row) + Primary Submit CTA -->
-          <div class="rounded-[14px] p-3 space-y-3" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
-            <div class="grid grid-cols-5 gap-1">
-              <button id="btnToggleInstantCheck" type="button" title="Bật/tắt Chấm ngay — chọn đáp án câu nào hiện Đúng/Sai ngay câu đó" class="ui-icon-btn min-w-0 px-1 py-1.5">
-                <i data-lucide="zap" class="w-[17px] h-[17px]" stroke-width="1.75"></i>
-                <span class="ui-icon-label" id="instantCheckLabel">Chấm ngay</span>
+          <div class="rounded-[14px] p-2.5 space-y-2.5" style="background-color: var(--bg-surface); border: 1px solid var(--border-subtle);">
+            <div class="grid grid-cols-5 gap-0.5">
+              <button id="btnToggleInstantCheck" type="button" title="Bật/tắt Chấm ngay — chọn đáp án câu nào hiện Đúng/Sai ngay câu đó" class="ui-icon-btn min-w-0 px-0.5 py-1">
+                <i data-lucide="zap" class="w-4 h-4" stroke-width="1.75"></i>
+                <span class="ui-icon-label !text-[9.5px]" id="instantCheckLabel">Chấm ngay</span>
               </button>
-              <button id="btnToggleExamViewMode" type="button" title="Chuyển chế độ Từng câu / Tất cả" class="ui-icon-btn min-w-0 px-1 py-1.5">
-                <i data-lucide="panel-top" class="w-[17px] h-[17px]" stroke-width="1.75"></i>
-                <span class="ui-icon-label" id="examViewModeLabel">Từng câu</span>
+              <button id="btnToggleExamViewMode" type="button" title="Chuyển chế độ Từng câu / Tất cả" class="ui-icon-btn min-w-0 px-0.5 py-1">
+                <i data-lucide="panel-top" class="w-4 h-4" stroke-width="1.75"></i>
+                <span class="ui-icon-label !text-[9.5px]" id="examViewModeLabel">Từng câu</span>
               </button>
-              <button id="btnToggleScratchpad" type="button" title="Giấy nháp nhanh (Phím S)" class="ui-icon-btn min-w-0 px-1 py-1.5">
-                <i data-lucide="notebook-pen" class="w-[17px] h-[17px]" stroke-width="1.75"></i>
-                <span class="ui-icon-label">Nháp</span>
+              <button id="btnToggleScratchpad" type="button" title="Giấy nháp nhanh (Phím S)" class="ui-icon-btn min-w-0 px-0.5 py-1">
+                <i data-lucide="notebook-pen" class="w-4 h-4" stroke-width="1.75"></i>
+                <span class="ui-icon-label !text-[9.5px]">Nháp</span>
               </button>
-              <button id="btnToggleZenMode" type="button" title="Chế độ Tập trung (Phím Z)" class="ui-icon-btn min-w-0 px-1 py-1.5">
-                <i data-lucide="maximize-2" class="w-[17px] h-[17px]" stroke-width="1.75"></i>
-                <span class="ui-icon-label" id="zenBtnLabel">Zen</span>
+              <button id="btnToggleZenMode" type="button" title="Chế độ Tập trung (Phím Z)" class="ui-icon-btn min-w-0 px-0.5 py-1">
+                <i data-lucide="maximize-2" class="w-4 h-4" stroke-width="1.75"></i>
+                <span class="ui-icon-label !text-[9.5px]" id="zenBtnLabel">Zen</span>
               </button>
-              <button id="btnOpenShortcuts" type="button" title="Bảng phím tắt (Phím ?)" class="ui-icon-btn min-w-0 px-1 py-1.5">
-                <i data-lucide="keyboard" class="w-[17px] h-[17px]" stroke-width="1.75"></i>
-                <span class="ui-icon-label">Phím tắt</span>
+              <button id="btnOpenShortcuts" type="button" title="Bảng phím tắt (Phím ?)" class="ui-icon-btn min-w-0 px-0.5 py-1">
+                <i data-lucide="keyboard" class="w-4 h-4" stroke-width="1.75"></i>
+                <span class="ui-icon-label !text-[9.5px]">Phím tắt</span>
               </button>
             </div>
 
@@ -8002,6 +8035,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       document.getElementById('examTitleDisplay').textContent = state.examTitle;
       document.querySelectorAll('.js-exam-subject').forEach(el => { el.textContent = state.subject; });
       document.querySelectorAll('.js-exam-title').forEach(el => { el.textContent = state.examTitle; });
+      if (typeof window._quizlabSyncQuickSwitcher === 'function') window._quizlabSyncQuickSwitcher();
       document.getElementById('navQuestionCount').textContent = state.questions.length;
       const mobileBadge = document.getElementById('mobileNavQuestionCount');
       if (mobileBadge) mobileBadge.textContent = state.questions.length;
@@ -8716,7 +8750,21 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           morePopover.classList.toggle('hidden');
           if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
         });
+        const btnCloseMore = document.getElementById('btnCloseMoreMenu');
+        if (btnCloseMore) btnCloseMore.addEventListener('click', () => morePopover.classList.add('hidden'));
         morePopover.addEventListener('click', (e) => {
+          if (e.target.closest('.js-open-analytics')) {
+            morePopover.classList.add('hidden');
+            const orig = document.getElementById('btnOpenAnalytics');
+            if (orig) orig.click();
+            return;
+          }
+          if (e.target.closest('.js-open-leaderboard')) {
+            morePopover.classList.add('hidden');
+            const orig = document.getElementById('btnOpenLeaderboard');
+            if (orig) orig.click();
+            return;
+          }
           if (e.target.closest('#btnOpenAnalytics, #btnOpenLeaderboard, #btnInstallPwa, #btnOpenOwnerAdmin')) {
             morePopover.classList.add('hidden');
           }
@@ -8800,8 +8848,17 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         });
       }
 
-      // Load initial rich exam silently so "Làm bài" tab is ready immediately
-      state.rawQuestionsBase = normalizeImportedQuestions(SAMPLE_EXAMS.physics.presetQuestions);
+      // Load initial real exam from MATH_EXAMS_LIBRARY[0] (replace old 6-question Physics sample)
+      const defaultInitExam = (typeof MATH_EXAMS_LIBRARY !== 'undefined' && MATH_EXAMS_LIBRARY[0]) ? MATH_EXAMS_LIBRARY[0] : null;
+      if (defaultInitExam) {
+        state.examTitle = defaultInitExam.title;
+        state.subject = defaultInitExam.subject;
+        state.durationMinutes = defaultInitExam.duration || 90;
+        state.secondsLeft = state.durationMinutes * 60;
+        state.rawQuestionsBase = normalizeImportedQuestions(defaultInitExam.questions);
+      } else {
+        state.rawQuestionsBase = normalizeImportedQuestions(SAMPLE_EXAMS.physics.presetQuestions);
+      }
       state.questions = prepareShuffledQuestions(state.rawQuestionsBase, true, true);
       renderExamHeader();
       renderFilterBar();
@@ -11960,6 +12017,61 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       });
       window._quizlabRenderExamLibrary = renderExamLibrary;
       renderExamLibrary();
+
+      // Quick Toán / Lý / Hóa Exam Switcher inside Phòng thi
+      let quickSubjFilter = 'Toán học';
+      const quickSelectEl = document.getElementById('examQuickSelect');
+      const quickSubjTabs = document.querySelectorAll('#examQuickSubjTabs .exam-qsubj-pill');
+
+      function getQuickExamPool(subj) {
+        if (subj === 'Toán học') return MATH_EXAMS_LIBRARY;
+        if (subj === 'Vật lí') return PHYSICS_EXAMS_LIBRARY;
+        if (subj === 'Hóa học') return CHEMISTRY_EXAMS_LIBRARY;
+        return [...MATH_EXAMS_LIBRARY, ...PHYSICS_EXAMS_LIBRARY, ...CHEMISTRY_EXAMS_LIBRARY];
+      }
+
+      function renderExamQuickSwitcher() {
+        if (!quickSelectEl) return;
+        const pool = getQuickExamPool(quickSubjFilter);
+        quickSubjTabs.forEach(b => b.classList.toggle('is-active', b.getAttribute('data-qsubj') === quickSubjFilter));
+        quickSelectEl.innerHTML = pool.map(ex =>
+          `<option value="${escapeHtml(ex.id)}" ${state.examTitle === ex.title ? 'selected' : ''}>${escapeHtml(ex.title)} (${ex.questions.length} câu · ${ex.duration || 50}p)</option>`
+        ).join('');
+      }
+
+      function syncQuickSwitcherToCurrent() {
+        if (state.subject === 'Toán học' || state.subject === 'Vật lí' || state.subject === 'Hóa học') {
+          quickSubjFilter = state.subject;
+        }
+        renderExamQuickSwitcher();
+      }
+      window._quizlabSyncQuickSwitcher = syncQuickSwitcherToCurrent;
+
+      quickSubjTabs.forEach(btn => {
+        btn.addEventListener('click', () => {
+          quickSubjFilter = btn.getAttribute('data-qsubj') || 'Toán học';
+          renderExamQuickSwitcher();
+          const pool = getQuickExamPool(quickSubjFilter);
+          if (pool.length > 0 && pool[0].title !== state.examTitle) {
+            const first = pool[0];
+            loadExamData(first.title, first.subject, first.duration || 50, first.questions);
+            showToast(`Đã chuyển sang ${first.title} (${first.questions.length} câu).`, 'success');
+          }
+        });
+      });
+
+      if (quickSelectEl) {
+        quickSelectEl.addEventListener('change', () => {
+          const pickedId = quickSelectEl.value;
+          const pool = getQuickExamPool(quickSubjFilter);
+          const found = pool.find(ex => ex.id === pickedId);
+          if (found) {
+            loadExamData(found.title, found.subject, found.duration || 50, found.questions);
+            showToast(`Đã nạp ${found.title} (${found.questions.length} câu).`, 'success');
+          }
+        });
+      }
+      syncQuickSwitcherToCurrent();
 
       // Dropzone & File input
       const dropzone = document.getElementById('dropzone');
