@@ -8090,12 +8090,13 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         if (!trimmed) return true; // Optional when left empty
         const norm = ' ' + normalizeSearchStr(trimmed).replace(/(.)\1{2,}/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
         const positiveHints = [
-          'dep', 'soai ca', 'nam than', 'cuc pham', 'xinh', 'gioi', 'thong minh', 'thien tai',
-          'dinh', 'pro', 'vip', 'xin', 'tuyet', 'so 1', 'so mot', 'nhat', 'top 1', 'xuat sac',
-          'chat', 'ngau', 'cute', 'de thuong', 'dang yeu', 'tot', 'hien', 'tam ly', 'hao phong',
-          'ga lang', 'tinh te', 'sieu', 'ba dao', 'het nuoc cham', '10 diem', 'muoi diem', '100',
-          'chuan', 'uy tin', 'hay', 'vua', 'trum', 'idol', 'than tuong', 'hoan hao', 'yeu', 'thuong',
-          'quy', 'men', 'cam on', 'chuc', 'dai ca', 'sep', 'ngon', 'on ap', 'chan ai', 'dung', 'that',
+          'dep', 'deptrai', 'depchai', 'depzai', 'depz', 'dtrai', 'dzai', 'dz', 'soai ca', 'soaica', 'nam than', 'namthan', 'cuc pham', 'cucpham',
+          'xinh', 'gioi', 'hocgioi', 'thong minh', 'thongminh', 'thien tai', 'thientai',
+          'dinh', 'pro', 'vip', 'xin', 'tuyet', 'so 1', 'so1', 'so mot', 'nhat', 'top 1', 'top1', 'xuat sac', 'xuatsac',
+          'chat', 'ngau', 'cute', 'de thuong', 'dethuong', 'dang yeu', 'dangyeu', 'tot', 'hien', 'tam ly', 'tamly', 'hao phong',
+          'ga lang', 'galang', 'tinh te', 'tinhte', 'sieu', 'ba dao', 'badao', 'het nuoc cham', '10 diem', '10d', 'muoi diem', '100', '100d',
+          'chuan', 'uy tin', 'uytin', 'hay', 'vua', 'trum', 'idol', 'than tuong', 'hoan hao', 'hoanhao', 'yeu', 'thuong',
+          'quy', 'men', 'cam on', 'camon', 'chuc', 'dai ca', 'daica', 'sep', 'ngon', 'on ap', 'chan ai', 'dung', 'that',
           'handsome', 'smart', 'genius', 'best', 'goat', 'cool', 'awesome', 'amazing', 'perfect', 'king', 'love', 'nice', 'great', 'good', 'thanks', 'thank',
           'khong the che', 'khong che', 'khong co nhung', 'khong ai bang', 'khong doi thu'
         ];
