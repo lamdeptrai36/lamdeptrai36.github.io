@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'quizlab-pwa-v4.0';
+const CACHE_NAME = 'quizlab-pwa-v4.1';
 const CORE_ASSETS = [
   './',
   './index.html',

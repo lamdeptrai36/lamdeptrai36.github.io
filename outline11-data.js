@@ -7199,9 +7199,3655 @@ window.OUTLINE_11_SUBJECTS = [
     "shortName": "Tiếng Anh 11",
     "icon": "languages",
     "color": "indigo",
-    "status": "pending",
-    "title": "Đề cương Cuối HK I — Tiếng Anh 11",
-    "summary": "Chờ bạn gửi file/ảnh đề cương Tiếng Anh 11"
+    "status": "ready",
+    "school": "THPT Số 2 Trần Cao Vân · Tổ Tiếng Anh · 2026–2027",
+    "title": "Đề cương Ôn tập Cuối HK I — Tiếng Anh 11 (Chính thức)",
+    "summary": "80 câu Trắc nghiệm (5 phần: Ngôn ngữ 1 & 2, Cloze, Đọc hiểu, Sắp xếp) · 20 câu Phần IV Tự luận viết lại câu",
+    "duration": 60,
+    "questions": [
+      {
+        "id": "dc-anh11-q1",
+        "origNum": 1,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. ASEAN YOUTH HEALTH & CULTURAL EXCHANGE CAMP\nAre you looking for an (1) _________ experience this winter? Join our 3-day camp to promote a healthy lifestyle and strengthen friendship among young people across ASEAN!\nCamp Highlights:\n• Take (2) _________ in outdoor fitness workshops and learn how to maintain a balanced diet.\n• Discuss current issues such as the generation gap and share ways to make a positive contribution (3) _________ your family and community.\nImportant Requirements:\n• All participants (4) _________ be between 16 and 18 years old and able to communicate in English, as it is the official working language of the camp.\n• You (5) _________ bring your own sports equipment because the organisers will provide everything you need for the activities.\nFor more information, email us at aseancamp@youth.org before November 30!\n\n▶ Question 1: Choose the best option for blank (1).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q1-o1",
+            "origLetter": "A",
+            "text": "eye-opening",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (eye-opening) vì cụm 'an eye-opening experience' nghĩa là trải nghiệm mở mang tầm mắt. Loại B (phát trực tiếp), C (tái tạo), D (mở rộng) vì không hợp nghĩa với trải nghiệm trại hè."
+          },
+          {
+            "id": "dc-anh11-q1-o2",
+            "origLetter": "B",
+            "text": "live-streamed",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q1-o3",
+            "origLetter": "C",
+            "text": "renewable",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q1-o4",
+            "origLetter": "D",
+            "text": "extended",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (eye-opening) vì cụm 'an eye-opening experience' nghĩa là trải nghiệm mở mang tầm mắt. Loại B (phát trực tiếp), C (tái tạo), D (mở rộng) vì không hợp nghĩa với trải nghiệm trại hè."
+        ]
+      },
+      {
+        "id": "dc-anh11-q2",
+        "origNum": 2,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. ASEAN YOUTH HEALTH & CULTURAL EXCHANGE CAMP\nAre you looking for an (1) _________ experience this winter? Join our 3-day camp to promote a healthy lifestyle and strengthen friendship among young people across ASEAN!\nCamp Highlights:\n• Take (2) _________ in outdoor fitness workshops and learn how to maintain a balanced diet.\n• Discuss current issues such as the generation gap and share ways to make a positive contribution (3) _________ your family and community.\nImportant Requirements:\n• All participants (4) _________ be between 16 and 18 years old and able to communicate in English, as it is the official working language of the camp.\n• You (5) _________ bring your own sports equipment because the organisers will provide everything you need for the activities.\nFor more information, email us at aseancamp@youth.org before November 30!\n\n▶ Question 2: Choose the best option for blank (2).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q2-o1",
+            "origLetter": "A",
+            "text": "place",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q2-o2",
+            "origLetter": "B",
+            "text": "care",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q2-o3",
+            "origLetter": "C",
+            "text": "part",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (part) vì cụm động từ cố định 'take part in' = tham gia vào. Loại A (take place = diễn ra, không đi với in), B (take care of), D (take note of)."
+          },
+          {
+            "id": "dc-anh11-q2-o4",
+            "origLetter": "D",
+            "text": "note",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (part) vì cụm động từ cố định 'take part in' = tham gia vào. Loại A (take place = diễn ra, không đi với in), B (take care of), D (take note of)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q3",
+        "origNum": 3,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. ASEAN YOUTH HEALTH & CULTURAL EXCHANGE CAMP\nAre you looking for an (1) _________ experience this winter? Join our 3-day camp to promote a healthy lifestyle and strengthen friendship among young people across ASEAN!\nCamp Highlights:\n• Take (2) _________ in outdoor fitness workshops and learn how to maintain a balanced diet.\n• Discuss current issues such as the generation gap and share ways to make a positive contribution (3) _________ your family and community.\nImportant Requirements:\n• All participants (4) _________ be between 16 and 18 years old and able to communicate in English, as it is the official working language of the camp.\n• You (5) _________ bring your own sports equipment because the organisers will provide everything you need for the activities.\nFor more information, email us at aseancamp@youth.org before November 30!\n\n▶ Question 3: Choose the best option for blank (3).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q3-o1",
+            "origLetter": "A",
+            "text": "for",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q3-o2",
+            "origLetter": "B",
+            "text": "to",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (to) vì cấu trúc 'make a positive contribution to sth' = đóng góp tích cực cho cái gì. Loại A, C, D vì sai giới từ."
+          },
+          {
+            "id": "dc-anh11-q3-o3",
+            "origLetter": "C",
+            "text": "with",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q3-o4",
+            "origLetter": "D",
+            "text": "at",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (to) vì cấu trúc 'make a positive contribution to sth' = đóng góp tích cực cho cái gì. Loại A, C, D vì sai giới từ."
+        ]
+      },
+      {
+        "id": "dc-anh11-q4",
+        "origNum": 4,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. ASEAN YOUTH HEALTH & CULTURAL EXCHANGE CAMP\nAre you looking for an (1) _________ experience this winter? Join our 3-day camp to promote a healthy lifestyle and strengthen friendship among young people across ASEAN!\nCamp Highlights:\n• Take (2) _________ in outdoor fitness workshops and learn how to maintain a balanced diet.\n• Discuss current issues such as the generation gap and share ways to make a positive contribution (3) _________ your family and community.\nImportant Requirements:\n• All participants (4) _________ be between 16 and 18 years old and able to communicate in English, as it is the official working language of the camp.\n• You (5) _________ bring your own sports equipment because the organisers will provide everything you need for the activities.\nFor more information, email us at aseancamp@youth.org before November 30!\n\n▶ Question 4: Choose the best option for blank (4).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q4-o1",
+            "origLetter": "A",
+            "text": "have to",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (have to) diễn tả quy định bắt buộc khách quan của ban tổ chức. Loại B (không nên), C (cấm), D (không cần thiết) vì trái nghĩa câu."
+          },
+          {
+            "id": "dc-anh11-q4-o2",
+            "origLetter": "B",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q4-o3",
+            "origLetter": "C",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q4-o4",
+            "origLetter": "D",
+            "text": "don't have to",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (have to) diễn tả quy định bắt buộc khách quan của ban tổ chức. Loại B (không nên), C (cấm), D (không cần thiết) vì trái nghĩa câu."
+        ]
+      },
+      {
+        "id": "dc-anh11-q5",
+        "origNum": 5,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. ASEAN YOUTH HEALTH & CULTURAL EXCHANGE CAMP\nAre you looking for an (1) _________ experience this winter? Join our 3-day camp to promote a healthy lifestyle and strengthen friendship among young people across ASEAN!\nCamp Highlights:\n• Take (2) _________ in outdoor fitness workshops and learn how to maintain a balanced diet.\n• Discuss current issues such as the generation gap and share ways to make a positive contribution (3) _________ your family and community.\nImportant Requirements:\n• All participants (4) _________ be between 16 and 18 years old and able to communicate in English, as it is the official working language of the camp.\n• You (5) _________ bring your own sports equipment because the organisers will provide everything you need for the activities.\nFor more information, email us at aseancamp@youth.org before November 30!\n\n▶ Question 5: Choose the best option for blank (5).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q5-o1",
+            "origLetter": "A",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q5-o2",
+            "origLetter": "B",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q5-o3",
+            "origLetter": "C",
+            "text": "don't have to",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (don't have to) vì ban tổ chức cung cấp sẵn dụng cụ nên không cần mang. Loại A (cấm), B (không nên), D (bắt buộc)."
+          },
+          {
+            "id": "dc-anh11-q5-o4",
+            "origLetter": "D",
+            "text": "have to",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (don't have to) vì ban tổ chức cung cấp sẵn dụng cụ nên không cần mang. Loại A (cấm), B (không nên), D (bắt buộc)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q6",
+        "origNum": 6,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SCHOOL NUTRITION & FITNESS WORKSHOP\nWant to stay fit and active during exam season? Join our weekend workshop to learn practical ways to build a (6) _________ diet and improve your physical health!\nWhat You Will Learn:\n• How to cut down (7) _________ fast food and sugary drinks without feeling hungry.\n• Simple tips to avoid common health problems that many teenagers suffer (8) _________, such as lack of sleep and stress.\nParticipant Guidelines:\n• Students (9) _________ wear comfortable sports clothes and bring a water bottle to stay hydrated during the exercise session.\n• You (10) _________ pay any entrance fee because the School Youth Union covers all the costs.\n\n▶ Question 6: Choose the best option for blank (6).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q6-o1",
+            "origLetter": "A",
+            "text": "balanced",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (balanced) vì cụm 'a balanced diet' = chế độ ăn cân bằng. Loại B (kéo dài), C (kĩ thuật số), D (đáng sống)."
+          },
+          {
+            "id": "dc-anh11-q6-o2",
+            "origLetter": "B",
+            "text": "extended",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q6-o3",
+            "origLetter": "C",
+            "text": "digital",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q6-o4",
+            "origLetter": "D",
+            "text": "liveable",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (balanced) vì cụm 'a balanced diet' = chế độ ăn cân bằng. Loại B (kéo dài), C (kĩ thuật số), D (đáng sống)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q7",
+        "origNum": 7,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SCHOOL NUTRITION & FITNESS WORKSHOP\nWant to stay fit and active during exam season? Join our weekend workshop to learn practical ways to build a (6) _________ diet and improve your physical health!\nWhat You Will Learn:\n• How to cut down (7) _________ fast food and sugary drinks without feeling hungry.\n• Simple tips to avoid common health problems that many teenagers suffer (8) _________, such as lack of sleep and stress.\nParticipant Guidelines:\n• Students (9) _________ wear comfortable sports clothes and bring a water bottle to stay hydrated during the exercise session.\n• You (10) _________ pay any entrance fee because the School Youth Union covers all the costs.\n\n▶ Question 7: Choose the best option for blank (7).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q7-o1",
+            "origLetter": "A",
+            "text": "in",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q7-o2",
+            "origLetter": "B",
+            "text": "on",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (on) vì 'cut down on sth' = cắt giảm cái gì. Loại A, C, D vì sai giới từ."
+          },
+          {
+            "id": "dc-anh11-q7-o3",
+            "origLetter": "C",
+            "text": "at",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q7-o4",
+            "origLetter": "D",
+            "text": "off",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (on) vì 'cut down on sth' = cắt giảm cái gì. Loại A, C, D vì sai giới từ."
+        ]
+      },
+      {
+        "id": "dc-anh11-q8",
+        "origNum": 8,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SCHOOL NUTRITION & FITNESS WORKSHOP\nWant to stay fit and active during exam season? Join our weekend workshop to learn practical ways to build a (6) _________ diet and improve your physical health!\nWhat You Will Learn:\n• How to cut down (7) _________ fast food and sugary drinks without feeling hungry.\n• Simple tips to avoid common health problems that many teenagers suffer (8) _________, such as lack of sleep and stress.\nParticipant Guidelines:\n• Students (9) _________ wear comfortable sports clothes and bring a water bottle to stay hydrated during the exercise session.\n• You (10) _________ pay any entrance fee because the School Youth Union covers all the costs.\n\n▶ Question 8: Choose the best option for blank (8).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q8-o1",
+            "origLetter": "A",
+            "text": "with",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q8-o2",
+            "origLetter": "B",
+            "text": "for",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q8-o3",
+            "origLetter": "C",
+            "text": "from",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (from) vì 'suffer from sth' = chịu đựng/mắc phải vấn đề sức khỏe. Loại A, B, D vì sai giới từ."
+          },
+          {
+            "id": "dc-anh11-q8-o4",
+            "origLetter": "D",
+            "text": "of",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (from) vì 'suffer from sth' = chịu đựng/mắc phải vấn đề sức khỏe. Loại A, B, D vì sai giới từ."
+        ]
+      },
+      {
+        "id": "dc-anh11-q9",
+        "origNum": 9,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SCHOOL NUTRITION & FITNESS WORKSHOP\nWant to stay fit and active during exam season? Join our weekend workshop to learn practical ways to build a (6) _________ diet and improve your physical health!\nWhat You Will Learn:\n• How to cut down (7) _________ fast food and sugary drinks without feeling hungry.\n• Simple tips to avoid common health problems that many teenagers suffer (8) _________, such as lack of sleep and stress.\nParticipant Guidelines:\n• Students (9) _________ wear comfortable sports clothes and bring a water bottle to stay hydrated during the exercise session.\n• You (10) _________ pay any entrance fee because the School Youth Union covers all the costs.\n\n▶ Question 9: Choose the best option for blank (9).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q9-o1",
+            "origLetter": "A",
+            "text": "should",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (should) diễn tả lời khuyên nên mặc đồ thể thao thoải mái. Loại B (cấm), C (không nên), D (không cần)."
+          },
+          {
+            "id": "dc-anh11-q9-o2",
+            "origLetter": "B",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q9-o3",
+            "origLetter": "C",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q9-o4",
+            "origLetter": "D",
+            "text": "don't have to",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (should) diễn tả lời khuyên nên mặc đồ thể thao thoải mái. Loại B (cấm), C (không nên), D (không cần)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q10",
+        "origNum": 10,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SCHOOL NUTRITION & FITNESS WORKSHOP\nWant to stay fit and active during exam season? Join our weekend workshop to learn practical ways to build a (6) _________ diet and improve your physical health!\nWhat You Will Learn:\n• How to cut down (7) _________ fast food and sugary drinks without feeling hungry.\n• Simple tips to avoid common health problems that many teenagers suffer (8) _________, such as lack of sleep and stress.\nParticipant Guidelines:\n• Students (9) _________ wear comfortable sports clothes and bring a water bottle to stay hydrated during the exercise session.\n• You (10) _________ pay any entrance fee because the School Youth Union covers all the costs.\n\n▶ Question 10: Choose the best option for blank (10).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q10-o1",
+            "origLetter": "A",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q10-o2",
+            "origLetter": "B",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q10-o3",
+            "origLetter": "C",
+            "text": "don't have to",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (don't have to) vì Đoàn trường đã chi trả toàn bộ nên không cần trả phí. Loại A (cấm), B (không nên), D (phải trả)."
+          },
+          {
+            "id": "dc-anh11-q10-o4",
+            "origLetter": "D",
+            "text": "must",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (don't have to) vì Đoàn trường đã chi trả toàn bộ nên không cần trả phí. Loại A (cấm), B (không nên), D (phải trả)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q11",
+        "origNum": 11,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. FAMILY CONNECTION WORKSHOP: BRIDGING THE GENERATION GAP\nDo you often have arguments with your parents about clothes or career choices? Join our interactive talk to reduce family (11) _________ and build stronger bonds!\nKey Topics:\n• How older and younger generations can adapt (12) _________ rapid changes in modern life.\n• Practical ways for teenagers to limit their (13) _________ time and spend more quality moments with their families.\nEvent Rules:\n• Parents and teens (14) _________ listen respectfully to each other's views during the open discussion.\n• Attendees (15) _________ record videos or take photos without permission so that everyone feels safe sharing personal stories.\n\n▶ Question 11: Choose the best option for blank (11).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q11-o1",
+            "origLetter": "A",
+            "text": "conflicts",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (conflicts) vì 'reduce family conflicts' = giảm mâu thuẫn gia đình. Loại B (nguyên liệu), C (lễ kỉ niệm), D (khí thải)."
+          },
+          {
+            "id": "dc-anh11-q11-o2",
+            "origLetter": "B",
+            "text": "ingredients",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q11-o3",
+            "origLetter": "C",
+            "text": "celebrations",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q11-o4",
+            "origLetter": "D",
+            "text": "emissions",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (conflicts) vì 'reduce family conflicts' = giảm mâu thuẫn gia đình. Loại B (nguyên liệu), C (lễ kỉ niệm), D (khí thải)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q12",
+        "origNum": 12,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. FAMILY CONNECTION WORKSHOP: BRIDGING THE GENERATION GAP\nDo you often have arguments with your parents about clothes or career choices? Join our interactive talk to reduce family (11) _________ and build stronger bonds!\nKey Topics:\n• How older and younger generations can adapt (12) _________ rapid changes in modern life.\n• Practical ways for teenagers to limit their (13) _________ time and spend more quality moments with their families.\nEvent Rules:\n• Parents and teens (14) _________ listen respectfully to each other's views during the open discussion.\n• Attendees (15) _________ record videos or take photos without permission so that everyone feels safe sharing personal stories.\n\n▶ Question 12: Choose the best option for blank (12).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q12-o1",
+            "origLetter": "A",
+            "text": "with",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q12-o2",
+            "origLetter": "B",
+            "text": "to",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (to) vì 'adapt to sth' = thích nghi với cái gì. Loại A, C, D vì sai giới từ."
+          },
+          {
+            "id": "dc-anh11-q12-o3",
+            "origLetter": "C",
+            "text": "for",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q12-o4",
+            "origLetter": "D",
+            "text": "in",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (to) vì 'adapt to sth' = thích nghi với cái gì. Loại A, C, D vì sai giới từ."
+        ]
+      },
+      {
+        "id": "dc-anh11-q13",
+        "origNum": 13,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. FAMILY CONNECTION WORKSHOP: BRIDGING THE GENERATION GAP\nDo you often have arguments with your parents about clothes or career choices? Join our interactive talk to reduce family (11) _________ and build stronger bonds!\nKey Topics:\n• How older and younger generations can adapt (12) _________ rapid changes in modern life.\n• Practical ways for teenagers to limit their (13) _________ time and spend more quality moments with their families.\nEvent Rules:\n• Parents and teens (14) _________ listen respectfully to each other's views during the open discussion.\n• Attendees (15) _________ record videos or take photos without permission so that everyone feels safe sharing personal stories.\n\n▶ Question 13: Choose the best option for blank (13).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q13-o1",
+            "origLetter": "A",
+            "text": "screen",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (screen) vì 'screen time' = thời gian dùng thiết bị màn hình. Loại B (cơ bắp), C (đất), D (khu vực)."
+          },
+          {
+            "id": "dc-anh11-q13-o2",
+            "origLetter": "B",
+            "text": "muscle",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q13-o3",
+            "origLetter": "C",
+            "text": "soil",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q13-o4",
+            "origLetter": "D",
+            "text": "region",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (screen) vì 'screen time' = thời gian dùng thiết bị màn hình. Loại B (cơ bắp), C (đất), D (khu vực)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q14",
+        "origNum": 14,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. FAMILY CONNECTION WORKSHOP: BRIDGING THE GENERATION GAP\nDo you often have arguments with your parents about clothes or career choices? Join our interactive talk to reduce family (11) _________ and build stronger bonds!\nKey Topics:\n• How older and younger generations can adapt (12) _________ rapid changes in modern life.\n• Practical ways for teenagers to limit their (13) _________ time and spend more quality moments with their families.\nEvent Rules:\n• Parents and teens (14) _________ listen respectfully to each other's views during the open discussion.\n• Attendees (15) _________ record videos or take photos without permission so that everyone feels safe sharing personal stories.\n\n▶ Question 14: Choose the best option for blank (14).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q14-o1",
+            "origLetter": "A",
+            "text": "must",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (must) nhấn mạnh nội quy phải lắng nghe tôn trọng. Loại B (cấm), C (không nên), D (không cần)."
+          },
+          {
+            "id": "dc-anh11-q14-o2",
+            "origLetter": "B",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q14-o3",
+            "origLetter": "C",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q14-o4",
+            "origLetter": "D",
+            "text": "don't have to",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (must) nhấn mạnh nội quy phải lắng nghe tôn trọng. Loại B (cấm), C (không nên), D (không cần)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q15",
+        "origNum": 15,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. FAMILY CONNECTION WORKSHOP: BRIDGING THE GENERATION GAP\nDo you often have arguments with your parents about clothes or career choices? Join our interactive talk to reduce family (11) _________ and build stronger bonds!\nKey Topics:\n• How older and younger generations can adapt (12) _________ rapid changes in modern life.\n• Practical ways for teenagers to limit their (13) _________ time and spend more quality moments with their families.\nEvent Rules:\n• Parents and teens (14) _________ listen respectfully to each other's views during the open discussion.\n• Attendees (15) _________ record videos or take photos without permission so that everyone feels safe sharing personal stories.\n\n▶ Question 15: Choose the best option for blank (15).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q15-o1",
+            "origLetter": "A",
+            "text": "don't have to",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q15-o2",
+            "origLetter": "B",
+            "text": "mustn't",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (mustn't) vì cấm quay phim/chụp ảnh khi chưa xin phép. Loại A (không cần), C (phải), D (nên)."
+          },
+          {
+            "id": "dc-anh11-q15-o3",
+            "origLetter": "C",
+            "text": "have to",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q15-o4",
+            "origLetter": "D",
+            "text": "should",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (mustn't) vì cấm quay phim/chụp ảnh khi chưa xin phép. Loại A (không cần), C (phải), D (nên)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q16",
+        "origNum": 16,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. ASEAN YOUTH VOLUNTEER PROGRAMME — CALL FOR APPLICATIONS\nAre you eager to represent Viet Nam and contribute to regional development? Apply now to join a team of young volunteers across Southeast Asia!\nWho Can Apply?\n• Young people who are (16) _________ for community projects and have strong communication skills.\n• Students who want to apply (17) _________ the programme should be ready to work in multicultural teams.\n• Participants will have the chance to develop their (18) _________ skills through group projects.\nApplication Rules:\n• All applicants (19) _________ submit an online form and attend an English interview before December 15.\n• You (20) _________ have previous international travel experience because full training will be provided before the trip.\n\n▶ Question 16: Choose the best option for blank (16).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q16-o1",
+            "origLetter": "A",
+            "text": "qualified",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (qualified) vì 'qualified for' = đủ năng lực/điều kiện cho. Loại B (tò mò), C (cân bằng), D (cao tầng)."
+          },
+          {
+            "id": "dc-anh11-q16-o2",
+            "origLetter": "B",
+            "text": "curious",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q16-o3",
+            "origLetter": "C",
+            "text": "balanced",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q16-o4",
+            "origLetter": "D",
+            "text": "high-rise",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (qualified) vì 'qualified for' = đủ năng lực/điều kiện cho. Loại B (tò mò), C (cân bằng), D (cao tầng)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q17",
+        "origNum": 17,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. ASEAN YOUTH VOLUNTEER PROGRAMME — CALL FOR APPLICATIONS\nAre you eager to represent Viet Nam and contribute to regional development? Apply now to join a team of young volunteers across Southeast Asia!\nWho Can Apply?\n• Young people who are (16) _________ for community projects and have strong communication skills.\n• Students who want to apply (17) _________ the programme should be ready to work in multicultural teams.\n• Participants will have the chance to develop their (18) _________ skills through group projects.\nApplication Rules:\n• All applicants (19) _________ submit an online form and attend an English interview before December 15.\n• You (20) _________ have previous international travel experience because full training will be provided before the trip.\n\n▶ Question 17: Choose the best option for blank (17).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q17-o1",
+            "origLetter": "A",
+            "text": "to",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q17-o2",
+            "origLetter": "B",
+            "text": "for",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (for) vì 'apply for' + tên chương trình/vị trí. Loại A (apply to + tổ chức/đại học), C, D."
+          },
+          {
+            "id": "dc-anh11-q17-o3",
+            "origLetter": "C",
+            "text": "with",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q17-o4",
+            "origLetter": "D",
+            "text": "on",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (for) vì 'apply for' + tên chương trình/vị trí. Loại A (apply to + tổ chức/đại học), C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q18",
+        "origNum": 18,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. ASEAN YOUTH VOLUNTEER PROGRAMME — CALL FOR APPLICATIONS\nAre you eager to represent Viet Nam and contribute to regional development? Apply now to join a team of young volunteers across Southeast Asia!\nWho Can Apply?\n• Young people who are (16) _________ for community projects and have strong communication skills.\n• Students who want to apply (17) _________ the programme should be ready to work in multicultural teams.\n• Participants will have the chance to develop their (18) _________ skills through group projects.\nApplication Rules:\n• All applicants (19) _________ submit an online form and attend an English interview before December 15.\n• You (20) _________ have previous international travel experience because full training will be provided before the trip.\n\n▶ Question 18: Choose the best option for blank (18).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q18-o1",
+            "origLetter": "A",
+            "text": "leadership",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (leadership) vì 'leadership skills' = kỹ năng lãnh đạo. Loại B (sự lây nhiễm), C (quyền riêng tư), D (phá rừng)."
+          },
+          {
+            "id": "dc-anh11-q18-o2",
+            "origLetter": "B",
+            "text": "infection",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q18-o3",
+            "origLetter": "C",
+            "text": "privacy",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q18-o4",
+            "origLetter": "D",
+            "text": "deforestation",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (leadership) vì 'leadership skills' = kỹ năng lãnh đạo. Loại B (sự lây nhiễm), C (quyền riêng tư), D (phá rừng)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q19",
+        "origNum": 19,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. ASEAN YOUTH VOLUNTEER PROGRAMME — CALL FOR APPLICATIONS\nAre you eager to represent Viet Nam and contribute to regional development? Apply now to join a team of young volunteers across Southeast Asia!\nWho Can Apply?\n• Young people who are (16) _________ for community projects and have strong communication skills.\n• Students who want to apply (17) _________ the programme should be ready to work in multicultural teams.\n• Participants will have the chance to develop their (18) _________ skills through group projects.\nApplication Rules:\n• All applicants (19) _________ submit an online form and attend an English interview before December 15.\n• You (20) _________ have previous international travel experience because full training will be provided before the trip.\n\n▶ Question 19: Choose the best option for blank (19).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q19-o1",
+            "origLetter": "A",
+            "text": "have to",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (have to) diễn tả thủ tục bắt buộc khi ứng tuyển. Loại B (không nên), C (cấm), D (không cần)."
+          },
+          {
+            "id": "dc-anh11-q19-o2",
+            "origLetter": "B",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q19-o3",
+            "origLetter": "C",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q19-o4",
+            "origLetter": "D",
+            "text": "don't have to",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (have to) diễn tả thủ tục bắt buộc khi ứng tuyển. Loại B (không nên), C (cấm), D (không cần)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q20",
+        "origNum": 20,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. ASEAN YOUTH VOLUNTEER PROGRAMME — CALL FOR APPLICATIONS\nAre you eager to represent Viet Nam and contribute to regional development? Apply now to join a team of young volunteers across Southeast Asia!\nWho Can Apply?\n• Young people who are (16) _________ for community projects and have strong communication skills.\n• Students who want to apply (17) _________ the programme should be ready to work in multicultural teams.\n• Participants will have the chance to develop their (18) _________ skills through group projects.\nApplication Rules:\n• All applicants (19) _________ submit an online form and attend an English interview before December 15.\n• You (20) _________ have previous international travel experience because full training will be provided before the trip.\n\n▶ Question 20: Choose the best option for blank (20).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q20-o1",
+            "origLetter": "A",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q20-o2",
+            "origLetter": "B",
+            "text": "don't have to",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (don't have to) vì sẽ được đào tạo đầy đủ trước chuyến đi nên không bắt buộc có kinh nghiệm trước. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q20-o3",
+            "origLetter": "C",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q20-o4",
+            "origLetter": "D",
+            "text": "must",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (don't have to) vì sẽ được đào tạo đầy đủ trước chuyến đi nên không bắt buộc có kinh nghiệm trước. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q21",
+        "origNum": 21,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. ASEAN CULTURAL & FOOD FESTIVAL\nCelebrate diversity with us this Sunday at the City Youth Centre! Come and enjoy a lively (21) _________ exchange with students from ten ASEAN countries.\nFestival Highlights:\n• Traditional music performances and folk games full (22) _________ energy and joy.\n• Live cooking booths where chefs share healthy dishes made from fresh (23) _________.\nVisitor Information:\n• Visitors (24) _________ try the traditional dishes at the booths and vote for their favourite ASEAN food.\n• For food safety reasons, guests (25) _________ bring outside pets into the cooking and dining areas.\n\n▶ Question 21: Choose the best option for blank (21).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q21-o1",
+            "origLetter": "A",
+            "text": "cultural",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (cultural) vì 'cultural exchange' = giao lưu văn hóa. Loại B (đều đặn), C (số), D (tái tạo)."
+          },
+          {
+            "id": "dc-anh11-q21-o2",
+            "origLetter": "B",
+            "text": "regular",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q21-o3",
+            "origLetter": "C",
+            "text": "digital",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q21-o4",
+            "origLetter": "D",
+            "text": "renewable",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (cultural) vì 'cultural exchange' = giao lưu văn hóa. Loại B (đều đặn), C (số), D (tái tạo)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q22",
+        "origNum": 22,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. ASEAN CULTURAL & FOOD FESTIVAL\nCelebrate diversity with us this Sunday at the City Youth Centre! Come and enjoy a lively (21) _________ exchange with students from ten ASEAN countries.\nFestival Highlights:\n• Traditional music performances and folk games full (22) _________ energy and joy.\n• Live cooking booths where chefs share healthy dishes made from fresh (23) _________.\nVisitor Information:\n• Visitors (24) _________ try the traditional dishes at the booths and vote for their favourite ASEAN food.\n• For food safety reasons, guests (25) _________ bring outside pets into the cooking and dining areas.\n\n▶ Question 22: Choose the best option for blank (22).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q22-o1",
+            "origLetter": "A",
+            "text": "with",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q22-o2",
+            "origLetter": "B",
+            "text": "of",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (of) vì 'full of energy and joy' = tràn đầy năng lượng và niềm vui. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q22-o3",
+            "origLetter": "C",
+            "text": "in",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q22-o4",
+            "origLetter": "D",
+            "text": "by",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (of) vì 'full of energy and joy' = tràn đầy năng lượng và niềm vui. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q23",
+        "origNum": 23,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. ASEAN CULTURAL & FOOD FESTIVAL\nCelebrate diversity with us this Sunday at the City Youth Centre! Come and enjoy a lively (21) _________ exchange with students from ten ASEAN countries.\nFestival Highlights:\n• Traditional music performances and folk games full (22) _________ energy and joy.\n• Live cooking booths where chefs share healthy dishes made from fresh (23) _________.\nVisitor Information:\n• Visitors (24) _________ try the traditional dishes at the booths and vote for their favourite ASEAN food.\n• For food safety reasons, guests (25) _________ bring outside pets into the cooking and dining areas.\n\n▶ Question 23: Choose the best option for blank (23).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q23-o1",
+            "origLetter": "A",
+            "text": "ingredients",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (ingredients) vì 'fresh ingredients' = nguyên liệu nấu ăn tươi sống. Loại B (mâu thuẫn), C (đề xuất), D (quan hệ)."
+          },
+          {
+            "id": "dc-anh11-q23-o2",
+            "origLetter": "B",
+            "text": "conflicts",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q23-o3",
+            "origLetter": "C",
+            "text": "proposals",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q23-o4",
+            "origLetter": "D",
+            "text": "relations",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (ingredients) vì 'fresh ingredients' = nguyên liệu nấu ăn tươi sống. Loại B (mâu thuẫn), C (đề xuất), D (quan hệ)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q24",
+        "origNum": 24,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. ASEAN CULTURAL & FOOD FESTIVAL\nCelebrate diversity with us this Sunday at the City Youth Centre! Come and enjoy a lively (21) _________ exchange with students from ten ASEAN countries.\nFestival Highlights:\n• Traditional music performances and folk games full (22) _________ energy and joy.\n• Live cooking booths where chefs share healthy dishes made from fresh (23) _________.\nVisitor Information:\n• Visitors (24) _________ try the traditional dishes at the booths and vote for their favourite ASEAN food.\n• For food safety reasons, guests (25) _________ bring outside pets into the cooking and dining areas.\n\n▶ Question 24: Choose the best option for blank (24).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q24-o1",
+            "origLetter": "A",
+            "text": "should",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (should) đưa ra gợi ý nên thử món truyền thống. Loại B, C, D vì trái ngữ cảnh."
+          },
+          {
+            "id": "dc-anh11-q24-o2",
+            "origLetter": "B",
+            "text": "mustn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q24-o3",
+            "origLetter": "C",
+            "text": "shouldn't",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q24-o4",
+            "origLetter": "D",
+            "text": "don't have to",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (should) đưa ra gợi ý nên thử món truyền thống. Loại B, C, D vì trái ngữ cảnh."
+        ]
+      },
+      {
+        "id": "dc-anh11-q25",
+        "origNum": 25,
+        "part": 1,
+        "chapter": "Phần I - Kiến thức ngôn ngữ 1 (Quảng cáo & Thông báo)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. ASEAN CULTURAL & FOOD FESTIVAL\nCelebrate diversity with us this Sunday at the City Youth Centre! Come and enjoy a lively (21) _________ exchange with students from ten ASEAN countries.\nFestival Highlights:\n• Traditional music performances and folk games full (22) _________ energy and joy.\n• Live cooking booths where chefs share healthy dishes made from fresh (23) _________.\nVisitor Information:\n• Visitors (24) _________ try the traditional dishes at the booths and vote for their favourite ASEAN food.\n• For food safety reasons, guests (25) _________ bring outside pets into the cooking and dining areas.\n\n▶ Question 25: Choose the best option for blank (25).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q25-o1",
+            "origLetter": "A",
+            "text": "don't have to",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q25-o2",
+            "origLetter": "B",
+            "text": "mustn't",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (mustn't) vì quy định cấm mang thú cưng để đảm bảo an toàn thực phẩm. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q25-o3",
+            "origLetter": "C",
+            "text": "have to",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q25-o4",
+            "origLetter": "D",
+            "text": "should",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (mustn't) vì quy định cấm mang thú cưng để đảm bảo an toàn thực phẩm. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q26",
+        "origNum": 26,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. JOIN OUR \"GREEN & SMART NEIGHBOURHOOD\" CAMPAIGN!\nAre you worried about climate change and rising temperatures? Our city is taking action to build a more (26) _________ future for both young and older generations.\nOur neighbourhood is much quieter and greener this year. Local authorities (27) _________ several busy roads into pedestrian zones and cycle paths, which directly improves residents' daily life. With more green areas, the urban centre now (28) _________ to all city dwellers.\nEvery resident can make a difference! By (29) _________ public transport instead of private vehicles, you can help reduce greenhouse gas emissions and slow down global warming.\n\n▶ Question 26: Choose the best option for blank (26).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q26-o1",
+            "origLetter": "A",
+            "text": "sustain",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q26-o2",
+            "origLetter": "B",
+            "text": "sustainable",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (sustainable) vì cần tính từ bổ nghĩa cho danh từ 'future'. Loại A (động từ), C (trạng từ), D (danh từ)."
+          },
+          {
+            "id": "dc-anh11-q26-o3",
+            "origLetter": "C",
+            "text": "sustainably",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q26-o4",
+            "origLetter": "D",
+            "text": "sustainability",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (sustainable) vì cần tính từ bổ nghĩa cho danh từ 'future'. Loại A (động từ), C (trạng từ), D (danh từ)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q27",
+        "origNum": 27,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. JOIN OUR \"GREEN & SMART NEIGHBOURHOOD\" CAMPAIGN!\nAre you worried about climate change and rising temperatures? Our city is taking action to build a more (26) _________ future for both young and older generations.\nOur neighbourhood is much quieter and greener this year. Local authorities (27) _________ several busy roads into pedestrian zones and cycle paths, which directly improves residents' daily life. With more green areas, the urban centre now (28) _________ to all city dwellers.\nEvery resident can make a difference! By (29) _________ public transport instead of private vehicles, you can help reduce greenhouse gas emissions and slow down global warming.\n\n▶ Question 27: Choose the best option for blank (27).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q27-o1",
+            "origLetter": "A",
+            "text": "turn",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q27-o2",
+            "origLetter": "B",
+            "text": "turned",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q27-o3",
+            "origLetter": "C",
+            "text": "have turned",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (have turned) vì hành động đã hoàn tất và để lại kết quả ở hiện tại ('much quieter and greener this year'). Loại A, B, D vì sai thì."
+          },
+          {
+            "id": "dc-anh11-q27-o4",
+            "origLetter": "D",
+            "text": "will turn",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (have turned) vì hành động đã hoàn tất và để lại kết quả ở hiện tại ('much quieter and greener this year'). Loại A, B, D vì sai thì."
+        ]
+      },
+      {
+        "id": "dc-anh11-q28",
+        "origNum": 28,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. JOIN OUR \"GREEN & SMART NEIGHBOURHOOD\" CAMPAIGN!\nAre you worried about climate change and rising temperatures? Our city is taking action to build a more (26) _________ future for both young and older generations.\nOur neighbourhood is much quieter and greener this year. Local authorities (27) _________ several busy roads into pedestrian zones and cycle paths, which directly improves residents' daily life. With more green areas, the urban centre now (28) _________ to all city dwellers.\nEvery resident can make a difference! By (29) _________ public transport instead of private vehicles, you can help reduce greenhouse gas emissions and slow down global warming.\n\n▶ Question 28: Choose the best option for blank (28).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q28-o1",
+            "origLetter": "A",
+            "text": "looks more peacefully",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q28-o2",
+            "origLetter": "B",
+            "text": "looks more peaceful",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (looks more peaceful) vì linking verb 'look' đi với tính từ và chủ ngữ số ít 'the urban centre'. Loại A (dùng trạng từ), C (tiếp diễn sai nghĩa), D (động từ số nhiều)."
+          },
+          {
+            "id": "dc-anh11-q28-o3",
+            "origLetter": "C",
+            "text": "is looking peaceful",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q28-o4",
+            "origLetter": "D",
+            "text": "look more peaceful",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (looks more peaceful) vì linking verb 'look' đi với tính từ và chủ ngữ số ít 'the urban centre'. Loại A (dùng trạng từ), C (tiếp diễn sai nghĩa), D (động từ số nhiều)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q29",
+        "origNum": 29,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "1. JOIN OUR \"GREEN & SMART NEIGHBOURHOOD\" CAMPAIGN!\nAre you worried about climate change and rising temperatures? Our city is taking action to build a more (26) _________ future for both young and older generations.\nOur neighbourhood is much quieter and greener this year. Local authorities (27) _________ several busy roads into pedestrian zones and cycle paths, which directly improves residents' daily life. With more green areas, the urban centre now (28) _________ to all city dwellers.\nEvery resident can make a difference! By (29) _________ public transport instead of private vehicles, you can help reduce greenhouse gas emissions and slow down global warming.\n\n▶ Question 29: Choose the best option for blank (29).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q29-o1",
+            "origLetter": "A",
+            "text": "use",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q29-o2",
+            "origLetter": "B",
+            "text": "to use",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q29-o3",
+            "origLetter": "C",
+            "text": "using",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (using) vì sau giới từ 'By' dùng V-ing. Loại A, B, D vì sai dạng động từ."
+          },
+          {
+            "id": "dc-anh11-q29-o4",
+            "origLetter": "D",
+            "text": "used",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (using) vì sau giới từ 'By' dùng V-ing. Loại A, B, D vì sai dạng động từ."
+        ]
+      },
+      {
+        "id": "dc-anh11-q30",
+        "origNum": 30,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SWITCH TO CLEAN ENERGY TODAY!\nBurning fossil fuels like coal and oil releases huge amounts of carbon dioxide into the atmosphere, which speeds up global warming. To protect our planet, we need to invest in (30) _________ energy sources such as solar and wind power.\n(31) _________ clean energy technologies are now more affordable, many households still depend on traditional electricity. (32) _________ solar panels on rooftops helps families cut down on monthly electricity bills and reduce their carbon footprint.\nOver the past decade, several local schools (33) _________ to solar power, setting a great example for the whole community.\n\n▶ Question 30: Choose the best option for blank (30).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q30-o1",
+            "origLetter": "A",
+            "text": "renew",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q30-o2",
+            "origLetter": "B",
+            "text": "renewable",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (renewable) vì 'renewable energy sources' = nguồn năng lượng tái tạo. Loại A (V), C (adv), D (N)."
+          },
+          {
+            "id": "dc-anh11-q30-o3",
+            "origLetter": "C",
+            "text": "renewably",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q30-o4",
+            "origLetter": "D",
+            "text": "renewal",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (renewable) vì 'renewable energy sources' = nguồn năng lượng tái tạo. Loại A (V), C (adv), D (N)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q31",
+        "origNum": 31,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SWITCH TO CLEAN ENERGY TODAY!\nBurning fossil fuels like coal and oil releases huge amounts of carbon dioxide into the atmosphere, which speeds up global warming. To protect our planet, we need to invest in (30) _________ energy sources such as solar and wind power.\n(31) _________ clean energy technologies are now more affordable, many households still depend on traditional electricity. (32) _________ solar panels on rooftops helps families cut down on monthly electricity bills and reduce their carbon footprint.\nOver the past decade, several local schools (33) _________ to solar power, setting a great example for the whole community.\n\n▶ Question 31: Choose the best option for blank (31).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q31-o1",
+            "origLetter": "A",
+            "text": "Because",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q31-o2",
+            "origLetter": "B",
+            "text": "Although",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (Although) nối hai mệnh đề tương phản (giá rẻ hơn nhưng vẫn phụ thuộc điện truyền thống). Loại A (nguyên nhân), C, D (kết quả)."
+          },
+          {
+            "id": "dc-anh11-q31-o3",
+            "origLetter": "C",
+            "text": "Therefore",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q31-o4",
+            "origLetter": "D",
+            "text": "So",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (Although) nối hai mệnh đề tương phản (giá rẻ hơn nhưng vẫn phụ thuộc điện truyền thống). Loại A (nguyên nhân), C, D (kết quả)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q32",
+        "origNum": 32,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SWITCH TO CLEAN ENERGY TODAY!\nBurning fossil fuels like coal and oil releases huge amounts of carbon dioxide into the atmosphere, which speeds up global warming. To protect our planet, we need to invest in (30) _________ energy sources such as solar and wind power.\n(31) _________ clean energy technologies are now more affordable, many households still depend on traditional electricity. (32) _________ solar panels on rooftops helps families cut down on monthly electricity bills and reduce their carbon footprint.\nOver the past decade, several local schools (33) _________ to solar power, setting a great example for the whole community.\n\n▶ Question 32: Choose the best option for blank (32).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q32-o1",
+            "origLetter": "A",
+            "text": "Install",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q32-o2",
+            "origLetter": "B",
+            "text": "Installed",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q32-o3",
+            "origLetter": "C",
+            "text": "Installing",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (Installing) là danh động từ làm chủ ngữ số ít cho động từ 'helps'. Loại A, B, D vì sai cấu trúc."
+          },
+          {
+            "id": "dc-anh11-q32-o4",
+            "origLetter": "D",
+            "text": "To installing",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (Installing) là danh động từ làm chủ ngữ số ít cho động từ 'helps'. Loại A, B, D vì sai cấu trúc."
+        ]
+      },
+      {
+        "id": "dc-anh11-q33",
+        "origNum": 33,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "2. SWITCH TO CLEAN ENERGY TODAY!\nBurning fossil fuels like coal and oil releases huge amounts of carbon dioxide into the atmosphere, which speeds up global warming. To protect our planet, we need to invest in (30) _________ energy sources such as solar and wind power.\n(31) _________ clean energy technologies are now more affordable, many households still depend on traditional electricity. (32) _________ solar panels on rooftops helps families cut down on monthly electricity bills and reduce their carbon footprint.\nOver the past decade, several local schools (33) _________ to solar power, setting a great example for the whole community.\n\n▶ Question 33: Choose the best option for blank (33).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q33-o1",
+            "origLetter": "A",
+            "text": "switched",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q33-o2",
+            "origLetter": "B",
+            "text": "have switched",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (have switched) vì dấu hiệu 'Over the past decade' dùng thì Hiện tại hoàn thành. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q33-o3",
+            "origLetter": "C",
+            "text": "switch",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q33-o4",
+            "origLetter": "D",
+            "text": "are switching",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (have switched) vì dấu hiệu 'Over the past decade' dùng thì Hiện tại hoàn thành. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q34",
+        "origNum": 34,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. WELCOME TO ECO-SMART DISTRICT!\nDesigned to improve quality of life, our new residential area uses smart sensors to manage traffic and waste (34) _________.\nWhen you walk through the central park, the air (35) _________ fresh and clean thanks to vertical gardens on every high-rise building. Smart street lights automatically adjust their brightness at night, (36) _________ energy waste is kept to a minimum.\nSince the district opened last month, thousands of young families (37) _________ about moving here to enjoy a modern lifestyle.\n\n▶ Question 34: Choose the best option for blank (34).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q34-o1",
+            "origLetter": "A",
+            "text": "efficient",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q34-o2",
+            "origLetter": "B",
+            "text": "efficiency",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q34-o3",
+            "origLetter": "C",
+            "text": "efficiently",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (efficiently) là trạng từ bổ nghĩa cho động từ 'manage'. Loại A (adj), B (N), D (trái nghĩa)."
+          },
+          {
+            "id": "dc-anh11-q34-o4",
+            "origLetter": "D",
+            "text": "inefficient",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (efficiently) là trạng từ bổ nghĩa cho động từ 'manage'. Loại A (adj), B (N), D (trái nghĩa)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q35",
+        "origNum": 35,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. WELCOME TO ECO-SMART DISTRICT!\nDesigned to improve quality of life, our new residential area uses smart sensors to manage traffic and waste (34) _________.\nWhen you walk through the central park, the air (35) _________ fresh and clean thanks to vertical gardens on every high-rise building. Smart street lights automatically adjust their brightness at night, (36) _________ energy waste is kept to a minimum.\nSince the district opened last month, thousands of young families (37) _________ about moving here to enjoy a modern lifestyle.\n\n▶ Question 35: Choose the best option for blank (35).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q35-o1",
+            "origLetter": "A",
+            "text": "is feeling",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q35-o2",
+            "origLetter": "B",
+            "text": "feels",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (feels) vì linking verb 'feel' chia hiện tại đơn với chủ ngữ số ít 'the air'. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q35-o3",
+            "origLetter": "C",
+            "text": "felt",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q35-o4",
+            "origLetter": "D",
+            "text": "feel",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (feels) vì linking verb 'feel' chia hiện tại đơn với chủ ngữ số ít 'the air'. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q36",
+        "origNum": 36,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. WELCOME TO ECO-SMART DISTRICT!\nDesigned to improve quality of life, our new residential area uses smart sensors to manage traffic and waste (34) _________.\nWhen you walk through the central park, the air (35) _________ fresh and clean thanks to vertical gardens on every high-rise building. Smart street lights automatically adjust their brightness at night, (36) _________ energy waste is kept to a minimum.\nSince the district opened last month, thousands of young families (37) _________ about moving here to enjoy a modern lifestyle.\n\n▶ Question 36: Choose the best option for blank (36).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q36-o1",
+            "origLetter": "A",
+            "text": "so",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (so) chỉ kết quả (đèn tự chỉnh độ sáng nên giảm lãng phí điện). Loại B (đối lập), C (lựa chọn), D (nhượng bộ)."
+          },
+          {
+            "id": "dc-anh11-q36-o2",
+            "origLetter": "B",
+            "text": "but",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q36-o3",
+            "origLetter": "C",
+            "text": "or",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q36-o4",
+            "origLetter": "D",
+            "text": "although",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (so) chỉ kết quả (đèn tự chỉnh độ sáng nên giảm lãng phí điện). Loại B (đối lập), C (lựa chọn), D (nhượng bộ)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q37",
+        "origNum": 37,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "3. WELCOME TO ECO-SMART DISTRICT!\nDesigned to improve quality of life, our new residential area uses smart sensors to manage traffic and waste (34) _________.\nWhen you walk through the central park, the air (35) _________ fresh and clean thanks to vertical gardens on every high-rise building. Smart street lights automatically adjust their brightness at night, (36) _________ energy waste is kept to a minimum.\nSince the district opened last month, thousands of young families (37) _________ about moving here to enjoy a modern lifestyle.\n\n▶ Question 37: Choose the best option for blank (37).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q37-o1",
+            "origLetter": "A",
+            "text": "thought",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q37-o2",
+            "origLetter": "B",
+            "text": "have thought",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (have thought) theo cấu trúc 'Since + QKĐ, HTHT'. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q37-o3",
+            "origLetter": "C",
+            "text": "are thinking",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q37-o4",
+            "origLetter": "D",
+            "text": "think",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (have thought) theo cấu trúc 'Since + QKĐ, HTHT'. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q38",
+        "origNum": 38,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. BRIDGE THE GENERATION GAP WORKSHOP\nDo you often have (38) _________ with your parents about screen time or clothes? Different generations grow up in different environments, so misunderstandings can easily happen.\nInstead of (39) _________ each other, parents and teenagers need open conversations. Currently, our school counsellor (40) _________ of organising weekly family talks to help both sides share their views calmly.\n(41) _________ the generation gap may seem hard to close, mutual respect and patience always bring families closer together.\n\n▶ Question 38: Choose the best option for blank (38).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q38-o1",
+            "origLetter": "A",
+            "text": "argue",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q38-o2",
+            "origLetter": "B",
+            "text": "arguments",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (arguments) vì cụm 'have arguments with sb' = tranh cãi với ai. Loại A (V), C (adj), D (adv)."
+          },
+          {
+            "id": "dc-anh11-q38-o3",
+            "origLetter": "C",
+            "text": "argumentative",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q38-o4",
+            "origLetter": "D",
+            "text": "arguably",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (arguments) vì cụm 'have arguments with sb' = tranh cãi với ai. Loại A (V), C (adj), D (adv)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q39",
+        "origNum": 39,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. BRIDGE THE GENERATION GAP WORKSHOP\nDo you often have (38) _________ with your parents about screen time or clothes? Different generations grow up in different environments, so misunderstandings can easily happen.\nInstead of (39) _________ each other, parents and teenagers need open conversations. Currently, our school counsellor (40) _________ of organising weekly family talks to help both sides share their views calmly.\n(41) _________ the generation gap may seem hard to close, mutual respect and patience always bring families closer together.\n\n▶ Question 39: Choose the best option for blank (39).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q39-o1",
+            "origLetter": "A",
+            "text": "blame",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q39-o2",
+            "origLetter": "B",
+            "text": "to blame",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q39-o3",
+            "origLetter": "C",
+            "text": "blaming",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (blaming) vì sau giới từ 'Instead of' dùng V-ing. Loại A, B, D."
+          },
+          {
+            "id": "dc-anh11-q39-o4",
+            "origLetter": "D",
+            "text": "blamed",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (blaming) vì sau giới từ 'Instead of' dùng V-ing. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q40",
+        "origNum": 40,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. BRIDGE THE GENERATION GAP WORKSHOP\nDo you often have (38) _________ with your parents about screen time or clothes? Different generations grow up in different environments, so misunderstandings can easily happen.\nInstead of (39) _________ each other, parents and teenagers need open conversations. Currently, our school counsellor (40) _________ of organising weekly family talks to help both sides share their views calmly.\n(41) _________ the generation gap may seem hard to close, mutual respect and patience always bring families closer together.\n\n▶ Question 40: Choose the best option for blank (40).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q40-o1",
+            "origLetter": "A",
+            "text": "thinks",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q40-o2",
+            "origLetter": "B",
+            "text": "is thinking",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (is thinking) vì 'think of + V-ing' (đang cân nhắc) + dấu hiệu 'Currently'. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q40-o3",
+            "origLetter": "C",
+            "text": "thought",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q40-o4",
+            "origLetter": "D",
+            "text": "has thought",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (is thinking) vì 'think of + V-ing' (đang cân nhắc) + dấu hiệu 'Currently'. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q41",
+        "origNum": 41,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "4. BRIDGE THE GENERATION GAP WORKSHOP\nDo you often have (38) _________ with your parents about screen time or clothes? Different generations grow up in different environments, so misunderstandings can easily happen.\nInstead of (39) _________ each other, parents and teenagers need open conversations. Currently, our school counsellor (40) _________ of organising weekly family talks to help both sides share their views calmly.\n(41) _________ the generation gap may seem hard to close, mutual respect and patience always bring families closer together.\n\n▶ Question 41: Choose the best option for blank (41).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q41-o1",
+            "origLetter": "A",
+            "text": "Because",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q41-o2",
+            "origLetter": "B",
+            "text": "Even though",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (Even though) nối hai mệnh đề tương phản. Loại A (vì), C (trừ khi), D (bởi vì/từ khi)."
+          },
+          {
+            "id": "dc-anh11-q41-o3",
+            "origLetter": "C",
+            "text": "Unless",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q41-o4",
+            "origLetter": "D",
+            "text": "Since",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (Even though) nối hai mệnh đề tương phản. Loại A (vì), C (trừ khi), D (bởi vì/từ khi)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q42",
+        "origNum": 42,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. STOP DEFORESTATION, SAVE OUR FUTURE\nForests absorb large amounts of carbon dioxide and keep the Earth's climate stable. However, illegal logging and clearing land for farming are causing (42) _________ damage to tropical forests.\n(43) _________ down trees for short-term profit destroys wildlife habitats and increases greenhouse gases.\nWhen forests disappear, the global temperature (44) _________ dangerously high, leading to extreme weather events.\nSince 2020, our youth volunteer group (45) _________ over 5,000 native trees in nearby areas to help restore the local balance.\n\n▶ Question 42: Choose the best option for blank (42).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q42-o1",
+            "origLetter": "A",
+            "text": "seriously",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q42-o2",
+            "origLetter": "B",
+            "text": "seriousness",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q42-o3",
+            "origLetter": "C",
+            "text": "serious",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C (serious) là tính từ bổ nghĩa cho danh từ 'damage'. Loại A, B, D."
+          },
+          {
+            "id": "dc-anh11-q42-o4",
+            "origLetter": "D",
+            "text": "more seriously",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C (serious) là tính từ bổ nghĩa cho danh từ 'damage'. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q43",
+        "origNum": 43,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. STOP DEFORESTATION, SAVE OUR FUTURE\nForests absorb large amounts of carbon dioxide and keep the Earth's climate stable. However, illegal logging and clearing land for farming are causing (42) _________ damage to tropical forests.\n(43) _________ down trees for short-term profit destroys wildlife habitats and increases greenhouse gases.\nWhen forests disappear, the global temperature (44) _________ dangerously high, leading to extreme weather events.\nSince 2020, our youth volunteer group (45) _________ over 5,000 native trees in nearby areas to help restore the local balance.\n\n▶ Question 43: Choose the best option for blank (43).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q43-o1",
+            "origLetter": "A",
+            "text": "Cut",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q43-o2",
+            "origLetter": "B",
+            "text": "Cutting",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (Cutting) là danh động từ làm chủ ngữ. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q43-o3",
+            "origLetter": "C",
+            "text": "To cut",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q43-o4",
+            "origLetter": "D",
+            "text": "Having cut",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (Cutting) là danh động từ làm chủ ngữ. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q44",
+        "origNum": 44,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. STOP DEFORESTATION, SAVE OUR FUTURE\nForests absorb large amounts of carbon dioxide and keep the Earth's climate stable. However, illegal logging and clearing land for farming are causing (42) _________ damage to tropical forests.\n(43) _________ down trees for short-term profit destroys wildlife habitats and increases greenhouse gases.\nWhen forests disappear, the global temperature (44) _________ dangerously high, leading to extreme weather events.\nSince 2020, our youth volunteer group (45) _________ over 5,000 native trees in nearby areas to help restore the local balance.\n\n▶ Question 44: Choose the best option for blank (44).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q44-o1",
+            "origLetter": "A",
+            "text": "grows",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (grows) diễn tả quy luật/sự thật hiển nhiên trong mệnh đề 'When'. Loại B, C, D."
+          },
+          {
+            "id": "dc-anh11-q44-o2",
+            "origLetter": "B",
+            "text": "is growing",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q44-o3",
+            "origLetter": "C",
+            "text": "grew",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q44-o4",
+            "origLetter": "D",
+            "text": "grow",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (grows) diễn tả quy luật/sự thật hiển nhiên trong mệnh đề 'When'. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q45",
+        "origNum": 45,
+        "part": 1,
+        "chapter": "Phần II - Kiến thức ngôn ngữ 2 (Tờ rơi & Chiến dịch)",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "5. STOP DEFORESTATION, SAVE OUR FUTURE\nForests absorb large amounts of carbon dioxide and keep the Earth's climate stable. However, illegal logging and clearing land for farming are causing (42) _________ damage to tropical forests.\n(43) _________ down trees for short-term profit destroys wildlife habitats and increases greenhouse gases.\nWhen forests disappear, the global temperature (44) _________ dangerously high, leading to extreme weather events.\nSince 2020, our youth volunteer group (45) _________ over 5,000 native trees in nearby areas to help restore the local balance.\n\n▶ Question 45: Choose the best option for blank (45).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q45-o1",
+            "origLetter": "A",
+            "text": "planted",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q45-o2",
+            "origLetter": "B",
+            "text": "has planted",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (has planted) vì 'Since 2020' → HTHT, chủ ngữ 'group' số ít. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q45-o3",
+            "origLetter": "C",
+            "text": "have planted",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q45-o4",
+            "origLetter": "D",
+            "text": "plants",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (has planted) vì 'Since 2020' → HTHT, chủ ngữ 'group' số ít. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q46",
+        "origNum": 46,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 46: Choose the best phrase/clause for blank (46).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q46-o1",
+            "origLetter": "A",
+            "text": "use modern technologies to improve residents' daily lives",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A vì phù hợp mục tiêu dùng công nghệ hiện đại nâng cao đời sống. Loại B, C, D vì đều mang nghĩa tiêu cực."
+          },
+          {
+            "id": "dc-anh11-q46-o2",
+            "origLetter": "B",
+            "text": "encourage more people to drive private cars to work",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q46-o3",
+            "origLetter": "C",
+            "text": "remove all green spaces and parks from city centres",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q46-o4",
+            "origLetter": "D",
+            "text": "increase traffic jams and air pollution during rush hours",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A vì phù hợp mục tiêu dùng công nghệ hiện đại nâng cao đời sống. Loại B, C, D vì đều mang nghĩa tiêu cực."
+        ]
+      },
+      {
+        "id": "dc-anh11-q47",
+        "origNum": 47,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 47: Choose the best phrase/clause for blank (47).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q47-o1",
+            "origLetter": "A",
+            "text": "help reduce harmful emissions and make the air cleaner",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A vì xe buýt điện và tàu điện ngầm giúp giảm khí thải. Loại B, C, D vì trái thực tế và ngữ cảnh."
+          },
+          {
+            "id": "dc-anh11-q47-o2",
+            "origLetter": "B",
+            "text": "produce huge amounts of smoke in crowded streets",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q47-o3",
+            "origLetter": "C",
+            "text": "force city dwellers to buy more expensive vehicles",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q47-o4",
+            "origLetter": "D",
+            "text": "make urban noise louder and more uncomfortable",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A vì xe buýt điện và tàu điện ngầm giúp giảm khí thải. Loại B, C, D vì trái thực tế và ngữ cảnh."
+        ]
+      },
+      {
+        "id": "dc-anh11-q48",
+        "origNum": 48,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 48: Choose the best phrase/clause for blank (48).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q48-o1",
+            "origLetter": "A",
+            "text": "However, turning an ordinary city into a smart one also brings several challenges.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A làm câu chuyển ý sang các thách thức (chi phí, quyền riêng tư) nêu ngay câu sau. Loại B, C, D vì lệch mạch."
+          },
+          {
+            "id": "dc-anh11-q48-o2",
+            "origLetter": "B",
+            "text": "Therefore, every resident already enjoys free underground train tickets today.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q48-o3",
+            "origLetter": "C",
+            "text": "For example, roof gardens can grow vegetables for all schools in the city.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q48-o4",
+            "origLetter": "D",
+            "text": "Moreover, tall skyscrapers always make neighbours feel closer to each other.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A làm câu chuyển ý sang các thách thức (chi phí, quyền riêng tư) nêu ngay câu sau. Loại B, C, D vì lệch mạch."
+        ]
+      },
+      {
+        "id": "dc-anh11-q49",
+        "origNum": 49,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 49: Choose the best phrase/clause for blank (49).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q49-o1",
+            "origLetter": "A",
+            "text": "To avoid making residents feel worried about their data",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A chỉ mục đích đúng với việc lắng nghe cư dân để tránh lo lắng về dữ liệu. Loại B, C, D vì sai logic."
+          },
+          {
+            "id": "dc-anh11-q49-o2",
+            "origLetter": "B",
+            "text": "Because of increasing the number of street cameras every year",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q49-o3",
+            "origLetter": "C",
+            "text": "Despite spending less money on public transport networks",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q49-o4",
+            "origLetter": "D",
+            "text": "Without listening to any complaints from local communities",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A chỉ mục đích đúng với việc lắng nghe cư dân để tránh lo lắng về dữ liệu. Loại B, C, D vì sai logic."
+        ]
+      },
+      {
+        "id": "dc-anh11-q50",
+        "origNum": 50,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 50: Choose the best phrase/clause for blank (50).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q50-o1",
+            "origLetter": "A",
+            "text": "Designed with both clean technology and respect for citizens' needs",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A dùng mệnh đề quá khứ phân từ (bị động) cùng chủ ngữ 'smart cities'. Loại B, C (chủ động sai nghĩa), D (lệch ý)."
+          },
+          {
+            "id": "dc-anh11-q50-o2",
+            "origLetter": "B",
+            "text": "Designing both clean technology and new rules for private cars",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q50-o3",
+            "origLetter": "C",
+            "text": "Having designed expensive skyscrapers in the city centre",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q50-o4",
+            "origLetter": "D",
+            "text": "To design more parking spaces for old petrol vehicles",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A dùng mệnh đề quá khứ phân từ (bị động) cùng chủ ngữ 'smart cities'. Loại B, C (chủ động sai nghĩa), D (lệch ý)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q51",
+        "origNum": 51,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 51: Choose the best phrase/clause for blank (51).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q51-o1",
+            "origLetter": "A",
+            "text": "have caused the Earth's average temperature to rise steadily",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A dùng HTHT khớp với 'Over the last hundred years'. Loại B, C, D vì sai thì/trái nghĩa."
+          },
+          {
+            "id": "dc-anh11-q51-o2",
+            "origLetter": "B",
+            "text": "caused the Earth's average temperature to drop last winter",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q51-o3",
+            "origLetter": "C",
+            "text": "are causing polar ice caps to freeze much more quickly",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q51-o4",
+            "origLetter": "D",
+            "text": "will stop fossil fuels from releasing carbon dioxide",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A dùng HTHT khớp với 'Over the last hundred years'. Loại B, C, D vì sai thì/trái nghĩa."
+        ]
+      },
+      {
+        "id": "dc-anh11-q52",
+        "origNum": 52,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 52: Choose the best phrase/clause for blank (52).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q52-o1",
+            "origLetter": "A",
+            "text": "they absorb carbon dioxide from the air as they grow",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A vì cây xanh hấp thụ CO₂ khi phát triển. Loại B, C, D vì sai kiến thức khoa học."
+          },
+          {
+            "id": "dc-anh11-q52-o2",
+            "origLetter": "B",
+            "text": "they produce large amounts of methane in landfills",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q52-o3",
+            "origLetter": "C",
+            "text": "they release black carbon onto snow in polar regions",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q52-o4",
+            "origLetter": "D",
+            "text": "they burn fossil fuels to create heat for farming",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A vì cây xanh hấp thụ CO₂ khi phát triển. Loại B, C, D vì sai kiến thức khoa học."
+        ]
+      },
+      {
+        "id": "dc-anh11-q53",
+        "origNum": 53,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 53: Choose the best phrase/clause for blank (53).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q53-o1",
+            "origLetter": "A",
+            "text": "As a result, the planet is warming up and causing serious damage to nature.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A chỉ hệ quả nối tiếp với hiện tượng băng tan, nước biển dâng. Loại B, C, D vì trái nghĩa."
+          },
+          {
+            "id": "dc-anh11-q53-o2",
+            "origLetter": "B",
+            "text": "In contrast, coastal communities are becoming safer from sudden floods.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q53-o3",
+            "origLetter": "C",
+            "text": "However, burning crop waste in open fields helps cool down the atmosphere.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q53-o4",
+            "origLetter": "D",
+            "text": "For instance, many farmers prefer using wind power to grow rice.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A chỉ hệ quả nối tiếp với hiện tượng băng tan, nước biển dâng. Loại B, C, D vì trái nghĩa."
+        ]
+      },
+      {
+        "id": "dc-anh11-q54",
+        "origNum": 54,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 54: Choose the best phrase/clause for blank (54).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q54-o1",
+            "origLetter": "A",
+            "text": "Concerned about the serious consequences of climate change",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A là phân từ quá khứ diễn tả tâm trạng/lí do của 'world leaders'. Loại B, C, D vì sai ngữ pháp/nghĩa."
+          },
+          {
+            "id": "dc-anh11-q54-o2",
+            "origLetter": "B",
+            "text": "Concerning the high price of solar panels in rural villages",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q54-o3",
+            "origLetter": "C",
+            "text": "Having concerned local farmers about using natural fertiliser",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q54-o4",
+            "origLetter": "D",
+            "text": "To concern students with the history of coal power plants",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A là phân từ quá khứ diễn tả tâm trạng/lí do của 'world leaders'. Loại B, C, D vì sai ngữ pháp/nghĩa."
+        ]
+      },
+      {
+        "id": "dc-anh11-q55",
+        "origNum": 55,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 55: Choose the best phrase/clause for blank (55).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q55-o1",
+            "origLetter": "A",
+            "text": "saving electricity, recycling waste, and cycling to school",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A là chuỗi V-ing sau 'such as' nêu thói quen xanh tích cực. Loại B, C (tiêu cực), D (sai dạng V-ed)."
+          },
+          {
+            "id": "dc-anh11-q55-o2",
+            "origLetter": "B",
+            "text": "to waste clean water and leave lights on all night",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q55-o3",
+            "origLetter": "C",
+            "text": "cutting down old trees and burning plastic rubbish outdoors",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q55-o4",
+            "origLetter": "D",
+            "text": "bought more petrol cars for short trips in the city",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A là chuỗi V-ing sau 'such as' nêu thói quen xanh tích cực. Loại B, C (tiêu cực), D (sai dạng V-ed)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q56",
+        "origNum": 56,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 56: Choose the best phrase/clause for blank (56).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q56-o1",
+            "origLetter": "A",
+            "text": "not only technologically smart but also environmentally sustainable",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A thể hiện mục tiêu thành phố thông minh và bền vững. Loại B, C, D vì tiêu cực."
+          },
+          {
+            "id": "dc-anh11-q56-o2",
+            "origLetter": "B",
+            "text": "too crowded for families to live and work comfortably",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q56-o3",
+            "origLetter": "C",
+            "text": "completely dependent on coal and traditional oil power plants",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q56-o4",
+            "origLetter": "D",
+            "text": "unable to support public transport or green energy projects",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A thể hiện mục tiêu thành phố thông minh và bền vững. Loại B, C, D vì tiêu cực."
+        ]
+      },
+      {
+        "id": "dc-anh11-q57",
+        "origNum": 57,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 57: Choose the best phrase/clause for blank (57).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q57-o1",
+            "origLetter": "A",
+            "text": "introducing digital services that make daily travel more convenient",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A nối song song V-ing với 'upgrading old infrastructure'. Loại B, C, D vì sai cấu trúc và nghĩa."
+          },
+          {
+            "id": "dc-anh11-q57-o2",
+            "origLetter": "B",
+            "text": "to close down all pedestrian zones in residential neighbourhoods",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q57-o3",
+            "origLetter": "C",
+            "text": "damaged green parks to build wider roads for private cars",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q57-o4",
+            "origLetter": "D",
+            "text": "having stopped local residents from using public transport apps",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A nối song song V-ing với 'upgrading old infrastructure'. Loại B, C, D vì sai cấu trúc và nghĩa."
+        ]
+      },
+      {
+        "id": "dc-anh11-q58",
+        "origNum": 58,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 58: Choose the best phrase/clause for blank (58).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q58-o1",
+            "origLetter": "A",
+            "text": "These practical tools save time and help reduce unnecessary energy waste.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A quy chiếu 'These practical tools' cho các ứng dụng di động ở câu trước. Loại B, C, D vì mâu thuẫn."
+          },
+          {
+            "id": "dc-anh11-q58-o2",
+            "origLetter": "B",
+            "text": "However, most citizens refuse to learn how to ride bicycles to work.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q58-o3",
+            "origLetter": "C",
+            "text": "As a result, traffic jams have become twice as bad as before.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q58-o4",
+            "origLetter": "D",
+            "text": "Meanwhile, older people are not allowed to enter public squares.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A quy chiếu 'These practical tools' cho các ứng dụng di động ở câu trước. Loại B, C, D vì mâu thuẫn."
+        ]
+      },
+      {
+        "id": "dc-anh11-q59",
+        "origNum": 59,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 59: Choose the best phrase/clause for blank (59).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q59-o1",
+            "origLetter": "A",
+            "text": "must design clear and user-friendly systems alongside free training",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A hợp với mệnh đề mục đích 'both young and older generations can use smart services easily'. Loại B, C, D."
+          },
+          {
+            "id": "dc-anh11-q59-o2",
+            "origLetter": "B",
+            "text": "mustn't allow older residents to take part in community activities",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q59-o3",
+            "origLetter": "C",
+            "text": "don't have to care about whether older generations can use apps",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q59-o4",
+            "origLetter": "D",
+            "text": "shouldn't improve public transport for people living in suburbs",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A hợp với mệnh đề mục đích 'both young and older generations can use smart services easily'. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q60",
+        "origNum": 60,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 60: Choose the best phrase/clause for blank (60).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q60-o1",
+            "origLetter": "A",
+            "text": "Combining green infrastructure with strong regional cooperation",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A dùng hiện tại phân từ chủ động phù hợp chủ ngữ 'ASEAN cities'. Loại B, C, D vì sai nghĩa."
+          },
+          {
+            "id": "dc-anh11-q60-o2",
+            "origLetter": "B",
+            "text": "Combined with too much coal and heavy traffic on the roads",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q60-o3",
+            "origLetter": "C",
+            "text": "Having combined fewer buses with higher ticket prices",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q60-o4",
+            "origLetter": "D",
+            "text": "To combine less public space with more air pollution",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A dùng hiện tại phân từ chủ động phù hợp chủ ngữ 'ASEAN cities'. Loại B, C, D vì sai nghĩa."
+        ]
+      },
+      {
+        "id": "dc-anh11-q61",
+        "origNum": 61,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 61: Choose the best phrase/clause for blank (61).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q61-o1",
+            "origLetter": "A",
+            "text": "helps cool down polar oceans and stop sea levels from rising",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q61-o2",
+            "origLetter": "B",
+            "text": "has an even stronger warming effect on the Earth's climate",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B vì khí methane gây hiệu ứng ấm lên mạnh hơn CO₂. Loại A, C, D vì sai sự thật khoa học."
+          },
+          {
+            "id": "dc-anh11-q61-o3",
+            "origLetter": "C",
+            "text": "comes mainly from solar panels and wind power plants",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q61-o4",
+            "origLetter": "D",
+            "text": "turns harmful pollutants into clean oxygen in the air",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B vì khí methane gây hiệu ứng ấm lên mạnh hơn CO₂. Loại A, C, D vì sai sự thật khoa học."
+        ]
+      },
+      {
+        "id": "dc-anh11-q62",
+        "origNum": 62,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 62: Choose the best phrase/clause for blank (62).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q62-o1",
+            "origLetter": "A",
+            "text": "to throw more plastic and food rubbish into open fields",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q62-o2",
+            "origLetter": "B",
+            "text": "burnt leftover crop waste without any safety controls",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q62-o3",
+            "origLetter": "C",
+            "text": "to build larger coal power plants near residential areas",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q62-o4",
+            "origLetter": "D",
+            "text": "sorting food waste at home and turning it into clean energy",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng là D (V-ing sau giới từ 'on') khớp với ý câu sau về biến rác thực phẩm thành điện sạch. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Đúng là D (V-ing sau giới từ 'on') khớp với ý câu sau về biến rác thực phẩm thành điện sạch. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-anh11-q63",
+        "origNum": 63,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 63: Choose the best phrase/clause for blank (63).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q63-o1",
+            "origLetter": "A",
+            "text": "In several countries, organic rubbish is collected separately to produce biogas.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A khớp trực tiếp với cụm 'This process' ở câu sau. Loại B, C, D vì trái mạch."
+          },
+          {
+            "id": "dc-anh11-q63-o2",
+            "origLetter": "B",
+            "text": "However, methane from landfills cannot be controlled by modern technology.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q63-o3",
+            "origLetter": "C",
+            "text": "Therefore, most cities have stopped recycling food waste in recent years.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q63-o4",
+            "origLetter": "D",
+            "text": "For example, burning coal at home is the cleanest way to cook meals.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A khớp trực tiếp với cụm 'This process' ở câu sau. Loại B, C, D vì trái mạch."
+        ]
+      },
+      {
+        "id": "dc-anh11-q64",
+        "origNum": 64,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 64: Choose the best phrase/clause for blank (64).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q64-o1",
+            "origLetter": "A",
+            "text": "mustn't be encouraged in schools or local communities",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q64-o2",
+            "origLetter": "B",
+            "text": "cannot make any difference to the Earth's average temperature",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q64-o3",
+            "origLetter": "C",
+            "text": "can reduce methane emissions and slow global warming in a relatively short time",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C hợp lý do methane tồn tại trong khí quyển ngắn hơn CO₂. Loại A, B, D vì trái nghĩa."
+          },
+          {
+            "id": "dc-anh11-q64-o4",
+            "origLetter": "D",
+            "text": "should increase the amount of organic waste in landfills",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C hợp lý do methane tồn tại trong khí quyển ngắn hơn CO₂. Loại A, B, D vì trái nghĩa."
+        ]
+      },
+      {
+        "id": "dc-anh11-q65",
+        "origNum": 65,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 65: Choose the best phrase/clause for blank (65).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q65-o1",
+            "origLetter": "A",
+            "text": "Reducing daily food waste and supporting recycling programmes",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A dùng mệnh đề V-ing chủ động cùng chủ ngữ 'communities'. Loại B, C, D vì sai nghĩa/cấu trúc."
+          },
+          {
+            "id": "dc-anh11-q65-o2",
+            "origLetter": "B",
+            "text": "Reduced daily food waste by throwing everything into landfills",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q65-o3",
+            "origLetter": "C",
+            "text": "Having wasted more electricity and clean water every day",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q65-o4",
+            "origLetter": "D",
+            "text": "To reduce fewer greenhouse gases in coastal areas",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A dùng mệnh đề V-ing chủ động cùng chủ ngữ 'communities'. Loại B, C, D vì sai nghĩa/cấu trúc."
+        ]
+      },
+      {
+        "id": "dc-anh11-q66",
+        "origNum": 66,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 66: Choose the best phrase/clause for blank (66).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q66-o1",
+            "origLetter": "A",
+            "text": "clean solar power and wind energy projects",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q66-o2",
+            "origLetter": "B",
+            "text": "peaceful bike lanes and green roof gardens",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q66-o3",
+            "origLetter": "C",
+            "text": "lower temperatures and fresher air every summer",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q66-o4",
+            "origLetter": "D",
+            "text": "higher sea levels and more frequent floods during storms",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng là D nêu rủi ro thực tế với đô thị ven biển (nước biển dâng, ngập lụt). Loại A, B, C vì tích cực."
+          }
+        ],
+        "steps": [
+          "Đúng là D nêu rủi ro thực tế với đô thị ven biển (nước biển dâng, ngập lụt). Loại A, B, C vì tích cực."
+        ]
+      },
+      {
+        "id": "dc-anh11-q67",
+        "origNum": 67,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 67: Choose the best phrase/clause for blank (67).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q67-o1",
+            "origLetter": "A",
+            "text": "greener and feel noticeably cooler during hot summer days",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A dùng đúng cấu trúc 'look/feel + tính từ' và đúng nghĩa tích cực. Loại B (sai trạng từ), C, D (tiêu cực)."
+          },
+          {
+            "id": "dc-anh11-q67-o2",
+            "origLetter": "B",
+            "text": "more greenly and feel extremely uncomfortably in summer",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q67-o3",
+            "origLetter": "C",
+            "text": "dangerously hotter and cause more heat-related illnesses",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q67-o4",
+            "origLetter": "D",
+            "text": "expensively and noisily for people living near parks",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A dùng đúng cấu trúc 'look/feel + tính từ' và đúng nghĩa tích cực. Loại B (sai trạng từ), C, D (tiêu cực)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q68",
+        "origNum": 68,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 68: Choose the best phrase/clause for blank (68).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q68-o1",
+            "origLetter": "A",
+            "text": "However, heavy storms always destroy all roof gardens in the city.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q68-o2",
+            "origLetter": "B",
+            "text": "Therefore, city planners have decided to remove trees from avenues.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q68-o3",
+            "origLetter": "C",
+            "text": "These nature-based designs also help protect streets from sudden flooding.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng là C liên kết trực tiếp với ý công viên và mặt đường thấm nước mưa ở câu sau. Loại A, B, D."
+          },
+          {
+            "id": "dc-anh11-q68-o4",
+            "origLetter": "D",
+            "text": "For example, underground stations are closed whenever it rains lightly.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là C liên kết trực tiếp với ý công viên và mặt đường thấm nước mưa ở câu sau. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q69",
+        "origNum": 69,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 69: Choose the best phrase/clause for blank (69).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q69-o1",
+            "origLetter": "A",
+            "text": "upgraded their drainage systems and planted thousands of urban trees",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q69-o2",
+            "origLetter": "B",
+            "text": "have upgraded their drainage systems and planted thousands of urban trees",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B chia thì HTHT theo dấu hiệu 'In recent years'. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q69-o3",
+            "origLetter": "C",
+            "text": "are stopping all green projects since two years ago",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q69-o4",
+            "origLetter": "D",
+            "text": "will damage coastal parks before the rainy season starts",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B chia thì HTHT theo dấu hiệu 'In recent years'. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q70",
+        "origNum": 70,
+        "part": 1,
+        "chapter": "Phần III - Cloze Test (Đọc điền cụm từ & mệnh đề)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Bài 1 (Câu 46–50): Smart Cities\nMany big cities around the world are becoming overcrowded, which puts heavy pressure on roads, housing, and the environment. To solve these problems, urban planners are designing smart cities that (46) _________. In these modern urban centres, sensors and cameras are installed along streets to collect real-time data on traffic flow and energy use. When roads get busy during rush hours, smart traffic lights automatically adjust waiting times so that vehicles can move more smoothly.\nIn addition to technology, future cities focus strongly on green living. Electric buses and underground trains (47) _________, encouraging residents to leave their private cars at home. Roof gardens and large parks are also built on and around high-rise buildings to cool down the air and improve public health. (48) _________. Building advanced infrastructure costs a huge amount of money, and some citizens worry that public cameras might threaten their personal privacy.\n(49) _________, governments need to listen carefully to residents' opinions when developing new urban systems. (50) _________, smart cities can become both technologically efficient and truly liveable for every generation.\n\n▶ Question 70: Choose the best phrase/clause for blank (70).",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q70-o1",
+            "origLetter": "A",
+            "text": "Protecting by fewer parks and wider petrol highways",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q70-o2",
+            "origLetter": "B",
+            "text": "Having protected more coal factories along the coast",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q70-o3",
+            "origLetter": "C",
+            "text": "To protect higher greenhouse gas emissions every winter",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q70-o4",
+            "origLetter": "D",
+            "text": "Protected by green infrastructure and smart early-warning sensors",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng là D dùng mệnh đề quá khứ phân từ bị động hợp chủ ngữ 'future cities'. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Đúng là D dùng mệnh đề quá khứ phân từ bị động hợp chủ ngữ 'future cities'. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-anh11-q71",
+        "origNum": 71,
+        "part": 1,
+        "chapter": "Phần IV - Reading Comprehension (Đọc hiểu)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "In many Asian American families, the generation gap can feel especially wide because of deep cultural differences between parents and children. First-generation parents often grew up in traditional societies where respect for elders, strong family duty, and academic achievement are top priorities. They usually work very hard every day to provide a stable and comfortable life for their children, and they often expect them to follow traditional, well-respected paths in higher education, medicine, engineering, and future professional careers.\nHowever, their children, who are born or raised in the United States, are strongly influenced by modern American culture, which strongly emphasizes individual freedom, independent decision-making, personal choice, and open self-expression in everyday life. As a result, serious misunderstandings frequently occur between parents and teens over dating, leisure hobbies, clothing styles, or living independently after high school. Family psychologists advise both generations to be patient and empathetic: parents should try to understand their children's social world and pressures, while teenagers should deeply appreciate their parents' hard work and sacrifices, share their thoughts calmly, and listen carefully to their family advice with genuine love and respect.\n\n▶ Question 71: Where did first-generation parents in Asian American families often grow up?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q71-o1",
+            "origLetter": "A",
+            "text": "In traditional societies",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A theo dẫn chứng đoạn 1: 'First-generation parents often grew up in traditional societies...'. Loại B, C, D vì không có trong bài."
+          },
+          {
+            "id": "dc-anh11-q71-o2",
+            "origLetter": "B",
+            "text": "In European cities",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q71-o3",
+            "origLetter": "C",
+            "text": "In American suburbs",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q71-o4",
+            "origLetter": "D",
+            "text": "In international schools",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A theo dẫn chứng đoạn 1: 'First-generation parents often grew up in traditional societies...'. Loại B, C, D vì không có trong bài."
+        ]
+      },
+      {
+        "id": "dc-anh11-q72",
+        "origNum": 72,
+        "part": 1,
+        "chapter": "Phần IV - Reading Comprehension (Đọc hiểu)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "In many Asian American families, the generation gap can feel especially wide because of deep cultural differences between parents and children. First-generation parents often grew up in traditional societies where respect for elders, strong family duty, and academic achievement are top priorities. They usually work very hard every day to provide a stable and comfortable life for their children, and they often expect them to follow traditional, well-respected paths in higher education, medicine, engineering, and future professional careers.\nHowever, their children, who are born or raised in the United States, are strongly influenced by modern American culture, which strongly emphasizes individual freedom, independent decision-making, personal choice, and open self-expression in everyday life. As a result, serious misunderstandings frequently occur between parents and teens over dating, leisure hobbies, clothing styles, or living independently after high school. Family psychologists advise both generations to be patient and empathetic: parents should try to understand their children's social world and pressures, while teenagers should deeply appreciate their parents' hard work and sacrifices, share their thoughts calmly, and listen carefully to their family advice with genuine love and respect.\n\n▶ Question 72: What does American culture emphasize according to the passage?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q72-o1",
+            "origLetter": "A",
+            "text": "Strict family duty",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q72-o2",
+            "origLetter": "B",
+            "text": "Individual freedom and self-expression",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B theo đoạn 2: '...emphasizes individual freedom, independent decision-making, personal choice, and open self-expression...'. Loại A, C (giá trị truyền thống), D."
+          },
+          {
+            "id": "dc-anh11-q72-o3",
+            "origLetter": "C",
+            "text": "Obeying elders without question",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q72-o4",
+            "origLetter": "D",
+            "text": "Avoiding modern hobbies",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B theo đoạn 2: '...emphasizes individual freedom, independent decision-making, personal choice, and open self-expression...'. Loại A, C (giá trị truyền thống), D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q73",
+        "origNum": 73,
+        "part": 1,
+        "chapter": "Phần IV - Reading Comprehension (Đọc hiểu)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "In many Asian American families, the generation gap can feel especially wide because of deep cultural differences between parents and children. First-generation parents often grew up in traditional societies where respect for elders, strong family duty, and academic achievement are top priorities. They usually work very hard every day to provide a stable and comfortable life for their children, and they often expect them to follow traditional, well-respected paths in higher education, medicine, engineering, and future professional careers.\nHowever, their children, who are born or raised in the United States, are strongly influenced by modern American culture, which strongly emphasizes individual freedom, independent decision-making, personal choice, and open self-expression in everyday life. As a result, serious misunderstandings frequently occur between parents and teens over dating, leisure hobbies, clothing styles, or living independently after high school. Family psychologists advise both generations to be patient and empathetic: parents should try to understand their children's social world and pressures, while teenagers should deeply appreciate their parents' hard work and sacrifices, share their thoughts calmly, and listen carefully to their family advice with genuine love and respect.\n\n▶ Question 73: The word \"respect\" in paragraph 1 is closest in meaning to _________.",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q73-o1",
+            "origLetter": "A",
+            "text": "anger",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q73-o2",
+            "origLetter": "B",
+            "text": "admiration and politeness",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B vì 'respect' = sự kính trọng, tôn trọng (tương đồng với 'admiration and politeness'). Loại A (giận dữ), C (bất đồng), D (bất cẩn)."
+          },
+          {
+            "id": "dc-anh11-q73-o3",
+            "origLetter": "C",
+            "text": "disagreement",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q73-o4",
+            "origLetter": "D",
+            "text": "carelessness",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B vì 'respect' = sự kính trọng, tôn trọng (tương đồng với 'admiration and politeness'). Loại A (giận dữ), C (bất đồng), D (bất cẩn)."
+        ]
+      },
+      {
+        "id": "dc-anh11-q74",
+        "origNum": 74,
+        "part": 1,
+        "chapter": "Phần IV - Reading Comprehension (Đọc hiểu)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "In many Asian American families, the generation gap can feel especially wide because of deep cultural differences between parents and children. First-generation parents often grew up in traditional societies where respect for elders, strong family duty, and academic achievement are top priorities. They usually work very hard every day to provide a stable and comfortable life for their children, and they often expect them to follow traditional, well-respected paths in higher education, medicine, engineering, and future professional careers.\nHowever, their children, who are born or raised in the United States, are strongly influenced by modern American culture, which strongly emphasizes individual freedom, independent decision-making, personal choice, and open self-expression in everyday life. As a result, serious misunderstandings frequently occur between parents and teens over dating, leisure hobbies, clothing styles, or living independently after high school. Family psychologists advise both generations to be patient and empathetic: parents should try to understand their children's social world and pressures, while teenagers should deeply appreciate their parents' hard work and sacrifices, share their thoughts calmly, and listen carefully to their family advice with genuine love and respect.\n\n▶ Question 74: The word \"their\" in paragraph 2 refers to _________.",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q74-o1",
+            "origLetter": "A",
+            "text": "psychologists'",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q74-o2",
+            "origLetter": "B",
+            "text": "parents'",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B vì 'their children' đầu đoạn 2 nối tiếp đối tượng 'First-generation parents' của đoạn 1. Loại A, C, D."
+          },
+          {
+            "id": "dc-anh11-q74-o3",
+            "origLetter": "C",
+            "text": "elders'",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q74-o4",
+            "origLetter": "D",
+            "text": "teachers'",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B vì 'their children' đầu đoạn 2 nối tiếp đối tượng 'First-generation parents' của đoạn 1. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-anh11-q75",
+        "origNum": 75,
+        "part": 1,
+        "chapter": "Phần IV - Reading Comprehension (Đọc hiểu)",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "In many Asian American families, the generation gap can feel especially wide because of deep cultural differences between parents and children. First-generation parents often grew up in traditional societies where respect for elders, strong family duty, and academic achievement are top priorities. They usually work very hard every day to provide a stable and comfortable life for their children, and they often expect them to follow traditional, well-respected paths in higher education, medicine, engineering, and future professional careers.\nHowever, their children, who are born or raised in the United States, are strongly influenced by modern American culture, which strongly emphasizes individual freedom, independent decision-making, personal choice, and open self-expression in everyday life. As a result, serious misunderstandings frequently occur between parents and teens over dating, leisure hobbies, clothing styles, or living independently after high school. Family psychologists advise both generations to be patient and empathetic: parents should try to understand their children's social world and pressures, while teenagers should deeply appreciate their parents' hard work and sacrifices, share their thoughts calmly, and listen carefully to their family advice with genuine love and respect.\n\n▶ Question 75: What is the main purpose of the passage?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q75-o1",
+            "origLetter": "A",
+            "text": "To explain why cultural differences widen the generation gap in Asian American families and how to manage it.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A vì bao quát cả nguyên nhân (đoạn 1–2) lẫn lời khuyên giải quyết (cuối đoạn 2). Loại B, C, D vì sai ý chính."
+          },
+          {
+            "id": "dc-anh11-q75-o2",
+            "origLetter": "B",
+            "text": "To persuade teenagers to leave their families early.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q75-o3",
+            "origLetter": "C",
+            "text": "To compare American schools with Asian schools.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q75-o4",
+            "origLetter": "D",
+            "text": "To argue that traditional values are no longer useful.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A vì bao quát cả nguyên nhân (đoạn 1–2) lẫn lời khuyên giải quyết (cuối đoạn 2). Loại B, C, D vì sai ý chính."
+        ]
+      },
+      {
+        "id": "dc-anh11-q76",
+        "origNum": 76,
+        "part": 1,
+        "chapter": "Phần V - Sắp xếp hội thoại & Lá thư",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Arrange the following utterances/sentences to make a meaningful exchange or letter:\na. Nam: I've started jogging for 30 minutes every morning and eating more vegetables.\nb. Lan: You look so energetic lately, Nam! What's your secret?\nc. Lan: That's awesome! I should try that routine too.",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q76-o1",
+            "origLetter": "A",
+            "text": "b - a - c",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (b - a - c): b (Lan hỏi bí quyết) → a (Nam trả lời) → c (Lan khen và muốn thử). Các thứ tự khác sai mạch hỏi–đáp."
+          },
+          {
+            "id": "dc-anh11-q76-o2",
+            "origLetter": "B",
+            "text": "a - b - c",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q76-o3",
+            "origLetter": "C",
+            "text": "c - a - b",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q76-o4",
+            "origLetter": "D",
+            "text": "b - c - a",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (b - a - c): b (Lan hỏi bí quyết) → a (Nam trả lời) → c (Lan khen và muốn thử). Các thứ tự khác sai mạch hỏi–đáp."
+        ]
+      },
+      {
+        "id": "dc-anh11-q77",
+        "origNum": 77,
+        "part": 1,
+        "chapter": "Phần V - Sắp xếp hội thoại & Lá thư",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Arrange the following utterances/sentences to make a meaningful exchange or letter:\na. Dad: Okay, you can go, but you must be home by 9:30 p.m.\nb. Minh: Dad, is it okay if I go to Lan's birthday party this Saturday evening?\nc. Minh: Thank you, Dad! I promise I'll be back on time.",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q77-o1",
+            "origLetter": "A",
+            "text": "a - b - c",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q77-o2",
+            "origLetter": "B",
+            "text": "b - a - c",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (b - a - c): b (Minh xin phép) → a (Bố đồng ý kèm điều kiện) → c (Minh cảm ơn và hứa). Các thứ tự khác ngược trình tự."
+          },
+          {
+            "id": "dc-anh11-q77-o3",
+            "origLetter": "C",
+            "text": "b - c - a",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q77-o4",
+            "origLetter": "D",
+            "text": "c - a - b",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (b - a - c): b (Minh xin phép) → a (Bố đồng ý kèm điều kiện) → c (Minh cảm ơn và hứa). Các thứ tự khác ngược trình tự."
+        ]
+      },
+      {
+        "id": "dc-anh11-q78",
+        "origNum": 78,
+        "part": 1,
+        "chapter": "Phần V - Sắp xếp hội thoại & Lá thư",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Arrange the following utterances/sentences to make a meaningful exchange or letter:\na. Mai: I'm not really sure, but I think smart sensors will definitely reduce traffic jams.\nb. Tom: Do you think life in a smart city will be completely stress-free?\nc. Tom: Good point, though we'll also need to care about data privacy.",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q78-o1",
+            "origLetter": "A",
+            "text": "b - a - c",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng là A (b - a - c): b (Tom đặt câu hỏi) → a (Mai trả lời) → c (Tom đồng tình và bổ sung ý). Các thứ tự khác không hợp lí."
+          },
+          {
+            "id": "dc-anh11-q78-o2",
+            "origLetter": "B",
+            "text": "a - b - c",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q78-o3",
+            "origLetter": "C",
+            "text": "b - c - a",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q78-o4",
+            "origLetter": "D",
+            "text": "c - b - a",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là A (b - a - c): b (Tom đặt câu hỏi) → a (Mai trả lời) → c (Tom đồng tình và bổ sung ý). Các thứ tự khác không hợp lí."
+        ]
+      },
+      {
+        "id": "dc-anh11-q79",
+        "origNum": 79,
+        "part": 1,
+        "chapter": "Phần V - Sắp xếp hội thoại & Lá thư",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Arrange the following utterances/sentences to make a meaningful exchange or letter:\na. First, we would like to organise a traditional music performance and a food fair in the school yard.\nb. Dear Ms Hoa, I am writing to propose a welcome event for the ASEAN student delegation next month.\nc. We believe these activities will help our guests understand Vietnamese culture better.\nd. Finally, we hope you will approve our plan so we can start preparing this week.\ne. To make the event successful, our club will need a budget of 2 million VND for decorations.",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q79-o1",
+            "origLetter": "A",
+            "text": "b - a - e - c - d",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Thứ tự sát nhất trong 4 phương án là A (b - a - e - c - d). Lưu ý đề gốc in lỗi vị trí e và c: logic chuẩn phải là b - a - c - e - d vì 'these activities' ở câu c nối trực tiếp với hai hoạt động nêu ở câu a. Loại B, C, D vì sai câu mở đầu hoặc sai thứ tự đề xuất."
+          },
+          {
+            "id": "dc-anh11-q79-o2",
+            "origLetter": "B",
+            "text": "b - c - a - e - d",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q79-o3",
+            "origLetter": "C",
+            "text": "a - b - e - c - d",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q79-o4",
+            "origLetter": "D",
+            "text": "b - e - a - c - d",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Thứ tự sát nhất trong 4 phương án là A (b - a - e - c - d). Lưu ý đề gốc in lỗi vị trí e và c: logic chuẩn phải là b - a - c - e - d vì 'these activities' ở câu c nối trực tiếp với hai hoạt động nêu ở câu a. Loại B, C, D vì sai câu mở đầu hoặc sai thứ tự đề xuất."
+        ]
+      },
+      {
+        "id": "dc-anh11-q80",
+        "origNum": 80,
+        "part": 1,
+        "chapter": "Phần V - Sắp xếp hội thoại & Lá thư",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Arrange the following utterances/sentences to make a meaningful exchange or letter:\na. Huy: Really? I didn't know it was that dangerous. I'll stop doing that right away.\nb. Hoa: Watch out! Don't burn those plastic bags in the garden—the smoke contains toxic gases and black carbon.\nc. Hoa: Thanks, Huy! Recycling them is much safer for our health and the climate.",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-anh11-q80-o1",
+            "origLetter": "A",
+            "text": "a - b - c",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q80-o2",
+            "origLetter": "B",
+            "text": "b - a - c",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng là B (b - a - c): b (Hoa cảnh báo) → a (Huy tiếp thu) → c (Hoa cảm ơn và nhắc tái chế). Các thứ tự khác sai logic hội thoại."
+          },
+          {
+            "id": "dc-anh11-q80-o3",
+            "origLetter": "C",
+            "text": "c - b - a",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-anh11-q80-o4",
+            "origLetter": "D",
+            "text": "b - c - a",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng là B (b - a - c): b (Hoa cảnh báo) → a (Huy tiếp thu) → c (Hoa cảm ơn và nhắc tái chế). Các thứ tự khác sai logic hội thoại."
+        ]
+      }
+    ],
+    "essays": [
+      {
+        "id": "dc-anh11-e81",
+        "origNum": 81,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "I last went to the gym two months ago.\nI haven't ______________________________________________________",
+        "steps": [
+          "Cấu trúc 'S + last + V2 + time ago' → 'S + haven't/hasn't + been/gone to ... + for + time' ⇒ I haven't been to the gym for two months. (Lưu ý sửa lỗi viết tay 'ghim' → 'gym' và thêm dấu chấm cuối câu.)"
+        ],
+        "finalAnswer": "I haven't been to the gym for two months. (Lưu ý bài làm trên ảnh: sửa 'ghim' → 'gym' và thêm dấu chấm)"
+      },
+      {
+        "id": "dc-anh11-e82",
+        "origNum": 82,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "It is necessary for teenagers to respect their grandparents' opinions. (Use \"have to\")\nTeenagers ______________________________________________________",
+        "steps": [
+          "'It is necessary for sb to V' = 'sb have to V' ⇒ Teenagers have to respect their grandparents' opinions."
+        ],
+        "finalAnswer": "Teenagers have to respect their grandparents' opinions."
+      },
+      {
+        "id": "dc-anh11-e83",
+        "origNum": 83,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "It is very exciting to participate in an ASEAN cultural exchange. (Use \"Gerunds\")\nParticipating ___________________________________________________",
+        "steps": [
+          "Chuyển 'It is + adj + to V' thành 'V-ing + is + adj' ⇒ Participating in an ASEAN cultural exchange is very exciting."
+        ],
+        "finalAnswer": "Participating in an ASEAN cultural exchange is very exciting."
+      },
+      {
+        "id": "dc-anh11-e84",
+        "origNum": 84,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "Farmers burn crop waste in the fields. They release a lot of black carbon into the air. (Use \"Present participle clause\")\n→ _____________________________________________________________",
+        "steps": [
+          "Hai mệnh đề cùng chủ ngữ 'Farmers' mang nghĩa chủ động → rút gọn bằng V-ing ⇒ Burning crop waste in the fields, farmers release a lot of black carbon into the air."
+        ],
+        "finalAnswer": "Burning crop waste in the fields, farmers release a lot of black carbon into the air."
+      },
+      {
+        "id": "dc-anh11-e85",
+        "origNum": 85,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "She started working out at this fitness centre three years ago.\nShe has ________________________________________________________",
+        "steps": [
+          "'started + V-ing + time ago' → HTHT/HTHT tiếp diễn + 'for + time' ⇒ She has worked out (hoặc: been working out) at this fitness centre for three years."
+        ],
+        "finalAnswer": "She has worked out (hoặc: been working out) at this fitness centre for three years."
+      },
+      {
+        "id": "dc-anh11-e86",
+        "origNum": 86,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "You are not allowed to use your smartphone during family dinner. (mustn't)\nYou ___________________________________________________________",
+        "steps": [
+          "'be not allowed to V' = 'mustn't + V' ⇒ You mustn't use your smartphone during family dinner."
+        ],
+        "finalAnswer": "You mustn't use your smartphone during family dinner."
+      },
+      {
+        "id": "dc-anh11-e87",
+        "origNum": 87,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "It is very interesting to join the ASEAN Youth Volunteer Programme.\nJoining ________________________________________________________",
+        "steps": [
+          "Đưa V-ing lên làm chủ ngữ ⇒ Joining the ASEAN Youth Volunteer Programme is very interesting."
+        ],
+        "finalAnswer": "Joining the ASEAN Youth Volunteer Programme is very interesting."
+      },
+      {
+        "id": "dc-anh11-e88",
+        "origNum": 88,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "The forests were destroyed by wildfires. They can no longer absorb carbon dioxide. (Dùng Past participle clause)\n→ _____________________________________________________________",
+        "steps": [
+          "Mệnh đề đầu bị động ('were destroyed') → rút gọn bằng V3/ed ⇒ Destroyed by wildfires, the forests can no longer absorb carbon dioxide."
+        ],
+        "finalAnswer": "Destroyed by wildfires, the forests can no longer absorb carbon dioxide."
+      },
+      {
+        "id": "dc-anh11-e89",
+        "origNum": 89,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "This is the first time I have eaten such a balanced vegetarian meal.\nI have never ____________________________________________________",
+        "steps": [
+          "'This is the first time + HTHT' = 'S + have/has never + V3 + before' ⇒ I have never eaten such a balanced vegetarian meal before."
+        ],
+        "finalAnswer": "I have never eaten such a balanced vegetarian meal before."
+      },
+      {
+        "id": "dc-anh11-e90",
+        "origNum": 90,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "It is a good idea for parents and children to talk openly about screen time. (should)\nParents and children _____________________________________________",
+        "steps": [
+          "'It is a good idea for sb to V' = 'sb should V' ⇒ Parents and children should talk openly about screen time."
+        ],
+        "finalAnswer": "Parents and children should talk openly about screen time."
+      },
+      {
+        "id": "dc-anh11-e91",
+        "origNum": 91,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "We should avoid wasting electricity to protect the environment.\nAvoiding _______________________________________________________",
+        "steps": [
+          "Dùng V-ing làm chủ ngữ ⇒ Avoiding wasting electricity helps (us) protect the environment."
+        ],
+        "finalAnswer": "Avoiding wasting electricity helps (us) protect the environment."
+      },
+      {
+        "id": "dc-anh11-e92",
+        "origNum": 92,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "Governments cut down on fossil fuels. They can slow down global warming. (Dùng Present participle clause)\n→ _____________________________________________________________",
+        "steps": [
+          "Chủ ngữ chung 'Governments', nghĩa chủ động → V-ing ⇒ Cutting down on fossil fuels, governments can slow down global warming."
+        ],
+        "finalAnswer": "Cutting down on fossil fuels, governments can slow down global warming."
+      },
+      {
+        "id": "dc-anh11-e93",
+        "origNum": 93,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "How long is it since you gave up fast food?\nWhen did ______________________________________________________?",
+        "steps": [
+          "'How long is it since + S + V2?' = 'When did + S + V0?' ⇒ When did you give up fast food?"
+        ],
+        "finalAnswer": "When did you give up fast food?"
+      },
+      {
+        "id": "dc-anh11-e94",
+        "origNum": 94,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "It isn't necessary for you to follow in your father's footsteps if you have another passion. (don't have to)\nYou ___________________________________________________________",
+        "steps": [
+          "'It isn't necessary for sb to V' = 'sb don't have to V' ⇒ You don't have to follow in your father's footsteps if you have another passion."
+        ],
+        "finalAnswer": "You don't have to follow in your father's footsteps if you have another passion."
+      },
+      {
+        "id": "dc-anh11-e95",
+        "origNum": 95,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "Lan enjoys learning about New Year celebrations in ASEAN countries. (keen on)\nLan is _________________________________________________________",
+        "steps": [
+          "'enjoy + V-ing' = 'be keen on + V-ing' ⇒ Lan is keen on learning about New Year celebrations in ASEAN countries."
+        ],
+        "finalAnswer": "Lan is keen on learning about New Year celebrations in ASEAN countries."
+      },
+      {
+        "id": "dc-anh11-e96",
+        "origNum": 96,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "Black carbon is produced by incomplete burning. It traps heat in the atmosphere. (Dùng Past participle clause)\n→ _____________________________________________________________",
+        "steps": [
+          "Mệnh đề đầu bị động ('is produced') → V3/ed ⇒ Produced by incomplete burning, black carbon traps heat in the atmosphere."
+        ],
+        "finalAnswer": "Produced by incomplete burning, black carbon traps heat in the atmosphere."
+      },
+      {
+        "id": "dc-anh11-e97",
+        "origNum": 97,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "The last time Nam visited his doctor for a check-up was in 2024.\nNam hasn't _____________________________________________________",
+        "steps": [
+          "'The last time + S + V2 + was in + năm' = 'S + hasn't/haven't + V3 + since + năm' ⇒ Nam hasn't visited his doctor for a check-up since 2024."
+        ],
+        "finalAnswer": "Nam hasn't visited his doctor for a check-up since 2024. (Ghi chú 'since' trên ảnh đúng)"
+      },
+      {
+        "id": "dc-anh11-e98",
+        "origNum": 98,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "School regulations require all students to wear uniforms on Mondays. (have to)\nAll students ____________________________________________________",
+        "steps": [
+          "Quy định bắt buộc của trường dùng 'have to' ⇒ All students have to wear uniforms on Mondays."
+        ],
+        "finalAnswer": "All students have to wear uniforms on Mondays."
+      },
+      {
+        "id": "dc-anh11-e99",
+        "origNum": 99,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "It helps students improve their leadership skills when they volunteer in community projects.\nVolunteering ____________________________________________________",
+        "steps": [
+          "Đưa cụm danh động từ làm chủ ngữ ⇒ Volunteering in community projects helps students improve their leadership skills."
+        ],
+        "finalAnswer": "Volunteering in community projects helps students improve their leadership skills."
+      },
+      {
+        "id": "dc-anh11-e100",
+        "origNum": 100,
+        "chapter": "Phần VI - Viết lại câu & Kết hợp câu (Units 1–5)",
+        "stem": "Solar panels are installed on rooftops. They generate clean electricity for the whole building. (Dùng Past participle clause)\n→ _____________________________________________________________",
+        "steps": [
+          "Mệnh đề đầu bị động ('are installed') → V3/ed ⇒ Installed on rooftops, solar panels generate clean electricity for the whole building."
+        ],
+        "finalAnswer": "Installed on rooftops, solar panels generate clean electricity for the whole building."
+      }
+    ]
   },
   {
     "id": "ck1-van-11",
@@ -7219,9 +10865,3400 @@ window.OUTLINE_11_SUBJECTS = [
     "shortName": "Lịch sử 11",
     "icon": "landmark",
     "color": "amber",
-    "status": "pending",
-    "title": "Đề cương Cuối HK I — Lịch sử 11",
-    "summary": "Chờ bạn gửi file/ảnh đề cương Lịch sử 11"
+    "status": "ready",
+    "school": "THPT Số 2 Trần Cao Vân · Tổ Lịch sử – GD KT&PL · GV: Trịnh Thị Quyên · 2026–2027",
+    "title": "Đề cương Ôn tập Cuối HK I — Lịch sử 11 (Chính thức)",
+    "summary": "60 câu Phần I (Bài 3–7) · 18 câu Phần II Đ/S (Câu 3–20) · 4 câu Phần IV Tự luận riêng",
+    "duration": 50,
+    "questions": [
+      {
+        "id": "dc-su11-q1",
+        "origNum": 1,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thắng lợi nào sau đây dẫn đến sự thành lập Chính quyền Xô viết ở Nga?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q1-o1",
+            "origLetter": "A",
+            "text": "Cách mạng tháng Hai (1917) ở Nga.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q1-o2",
+            "origLetter": "B",
+            "text": "Cách mạng tháng Mười Nga (1917).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Cách mạng tháng Mười Nga (1917) lật đổ Chính phủ lâm thời tư sản, thành lập Chính quyền Xô viết toàn Nga. Loại A (mới lật đổ Nga hoàng), C (thất bại), D (diễn ra ở Pháp)."
+          },
+          {
+            "id": "dc-su11-q1-o3",
+            "origLetter": "C",
+            "text": "Cách mạng Nga năm 1905 – 1907.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q1-o4",
+            "origLetter": "D",
+            "text": "Công xã Pa-ri năm 1871 ở Pháp.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Cách mạng tháng Mười Nga (1917) lật đổ Chính phủ lâm thời tư sản, thành lập Chính quyền Xô viết toàn Nga. Loại A (mới lật đổ Nga hoàng), C (thất bại), D (diễn ra ở Pháp)."
+        ]
+      },
+      {
+        "id": "dc-su11-q2",
+        "origNum": 2,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Người đứng đầu Chính quyền Xô viết được thành lập sau Cách mạng tháng Mười là ai?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q2-o1",
+            "origLetter": "A",
+            "text": "I. V. Xtalin.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q2-o2",
+            "origLetter": "B",
+            "text": "L. D. Tơ-rốt-xki.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q2-o3",
+            "origLetter": "C",
+            "text": "M. V. Phơ-run-de.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q2-o4",
+            "origLetter": "D",
+            "text": "V. I. Lê-nin.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). V. I. Lê-nin được bầu làm Chủ tịch Hội đồng Bộ trưởng (Hội đồng Dân ủy) đứng đầu Chính quyền Xô viết. Loại A, B, C vì không phải người đứng đầu đầu tiên."
+          }
+        ],
+        "steps": [
+          "V. I. Lê-nin được bầu làm Chủ tịch Hội đồng Bộ trưởng (Hội đồng Dân ủy) đứng đầu Chính quyền Xô viết. Loại A, B, C vì không phải người đứng đầu đầu tiên."
+        ]
+      },
+      {
+        "id": "dc-su11-q3",
+        "origNum": 3,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Văn kiện nào đánh dấu việc thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q3-o1",
+            "origLetter": "A",
+            "text": "Sắc lệnh về hòa bình của Xô viết.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q3-o2",
+            "origLetter": "B",
+            "text": "Hiến pháp đầu tiên của Liên bang.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q3-o3",
+            "origLetter": "C",
+            "text": "Tuyên ngôn và Hiệp ước thành lập Liên bang.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Ngày 30/12/1922, Đại hội Xô viết toàn Liên bang lần I thông qua Tuyên ngôn và Hiệp ước thành lập Liên bang. Loại B (thông qua năm 1924 hoàn tất quá trình), A, D."
+          },
+          {
+            "id": "dc-su11-q3-o4",
+            "origLetter": "D",
+            "text": "Tuyên ngôn độc lập của các nước.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Ngày 30/12/1922, Đại hội Xô viết toàn Liên bang lần I thông qua Tuyên ngôn và Hiệp ước thành lập Liên bang. Loại B (thông qua năm 1924 hoàn tất quá trình), A, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q4",
+        "origNum": 4,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Năm 1922 tại Đại hội Xô viết toàn Nga lần thứ nhất thông qua Tuyên ngôn và Hiệp ước thành lập Liên bang để nhằm mục đích gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q4-o1",
+            "origLetter": "A",
+            "text": "các giai cấp thống trị ở Nga.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q4-o2",
+            "origLetter": "B",
+            "text": "các lực lượng tư sản ở châu Âu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q4-o3",
+            "origLetter": "C",
+            "text": "Liên kết các dân tộc trên đất nước Xô viết.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Mục đích là liên kết bình đẳng, tự nguyện các dân tộc Xô viết thành nhà nước liên bang chung. Loại A, B, D vì trái bản chất Xô viết."
+          },
+          {
+            "id": "dc-su11-q4-o4",
+            "origLetter": "D",
+            "text": "các nước tư bản phát triển trên thế giới.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Mục đích là liên kết bình đẳng, tự nguyện các dân tộc Xô viết thành nhà nước liên bang chung. Loại A, B, D vì trái bản chất Xô viết."
+        ]
+      },
+      {
+        "id": "dc-su11-q5",
+        "origNum": 5,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sự kiện nào sau đây được xem là mở đường cho sự ra đời Liên bang Cộng hòa xã hội chủ nghĩa Xô viết ở Nga?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q5-o1",
+            "origLetter": "A",
+            "text": "Cách mạng Nga năm 1905 – 1907.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q5-o2",
+            "origLetter": "B",
+            "text": "Chiến tranh thế giới thứ nhất (1914).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q5-o3",
+            "origLetter": "C",
+            "text": "Cách mạng tháng Hai năm 1917 ở Nga.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Cập nhật theo đáp án C (Cách mạng tháng Hai năm 1917 ở Nga — khớp ảnh bài làm). Lưu ý tham khảo thêm: trong SGK Lịch sử 11, Cách mạng tháng Mười Nga (D) là sự kiện trực tiếp lập ra Chính quyền Xô viết, còn Cách mạng tháng Hai (C) lật đổ chế độ quân chủ Nga hoàng."
+          },
+          {
+            "id": "dc-su11-q5-o4",
+            "origLetter": "D",
+            "text": "Cách mạng tháng Mười Nga năm 1917.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Cập nhật theo đáp án C (Cách mạng tháng Hai năm 1917 ở Nga — khớp ảnh bài làm). Lưu ý tham khảo thêm: trong SGK Lịch sử 11, Cách mạng tháng Mười Nga (D) là sự kiện trực tiếp lập ra Chính quyền Xô viết, còn Cách mạng tháng Hai (C) lật đổ chế độ quân chủ Nga hoàng."
+        ]
+      },
+      {
+        "id": "dc-su11-q6",
+        "origNum": 6,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sau Cách mạng tháng Mười, nhiệm vụ hàng đầu của chính quyền Xô viết là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q6-o1",
+            "origLetter": "A",
+            "text": "Đập tan bộ máy nhà nước cũ, xây dựng bộ máy nhà nước mới.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Nhiệm vụ cấp bách ngay sau khi giành chính quyền là đập tan bộ máy cũ và xây dựng bộ máy nhà nước Xô viết mới. Loại B, C, D vì là nhiệm vụ các giai đoạn sau."
+          },
+          {
+            "id": "dc-su11-q6-o2",
+            "origLetter": "B",
+            "text": "Khôi phục và phát triển kinh tế, chống lại thù trong giặc ngoài.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q6-o3",
+            "origLetter": "C",
+            "text": "Hàn gắn vết thương chiến tranh, khôi phục và phát triển kinh tế.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q6-o4",
+            "origLetter": "D",
+            "text": "Tiến hành công nghiệp hóa, hiện đại hóa tiến lên chủ nghĩa xã hội.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Nhiệm vụ cấp bách ngay sau khi giành chính quyền là đập tan bộ máy cũ và xây dựng bộ máy nhà nước Xô viết mới. Loại B, C, D vì là nhiệm vụ các giai đoạn sau."
+        ]
+      },
+      {
+        "id": "dc-su11-q7",
+        "origNum": 7,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết được thành lập trên cơ sở nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q7-o1",
+            "origLetter": "A",
+            "text": "Sự thống nhất của các đảng phái dân chủ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q7-o2",
+            "origLetter": "B",
+            "text": "Sự liên kết của các nước cộng hòa.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Liên bang Xô viết hình thành trên cơ sở liên kết tự nguyện, bình đẳng giữa các nước cộng hòa Xô viết. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q7-o3",
+            "origLetter": "C",
+            "text": "Sự hợp nhất của các lực lượng quân sự.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q7-o4",
+            "origLetter": "D",
+            "text": "Sự sáp nhập của các vùng lãnh thổ.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Liên bang Xô viết hình thành trên cơ sở liên kết tự nguyện, bình đẳng giữa các nước cộng hòa Xô viết. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q8",
+        "origNum": 8,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Một trong những ý nghĩa trong nước của sự ra đời Liên bang Xô viết là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q8-o1",
+            "origLetter": "A",
+            "text": "thúc đẩy chủ nghĩa thực dân phát triển nhanh.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q8-o2",
+            "origLetter": "B",
+            "text": "mở rộng hệ thống thuộc địa quốc tế.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q8-o3",
+            "origLetter": "C",
+            "text": "tăng cường sự phát triển của các nước cộng hòa.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Giúp tăng cường hợp tác, hỗ trợ lẫn nhau và phát triển kinh tế – xã hội ở các nước cộng hòa thành viên. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q8-o4",
+            "origLetter": "D",
+            "text": "thúc đẩy cạnh tranh giữa các nước cộng hòa.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Giúp tăng cường hợp tác, hỗ trợ lẫn nhau và phát triển kinh tế – xã hội ở các nước cộng hòa thành viên. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q9",
+        "origNum": 9,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Liên bang Cộng hòa xã hội chủ nghĩa Xô viết chính thức được thành lập vào năm nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q9-o1",
+            "origLetter": "A",
+            "text": "Năm 1917.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q9-o2",
+            "origLetter": "B",
+            "text": "Năm 1922.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Thành lập ngày 30/12/1922. Loại A (Cách mạng tháng Mười), C (Hiến pháp đầu tiên), D (kết thúc CTTG II)."
+          },
+          {
+            "id": "dc-su11-q9-o3",
+            "origLetter": "C",
+            "text": "Năm 1924.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q9-o4",
+            "origLetter": "D",
+            "text": "Năm 1945.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Thành lập ngày 30/12/1922. Loại A (Cách mạng tháng Mười), C (Hiến pháp đầu tiên), D (kết thúc CTTG II)."
+        ]
+      },
+      {
+        "id": "dc-su11-q10",
+        "origNum": 10,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Bốn nước cộng hòa Xô viết đầu tiên liên kết thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết gồm Nga, U-crai-na, Bê-la-rút và",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q10-o1",
+            "origLetter": "A",
+            "text": "Ba Lan.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q10-o2",
+            "origLetter": "B",
+            "text": "Ca-dắc-xtan.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q10-o3",
+            "origLetter": "C",
+            "text": "Ngoại Cáp-ca-dơ.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). 4 nước sáng lập gồm: Nga, U-crai-na, Bê-la-rút và Liên bang Ngoại Cáp-ca-dơ. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q10-o4",
+            "origLetter": "D",
+            "text": "Lát-vi-a.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "4 nước sáng lập gồm: Nga, U-crai-na, Bê-la-rút và Liên bang Ngoại Cáp-ca-dơ. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q11",
+        "origNum": 11,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Văn kiện nào sau đây được thông qua năm 1924, đánh dấu hoàn thành quá trình xây dựng nhà nước liên bang Xô viết?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q11-o1",
+            "origLetter": "A",
+            "text": "Sắc lệnh Ruộng đất.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q11-o2",
+            "origLetter": "B",
+            "text": "Tuyên ngôn của các dân tộc Nga.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q11-o3",
+            "origLetter": "C",
+            "text": "Hiệp ước thành lập Liên bang.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q11-o4",
+            "origLetter": "D",
+            "text": "Hiến pháp đầu tiên của Liên Xô.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Hiến pháp đầu tiên thông qua tháng 1/1924 hoàn thành quá trình xây dựng nhà nước liên bang. Loại A (1917), B, C (1922)."
+          }
+        ],
+        "steps": [
+          "Hiến pháp đầu tiên thông qua tháng 1/1924 hoàn thành quá trình xây dựng nhà nước liên bang. Loại A (1917), B, C (1922)."
+        ]
+      },
+      {
+        "id": "dc-su11-q12",
+        "origNum": 12,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết đã tạo ra sức mạnh tổng hợp giúp đất nước Xô viết",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q12-o1",
+            "origLetter": "A",
+            "text": "giữ vững độc lập dân tộc và chủ quyền đất nước.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Tạo sức mạnh tổng hợp giúp bảo vệ độc lập, chủ quyền và xây dựng đất nước. Loại B, C, D vì nói quá/sai sự thật."
+          },
+          {
+            "id": "dc-su11-q12-o2",
+            "origLetter": "B",
+            "text": "trở thành trung tâm tài chính duy nhất của châu Âu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q12-o3",
+            "origLetter": "C",
+            "text": "chấm dứt hoàn toàn chế độ thực dân trên toàn thế giới.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q12-o4",
+            "origLetter": "D",
+            "text": "xóa bỏ mọi mâu thuẫn kinh tế trên phạm vi toàn cầu.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Tạo sức mạnh tổng hợp giúp bảo vệ độc lập, chủ quyền và xây dựng đất nước. Loại B, C, D vì nói quá/sai sự thật."
+        ]
+      },
+      {
+        "id": "dc-su11-q13",
+        "origNum": 13,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Về mặt quốc tế, sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết đã cổ vũ mạnh mẽ",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q13-o1",
+            "origLetter": "A",
+            "text": "các nước đế quốc mở rộng xâm lược thuộc địa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q13-o2",
+            "origLetter": "B",
+            "text": "phong trào giải phóng dân tộc ở các nước thuộc địa và phụ thuộc.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Trở thành chỗ dựa tinh thần, cổ vũ mạnh mẽ phong trào giải phóng dân tộc thế giới. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q13-o3",
+            "origLetter": "C",
+            "text": "các thế lực phát xít chạy đua vũ trang.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q13-o4",
+            "origLetter": "D",
+            "text": "quá trình thành lập khối quân sự NATO.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Trở thành chỗ dựa tinh thần, cổ vũ mạnh mẽ phong trào giải phóng dân tộc thế giới. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q14",
+        "origNum": 14,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Cơ quan quyền lực cao nhất của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết theo Hiến pháp năm 1924 là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q14-o1",
+            "origLetter": "A",
+            "text": "Hội đồng Bộ trưởng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q14-o2",
+            "origLetter": "B",
+            "text": "Tòa án Tối cao.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q14-o3",
+            "origLetter": "C",
+            "text": "Đại hội Xô viết toàn Liên bang.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Theo Hiến pháp 1924, Đại hội Xô viết toàn Liên bang là cơ quan quyền lực cao nhất. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q14-o4",
+            "origLetter": "D",
+            "text": "Hội đồng Công nhân và Binh sĩ.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Theo Hiến pháp 1924, Đại hội Xô viết toàn Liên bang là cơ quan quyền lực cao nhất. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q15",
+        "origNum": 15,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nguyên tắc cơ bản trong chính sách dân tộc của V. I. Lê-nin khi thành lập Liên bang Xô viết là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q15-o1",
+            "origLetter": "A",
+            "text": "đồng hóa văn hóa các dân tộc nhỏ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q15-o2",
+            "origLetter": "B",
+            "text": "áp đặt ngôn ngữ thống nhất bắt buộc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q15-o3",
+            "origLetter": "C",
+            "text": "ưu tiên tuyệt đối một dân tộc lớn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q15-o4",
+            "origLetter": "D",
+            "text": "hoàn toàn bình đẳng, tự quyết và liên hiệp tự nguyện.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Nguyên tắc đúng theo tư tưởng Lê-nin: bình đẳng, quyền tự quyết và liên hiệp tự nguyện. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Nguyên tắc đúng theo tư tưởng Lê-nin: bình đẳng, quyền tự quyết và liên hiệp tự nguyện. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q16",
+        "origNum": 16,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trước khi Liên bang Xô viết ra đời, nước Nga Xô viết phải đối mặt với khó khăn lớn nào sau Cách mạng tháng Mười năm 1917?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q16-o1",
+            "origLetter": "A",
+            "text": "Sự can thiệp vũ trang của các nước đế quốc và nội chiến.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Giai đoạn 1918–1920 nước Nga đối mặt nội chiến và sự can thiệp vũ trang của 14 nước đế quốc. Loại B, C, D."
+          },
+          {
+            "id": "dc-su11-q16-o2",
+            "origLetter": "B",
+            "text": "Cuộc khủng hoảng thừa kéo dài suốt thập niên 1930.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q16-o3",
+            "origLetter": "C",
+            "text": "Sự chia cắt lãnh thổ thành hai miền Đông – Tây.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q16-o4",
+            "origLetter": "D",
+            "text": "Sự sụp đổ của hệ thống xã hội chủ nghĩa Đông Âu.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Giai đoạn 1918–1920 nước Nga đối mặt nội chiến và sự can thiệp vũ trang của 14 nước đế quốc. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q17",
+        "origNum": 17,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quá trình thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết gắn liền với vai trò to lớn của nhà lãnh đạo nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q17-o1",
+            "origLetter": "A",
+            "text": "C. Mác.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q17-o2",
+            "origLetter": "B",
+            "text": "V. I. Lê-nin.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). V. I. Lê-nin là người trực tiếp lãnh đạo và đề xướng các nguyên tắc thành lập Liên bang Xô viết. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q17-o3",
+            "origLetter": "C",
+            "text": "Ph. Ăng-ghen.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q17-o4",
+            "origLetter": "D",
+            "text": "M. Goóc-ba-chốp.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "V. I. Lê-nin là người trực tiếp lãnh đạo và đề xướng các nguyên tắc thành lập Liên bang Xô viết. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q18",
+        "origNum": 18,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sự ra đời của Liên bang Xô viết góp phần nâng cao vị thế của đất nước Xô viết trên",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q18-o1",
+            "origLetter": "A",
+            "text": "thị trường chứng khoán Luân Đôn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q18-o2",
+            "origLetter": "B",
+            "text": "diễn đàn Liên minh châu Âu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q18-o3",
+            "origLetter": "C",
+            "text": "trường quốc tế.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Nâng cao vị thế và uy tín của Liên Xô trên trường quốc tế. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q18-o4",
+            "origLetter": "D",
+            "text": "khối Hiệp ước Vác-sa-va.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Nâng cao vị thế và uy tín của Liên Xô trên trường quốc tế. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q19",
+        "origNum": 19,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nhu cầu khách quan hàng đầu thúc đẩy các nước cộng hòa Xô viết liên kết thành một liên bang là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q19-o1",
+            "origLetter": "A",
+            "text": "mở rộng thuộc địa sang châu Phi.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q19-o2",
+            "origLetter": "B",
+            "text": "cạnh tranh xuất khẩu nông sản với Mỹ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q19-o3",
+            "origLetter": "C",
+            "text": "gia nhập khối quân sự phương Tây.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q19-o4",
+            "origLetter": "D",
+            "text": "hợp tác phát triển kinh tế và tự vệ trước thù trong, giặc ngoài.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Xuất phát từ nhu cầu hợp tác khôi phục kinh tế và củng cố quốc phòng bảo vệ thành quả cách mạng. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Xuất phát từ nhu cầu hợp tác khôi phục kinh tế và củng cố quốc phòng bảo vệ thành quả cách mạng. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q20",
+        "origNum": 20,
+        "part": 1,
+        "chapter": "Bài 3 - Liên bang CHXHCN Xô viết ra đời và phát triển",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sự kiện Liên bang Cộng hòa xã hội chủ nghĩa Xô viết ra đời đánh dấu bước phát triển mới của",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q20-o1",
+            "origLetter": "A",
+            "text": "chủ nghĩa tư bản độc quyền nhà nước.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q20-o2",
+            "origLetter": "B",
+            "text": "chế độ quân chủ chuyên chế ở châu Âu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q20-o3",
+            "origLetter": "C",
+            "text": "nhà nước chuyên chính vô sản đầu tiên trên thế giới.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đánh dấu bước phát triển mới của nhà nước chuyên chính vô sản đầu tiên trên thế giới. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q20-o4",
+            "origLetter": "D",
+            "text": "phong trào Khai sáng thế kỉ XVIII.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đánh dấu bước phát triển mới của nhà nước chuyên chính vô sản đầu tiên trên thế giới. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q21",
+        "origNum": 21,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sau Chiến tranh thế giới thứ hai, chủ nghĩa xã hội dần dần mở rộng và phát triển ở khu vực nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q21-o1",
+            "origLetter": "A",
+            "text": "Tây Âu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q21-o2",
+            "origLetter": "B",
+            "text": "Đông Âu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Ngay sau CTTG II (1944–1945), các nước dân chủ nhân dân Đông Âu ra đời và đi lên CNXH. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q21-o3",
+            "origLetter": "C",
+            "text": "Đông Nam Á.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q21-o4",
+            "origLetter": "D",
+            "text": "Đông Bắc Á.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Ngay sau CTTG II (1944–1945), các nước dân chủ nhân dân Đông Âu ra đời và đi lên CNXH. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q22",
+        "origNum": 22,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong những năm 1945–1949, nhân dân các nước Đông Âu đưa ra quyết định quan trọng nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q22-o1",
+            "origLetter": "A",
+            "text": "Điện khí hoá toàn quốc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q22-o2",
+            "origLetter": "B",
+            "text": "Đô thị hoá toàn quốc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q22-o3",
+            "origLetter": "C",
+            "text": "Tiến hành cải cách, mở cửa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q22-o4",
+            "origLetter": "D",
+            "text": "Đi lên chủ nghĩa xã hội.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Sau khi hoàn thành cách mạng dân chủ nhân dân, giai đoạn 1945–1949 các nước Đông Âu quyết định đi lên CNXH. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Sau khi hoàn thành cách mạng dân chủ nhân dân, giai đoạn 1945–1949 các nước Đông Âu quyết định đi lên CNXH. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q23",
+        "origNum": 23,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Năm 1949, thắng lợi của cách mạng nào đã mở rộng chủ nghĩa xã hội sang châu Á?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q23-o1",
+            "origLetter": "A",
+            "text": "Cách mạng Cu-ba.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q23-o2",
+            "origLetter": "B",
+            "text": "Cách mạng Mông Cổ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q23-o3",
+            "origLetter": "C",
+            "text": "Cách mạng Trung Quốc.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Ngày 1/10/1949, nước CHND Trung Hoa ra đời, mở rộng hệ thống XHCN sang châu Á. Loại A (1959, Mỹ Latinh), B (1924), D."
+          },
+          {
+            "id": "dc-su11-q23-o4",
+            "origLetter": "D",
+            "text": "Cách mạng Triều Tiên.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Ngày 1/10/1949, nước CHND Trung Hoa ra đời, mở rộng hệ thống XHCN sang châu Á. Loại A (1959, Mỹ Latinh), B (1924), D."
+        ]
+      },
+      {
+        "id": "dc-su11-q24",
+        "origNum": 24,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Ở khu vực Mỹ La-tinh, chủ nghĩa xã hội gắn liền với thắng lợi của cách mạng ở quốc gia nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q24-o1",
+            "origLetter": "A",
+            "text": "Ác-hen-ti-na.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q24-o2",
+            "origLetter": "B",
+            "text": "Bra-xin.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q24-o3",
+            "origLetter": "C",
+            "text": "Chi-lê.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q24-o4",
+            "origLetter": "D",
+            "text": "Cu-ba.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Thắng lợi cách mạng Cu-ba năm 1959 mở rộng CNXH sang khu vực Mỹ La-tinh. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Thắng lợi cách mạng Cu-ba năm 1959 mở rộng CNXH sang khu vực Mỹ La-tinh. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q25",
+        "origNum": 25,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Công cuộc cải cách, mở cửa ở Trung Quốc được khởi xướng từ năm nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q25-o1",
+            "origLetter": "A",
+            "text": "Năm 1959.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q25-o2",
+            "origLetter": "B",
+            "text": "Năm 1978.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Tháng 12/1978, Đặng Tiểu Bình khởi xướng cải cách, mở cửa ở Trung Quốc. Loại A (Cu-ba), C (Việt Nam), D (Liên Xô tan rã)."
+          },
+          {
+            "id": "dc-su11-q25-o3",
+            "origLetter": "C",
+            "text": "Năm 1986.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q25-o4",
+            "origLetter": "D",
+            "text": "Năm 1991.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Tháng 12/1978, Đặng Tiểu Bình khởi xướng cải cách, mở cửa ở Trung Quốc. Loại A (Cu-ba), C (Việt Nam), D (Liên Xô tan rã)."
+        ]
+      },
+      {
+        "id": "dc-su11-q26",
+        "origNum": 26,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Một trong những nguyên nhân chủ quan dẫn đến sự sụp đổ của mô hình chủ nghĩa xã hội ở Đông Âu và Liên Xô là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q26-o1",
+            "origLetter": "A",
+            "text": "sự chống phá quyết liệt của các thế lực thù địch bên ngoài.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q26-o2",
+            "origLetter": "B",
+            "text": "đường lối lãnh đạo mang tính chủ quan, duy ý chí, chậm đổi mới.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Nguyên nhân chủ quan cốt lõi là đường lối chủ quan, duy ý chí, cơ chế bao cấp kéo dài và chậm đổi mới. Loại A, C (nguyên nhân khách quan), D."
+          },
+          {
+            "id": "dc-su11-q26-o3",
+            "origLetter": "C",
+            "text": "tác động tiêu cực từ cuộc khủng hoảng năng lượng thế giới.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q26-o4",
+            "origLetter": "D",
+            "text": "sự suy yếu nhanh chóng của phong trào giải phóng dân tộc.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Nguyên nhân chủ quan cốt lõi là đường lối chủ quan, duy ý chí, cơ chế bao cấp kéo dài và chậm đổi mới. Loại A, C (nguyên nhân khách quan), D."
+        ]
+      },
+      {
+        "id": "dc-su11-q27",
+        "origNum": 27,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nội dung nào dưới đây không đúng khi nói về sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q27-o1",
+            "origLetter": "A",
+            "text": "Là một tổn thất to lớn với phong trào cộng sản và công nhân quốc tế.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q27-o2",
+            "origLetter": "B",
+            "text": "Để lại nhiều bài học kinh nghiệm cho các nước xã hội chủ nghĩa còn lại.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q27-o3",
+            "origLetter": "C",
+            "text": "Phản ánh sự sụp đổ, không phù hợp với thực tiễn của học thuyết Mác – Lê-nin.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Sự sụp đổ chỉ là sụp đổ của một mô hình cụ thể chưa khoa học, không phải sự sụp đổ của học thuyết Mác – Lê-nin. Loại A, B, D vì đều là nhận định đúng."
+          },
+          {
+            "id": "dc-su11-q27-o4",
+            "origLetter": "D",
+            "text": "Là sự sụp đổ của một mô hình xã hội chủ nghĩa chưa đúng đắn, chưa khoa học.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Sự sụp đổ chỉ là sụp đổ của một mô hình cụ thể chưa khoa học, không phải sự sụp đổ của học thuyết Mác – Lê-nin. Loại A, B, D vì đều là nhận định đúng."
+        ]
+      },
+      {
+        "id": "dc-su11-q28",
+        "origNum": 28,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Việc kiên trì đường lối cải cách, mở cửa từ năm 1978 đã giúp Trung Quốc đạt được thành tựu nổi bật nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q28-o1",
+            "origLetter": "A",
+            "text": "Xóa bỏ hoàn toàn mọi khác biệt phát triển giữa các vùng miền.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q28-o2",
+            "origLetter": "B",
+            "text": "Trở thành quốc gia duy nhất chi phối mọi tổ chức quốc tế.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q28-o3",
+            "origLetter": "C",
+            "text": "Duy trì tăng trưởng kinh tế cao và nâng cao đời sống nhân dân.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Kinh tế Trung Quốc tăng trưởng nhanh, vươn lên hàng đầu thế giới, đời sống nhân dân cải thiện rõ rệt. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q28-o4",
+            "origLetter": "D",
+            "text": "Chấm dứt mọi quan hệ thương mại với các nước phương Tây.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Kinh tế Trung Quốc tăng trưởng nhanh, vươn lên hàng đầu thế giới, đời sống nhân dân cải thiện rõ rệt. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q29",
+        "origNum": 29,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Một trong những bài học rút ra từ sự sụp đổ của mô hình chủ nghĩa xã hội ở Liên Xô và Đông Âu là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q29-o1",
+            "origLetter": "A",
+            "text": "duy trì cơ chế tập trung quan liêu bao cấp kéo dài.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q29-o2",
+            "origLetter": "B",
+            "text": "tách rời phát triển kinh tế với ổn định chính trị – xã hội.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q29-o3",
+            "origLetter": "C",
+            "text": "sao chép nguyên xi mô hình của nước khác không cần điều chỉnh.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q29-o4",
+            "origLetter": "D",
+            "text": "tiến hành cải cách, đổi mới toàn diện, phù hợp thực tiễn đất nước.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Bài học lớn nhất là phải cải cách, đổi mới toàn diện và linh hoạt phù hợp thực tiễn mỗi quốc gia. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Bài học lớn nhất là phải cải cách, đổi mới toàn diện và linh hoạt phù hợp thực tiễn mỗi quốc gia. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q30",
+        "origNum": 30,
+        "part": 1,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sau năm 1991, chủ nghĩa xã hội trên thế giới vẫn tiếp tục tồn tại và phát triển chủ yếu vì",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q30-o1",
+            "origLetter": "A",
+            "text": "các nước tư bản ngừng cạnh tranh kinh tế trên thị trường toàn cầu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q30-o2",
+            "origLetter": "B",
+            "text": "các nước xã hội chủ nghĩa kiên định mục tiêu và chủ động đổi mới.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Nhờ kiên định mục tiêu XHCN đồng thời chủ động cải cách, đổi mới (Việt Nam, Trung Quốc, Cu-ba, Lào). Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q30-o3",
+            "origLetter": "C",
+            "text": "hệ thống thuộc địa cũ được tái lập trên toàn thế giới.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q30-o4",
+            "origLetter": "D",
+            "text": "mọi quốc gia đều áp dụng cùng một mô hình kinh tế kế hoạch hóa.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Nhờ kiên định mục tiêu XHCN đồng thời chủ động cải cách, đổi mới (Việt Nam, Trung Quốc, Cu-ba, Lào). Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q31",
+        "origNum": 31,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Đến đầu thế kỉ XX, toàn bộ vùng lãnh thổ ngày nay của Malaixia, Xingapo, Brunây đặt dưới sự cai trị của thực dân nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q31-o1",
+            "origLetter": "A",
+            "text": "Anh.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Thực dân Anh cai trị Mi-an-ma, Mã Lai (Malaixia), Xingapo và Brunây. Loại B, C, D."
+          },
+          {
+            "id": "dc-su11-q31-o2",
+            "origLetter": "B",
+            "text": "Pháp.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q31-o3",
+            "origLetter": "C",
+            "text": "Tây Ban Nha.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q31-o4",
+            "origLetter": "D",
+            "text": "Bồ Đào Nha.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Thực dân Anh cai trị Mi-an-ma, Mã Lai (Malaixia), Xingapo và Brunây. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q32",
+        "origNum": 32,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Đến cuối thế kỉ XIX, những nước nào ở Đông Nam Á đã trở thành thuộc địa của thực dân Pháp?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q32-o1",
+            "origLetter": "A",
+            "text": "Phi-líp-pin, Mi-an-ma, Lào.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q32-o2",
+            "origLetter": "B",
+            "text": "Việt Nam, Lào, Cam-pu-chia.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Pháp hoàn thành xâm lược 3 nước Đông Dương: Việt Nam, Lào, Cam-pu-chia. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q32-o3",
+            "origLetter": "C",
+            "text": "Cam-pu-chia, Ma-lai-xi-a, Lào.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q32-o4",
+            "origLetter": "D",
+            "text": "Xiêm, Mi-an-ma, In-đô-nê-xi-a.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Pháp hoàn thành xâm lược 3 nước Đông Dương: Việt Nam, Lào, Cam-pu-chia. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q33",
+        "origNum": 33,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Đến cuối thế kỉ XIX – đầu thế kỉ XX, phần lớn quần đảo In-đô-nê-xi-a ngày nay nằm dưới sự cai trị của thực dân",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q33-o1",
+            "origLetter": "A",
+            "text": "Pháp.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q33-o2",
+            "origLetter": "B",
+            "text": "Mỹ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q33-o3",
+            "origLetter": "C",
+            "text": "Hà Lan.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Thực dân Hà Lan thống trị phần lớn quần đảo In-đô-nê-xi-a. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q33-o4",
+            "origLetter": "D",
+            "text": "Bồ Đào Nha.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Thực dân Hà Lan thống trị phần lớn quần đảo In-đô-nê-xi-a. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q34",
+        "origNum": 34,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Ở Đông Nam Á, quốc gia nào dưới đây không trở thành thuộc địa của thực dân phương Tây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q34-o1",
+            "origLetter": "A",
+            "text": "Mi-an-ma.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q34-o2",
+            "origLetter": "B",
+            "text": "Phi-líp-pin.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q34-o3",
+            "origLetter": "C",
+            "text": "In-đô-nê-xi-a.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q34-o4",
+            "origLetter": "D",
+            "text": "Xiêm.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Xiêm (Thái Lan ngày nay) giữ được độc lập tương đối nhờ cải cách và ngoại giao mềm dẻo. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Xiêm (Thái Lan ngày nay) giữ được độc lập tương đối nhờ cải cách và ngoại giao mềm dẻo. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q35",
+        "origNum": 35,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Cuộc cải cách ở Xiêm diễn ra nổi bật nhất vào giai đoạn nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q35-o1",
+            "origLetter": "A",
+            "text": "Thế kỉ XV – thế kỉ XVI.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q35-o2",
+            "origLetter": "B",
+            "text": "Đầu thế kỉ XVII.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q35-o3",
+            "origLetter": "C",
+            "text": "Cuối thế kỉ XIX – đầu thế kỉ XX.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Cải cách nổi bật dưới triều vua Ra-ma V diễn ra cuối thế kỉ XIX – đầu thế kỉ XX. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q35-o4",
+            "origLetter": "D",
+            "text": "Sau Chiến tranh thế giới thứ hai.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Cải cách nổi bật dưới triều vua Ra-ma V diễn ra cuối thế kỉ XIX – đầu thế kỉ XX. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q36",
+        "origNum": 36,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nội dung nào sau đây không phản ánh đúng ý nghĩa của công cuộc cải cách đất nước ở Xiêm (cuối thế kỉ XIX – đầu thế kỉ XX)?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q36-o1",
+            "origLetter": "A",
+            "text": "Phản ánh tinh thần độc lập, tự chủ, linh hoạt của người Thái.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q36-o2",
+            "origLetter": "B",
+            "text": "Đưa Vương quốc Xiêm phát triển theo con đường tư bản chủ nghĩa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q36-o3",
+            "origLetter": "C",
+            "text": "Giúp Xiêm giữ được độc lập, thoát khỏi nguy cơ trở thành thuộc địa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q36-o4",
+            "origLetter": "D",
+            "text": "Xiêm phát triển mạnh mẽ, trở thành nước đế quốc duy nhất ở châu Á.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Nhật Bản mới trở thành nước đế quốc ở châu Á, không phải Xiêm. Loại A, B, C vì đều đúng."
+          }
+        ],
+        "steps": [
+          "Nhật Bản mới trở thành nước đế quốc ở châu Á, không phải Xiêm. Loại A, B, C vì đều đúng."
+        ]
+      },
+      {
+        "id": "dc-su11-q37",
+        "origNum": 37,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nội dung nào sau đây không phải là kết quả của công cuộc cải cách ở Xiêm?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q37-o1",
+            "origLetter": "A",
+            "text": "Đất nước được phát triển theo con đường tư bản chủ nghĩa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q37-o2",
+            "origLetter": "B",
+            "text": "Thoát khỏi nguy cơ trở thành nước thuộc địa của phương Tây.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q37-o3",
+            "origLetter": "C",
+            "text": "Là quốc gia duy nhất ở Đông Nam Á vẫn giữ được độc lập.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q37-o4",
+            "origLetter": "D",
+            "text": "Từng bước lật đổ và xóa bỏ tàn dư chế độ phong kiến ở Xiêm.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Cải cách do triều đình phong kiến tiến hành từ trên xuống nên vẫn duy trì chế độ quân chủ, chưa lật đổ/xóa bỏ hoàn toàn tàn dư phong kiến. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Cải cách do triều đình phong kiến tiến hành từ trên xuống nên vẫn duy trì chế độ quân chủ, chưa lật đổ/xóa bỏ hoàn toàn tàn dư phong kiến. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q38",
+        "origNum": 38,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Xiêm giữ được độc lập tương đối trước sự xâm lược của thực dân phương Tây chủ yếu nhờ",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q38-o1",
+            "origLetter": "A",
+            "text": "đánh bại hoàn toàn liên quân Anh – Pháp trên biển.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q38-o2",
+            "origLetter": "B",
+            "text": "chính sách ngoại giao mềm dẻo và cải cách hiện đại hóa đất nước.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Nhờ cải cách hiện đại hóa kết hợp ngoại giao \"cây sậy\" mềm dẻo giữa Anh và Pháp. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q38-o3",
+            "origLetter": "C",
+            "text": "nhận được sự bảo hộ quân sự của các nước xã hội chủ nghĩa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q38-o4",
+            "origLetter": "D",
+            "text": "nằm biệt lập hoàn toàn ngoài tuyến hàng hải quốc tế.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Nhờ cải cách hiện đại hóa kết hợp ngoại giao \"cây sậy\" mềm dẻo giữa Anh và Pháp. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q39",
+        "origNum": 39,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Chính sách cai trị của thực dân phương Tây ở Đông Nam Á gây ra hậu quả kinh tế nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q39-o1",
+            "origLetter": "A",
+            "text": "Phát triển đồng đều mọi ngành công nghiệp nặng ở thuộc địa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q39-o2",
+            "origLetter": "B",
+            "text": "Biến các nước thuộc địa thành trung tâm tài chính của thế giới.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q39-o3",
+            "origLetter": "C",
+            "text": "Xóa bỏ hoàn toàn tình trạng bóc lột nông dân bản địa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q39-o4",
+            "origLetter": "D",
+            "text": "Nền kinh tế thuộc địa lệ thuộc, mất cân đối và bị bóc lột nặng nề.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Kinh tế bị kìm hãm, biến thành nơi cung cấp nguyên liệu và thị trường tiêu thụ nên lệ thuộc, mất cân đối. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Kinh tế bị kìm hãm, biến thành nơi cung cấp nguyên liệu và thị trường tiêu thụ nên lệ thuộc, mất cân đối. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q40",
+        "origNum": 40,
+        "part": 1,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thủ đoạn phổ biến của các nước thực dân phương Tây khi xâm lược Đông Nam Á là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q40-o1",
+            "origLetter": "A",
+            "text": "chỉ dùng thương mại hòa bình, không can thiệp quân sự.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q40-o2",
+            "origLetter": "B",
+            "text": "nhường quyền kiểm soát vùng biển cho các nước láng giềng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q40-o3",
+            "origLetter": "C",
+            "text": "kết hợp xâm lược quân sự với can thiệp, chi phối chính trị – ngoại giao.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Thực dân kết hợp dùng vũ lực quân sự với ngoại giao, mua chuộc, chia để trị. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q40-o4",
+            "origLetter": "D",
+            "text": "trao trả độc lập ngay sau khi thiết lập thương điếm.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Thực dân kết hợp dùng vũ lực quân sự với ngoại giao, mua chuộc, chia để trị. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q41",
+        "origNum": 41,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sau khi Nhật đầu hàng đồng minh năm 1945, những quốc gia nào ở Đông Nam Á đã tiến hành giành được độc lập dân tộc?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q41-o1",
+            "origLetter": "A",
+            "text": "Việt Nam, Lào, Campuchia.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q41-o2",
+            "origLetter": "B",
+            "text": "Việt Nam, Lào, Mi-an-ma.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q41-o3",
+            "origLetter": "C",
+            "text": "Việt Nam, Lào, In-đô-nê-xi-a.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q41-o4",
+            "origLetter": "D",
+            "text": "In-đô-nê-xi-a, Việt Nam, Lào.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Ba quốc gia giành độc lập sớm nhất năm 1945 là In-đô-nê-xi-a, Việt Nam và Lào (lưu ý đề gốc in trùng 3 nước ở cả C và D, chỉ khác thứ tự; ưu tiên D theo thứ tự thời gian tuyên bố độc lập 17/8, 2/9, 12/10/1945). Loại A, B."
+          }
+        ],
+        "steps": [
+          "Ba quốc gia giành độc lập sớm nhất năm 1945 là In-đô-nê-xi-a, Việt Nam và Lào (lưu ý đề gốc in trùng 3 nước ở cả C và D, chỉ khác thứ tự; ưu tiên D theo thứ tự thời gian tuyên bố độc lập 17/8, 2/9, 12/10/1945). Loại A, B."
+        ]
+      },
+      {
+        "id": "dc-su11-q42",
+        "origNum": 42,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sau khi giành độc lập, các nước Đông Nam Á phải đối mặt với tình trạng",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q42-o1",
+            "origLetter": "A",
+            "text": "lệ thuộc nặng nề vào nước ngoài.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Kinh tế lạc hậu, què quặt và lệ thuộc nặng nề vào nước ngoài do hậu quả thực dân để lại. Loại B, C, D."
+          },
+          {
+            "id": "dc-su11-q42-o2",
+            "origLetter": "B",
+            "text": "độc lập hoàn toàn về kinh tế.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q42-o3",
+            "origLetter": "C",
+            "text": "phát triển đồng đều về kinh tế.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q42-o4",
+            "origLetter": "D",
+            "text": "công nghiệp hóa nền kinh tế.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Kinh tế lạc hậu, què quặt và lệ thuộc nặng nề vào nước ngoài do hậu quả thực dân để lại. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q43",
+        "origNum": 43,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Cao trào đấu tranh giành độc lập của các nước Đông Nam Á diễn ra mạnh mẽ nhất vào thời điểm nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q43-o1",
+            "origLetter": "A",
+            "text": "Đầu thế kỉ XVII.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q43-o2",
+            "origLetter": "B",
+            "text": "Cuối thế kỉ XVIII.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q43-o3",
+            "origLetter": "C",
+            "text": "Gắn với Chiến tranh thế giới thứ hai và sau chiến tranh.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Chính xác là giai đoạn trong và ngay sau Chiến tranh thế giới thứ hai (1945 trở đi). Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q43-o4",
+            "origLetter": "D",
+            "text": "Đầu thế kỉ XXI.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Chính xác là giai đoạn trong và ngay sau Chiến tranh thế giới thứ hai (1945 trở đi). Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q44",
+        "origNum": 44,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quốc gia nào ở Đông Nam Á tuyên bố độc lập vào tháng 8 năm 1945?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q44-o1",
+            "origLetter": "A",
+            "text": "Phi-líp-pin.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q44-o2",
+            "origLetter": "B",
+            "text": "Ma-lai-xi-a.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q44-o3",
+            "origLetter": "C",
+            "text": "Bru-nây.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q44-o4",
+            "origLetter": "D",
+            "text": "In-đô-nê-xi-a.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). In-đô-nê-xi-a tuyên bố độc lập ngày 17/8/1945. Loại A (1946), B (1957), C (1984)."
+          }
+        ],
+        "steps": [
+          "In-đô-nê-xi-a tuyên bố độc lập ngày 17/8/1945. Loại A (1946), B (1957), C (1984)."
+        ]
+      },
+      {
+        "id": "dc-su11-q45",
+        "origNum": 45,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Dưới ách thống trị của thực dân, các nước Đông Nam Á chịu ảnh hưởng nặng nề về",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q45-o1",
+            "origLetter": "A",
+            "text": "khí hậu nhiệt đới gió mùa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q45-o2",
+            "origLetter": "B",
+            "text": "kinh tế, xã hội và văn hóa – giáo dục.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Sự cai trị thực dân tác động sâu sắc tới kinh tế, xã hội và văn hóa – giáo dục. Loại A, C, D (điều kiện tự nhiên không do thực dân tạo ra)."
+          },
+          {
+            "id": "dc-su11-q45-o3",
+            "origLetter": "C",
+            "text": "vị trí tiếp giáp Thái Bình Dương.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q45-o4",
+            "origLetter": "D",
+            "text": "địa hình núi và đồng bằng.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Sự cai trị thực dân tác động sâu sắc tới kinh tế, xã hội và văn hóa – giáo dục. Loại A, C, D (điều kiện tự nhiên không do thực dân tạo ra)."
+        ]
+      },
+      {
+        "id": "dc-su11-q46",
+        "origNum": 46,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Điểm mới nổi bật của phong trào đấu tranh giành độc lập dân tộc ở Đông Nam Á từ sau Chiến tranh thế giới thứ nhất là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q46-o1",
+            "origLetter": "A",
+            "text": "giai cấp tư sản và giai cấp vô sản bắt đầu tham gia lãnh đạo phong trào.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Sau CTTG I, hai giai cấp mới là tư sản và vô sản trưởng thành và tham gia lãnh đạo phong trào. Loại B, C, D."
+          },
+          {
+            "id": "dc-su11-q46-o2",
+            "origLetter": "B",
+            "text": "phong trào chỉ diễn ra dưới hình thức khởi nghĩa vũ trang của nông dân.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q46-o3",
+            "origLetter": "C",
+            "text": "tầng lớp quý tộc phong kiến giữ vai trò lãnh đạo duy nhất ở các nước.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q46-o4",
+            "origLetter": "D",
+            "text": "tất cả các nước Đông Nam Á đều giành được độc lập hoàn toàn.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Sau CTTG I, hai giai cấp mới là tư sản và vô sản trưởng thành và tham gia lãnh đạo phong trào. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q47",
+        "origNum": 47,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong quá trình tái thiết và phát triển sau khi giành độc lập, các nước Đông Nam Á đã tập trung thực hiện nhiệm vụ trọng tâm nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q47-o1",
+            "origLetter": "A",
+            "text": "Tiến hành công nghiệp hóa, hiện đại hóa để phát triển kinh tế – xã hội.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Ưu tiên công nghiệp hóa, hiện đại hóa nhằm xây dựng nền kinh tế tự chủ và phát triển. Loại B, C, D."
+          },
+          {
+            "id": "dc-su11-q47-o2",
+            "origLetter": "B",
+            "text": "Duy trì nền kinh tế tự cung tự cấp, đóng cửa với thị trường bên ngoài.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q47-o3",
+            "origLetter": "C",
+            "text": "Chỉ tập trung phát triển nông nghiệp truyền thống, hạn chế công nghiệp.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q47-o4",
+            "origLetter": "D",
+            "text": "Phụ thuộc hoàn toàn vào viện trợ kinh tế của các nước thực dân cũ.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Ưu tiên công nghiệp hóa, hiện đại hóa nhằm xây dựng nền kinh tế tự chủ và phát triển. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q48",
+        "origNum": 48,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sự tham gia của giai cấp vô sản và tư sản bản địa vào cuộc đấu tranh giải phóng dân tộc ở Đông Nam Á cho thấy",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q48-o1",
+            "origLetter": "A",
+            "text": "chế độ phong kiến đã hoàn toàn biến mất từ thế kỉ XVI.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q48-o2",
+            "origLetter": "B",
+            "text": "nhân dân các nước Đông Nam Á từ bỏ đấu tranh chính trị.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q48-o3",
+            "origLetter": "C",
+            "text": "cơ cấu xã hội và lực lượng lãnh đạo phong trào có sự phát triển mới.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Chứng tỏ cơ cấu xã hội biến đổi và lực lượng lãnh đạo có bước phát triển mới hiện đại hơn. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q48-o4",
+            "origLetter": "D",
+            "text": "các nước thực dân tự nguyện rút lui khỏi khu vực.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Chứng tỏ cơ cấu xã hội biến đổi và lực lượng lãnh đạo có bước phát triển mới hiện đại hơn. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q49",
+        "origNum": 49,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Sau khi giành độc lập, nhiều nước Đông Nam Á đẩy mạnh hợp tác khu vực chủ yếu nhằm",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q49-o1",
+            "origLetter": "A",
+            "text": "thành lập liên minh quân sự chống lại mọi nước láng giềng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q49-o2",
+            "origLetter": "B",
+            "text": "duy trì tình trạng xung đột biên giới kéo dài.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q49-o3",
+            "origLetter": "C",
+            "text": "khôi phục chế độ cai trị thực dân kiểu cũ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q49-o4",
+            "origLetter": "D",
+            "text": "tạo môi trường hòa bình, ổn định để phát triển kinh tế – xã hội.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Hợp tác khu vực (tiêu biểu là ASEAN) nhằm giữ hòa bình, ổn định để cùng phát triển. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Hợp tác khu vực (tiêu biểu là ASEAN) nhằm giữ hòa bình, ổn định để cùng phát triển. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q50",
+        "origNum": 50,
+        "part": 1,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Đấu tranh chống thực dân ở Đông Nam Á thắng lợi đã góp phần quan trọng vào việc",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q50-o1",
+            "origLetter": "A",
+            "text": "làm suy yếu phong trào giải phóng dân tộc trên thế giới.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q50-o2",
+            "origLetter": "B",
+            "text": "làm sụp đổ hệ thống thuộc địa của chủ nghĩa thực dân cũ.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Góp phần trực tiếp vào sự tan rã, sụp đổ của hệ thống thuộc địa chủ nghĩa thực dân cũ. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q50-o3",
+            "origLetter": "C",
+            "text": "biến Đông Nam Á thành lãnh thổ hải ngoại của châu Âu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q50-o4",
+            "origLetter": "D",
+            "text": "xóa bỏ mọi sự khác biệt về trình độ phát triển kinh tế.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Góp phần trực tiếp vào sự tan rã, sụp đổ của hệ thống thuộc địa chủ nghĩa thực dân cũ. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q51",
+        "origNum": 51,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trận quyết chiến trong cuộc kháng chiến chống quân Tống năm 1075–1077 là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q51-o1",
+            "origLetter": "A",
+            "text": "trận Rạch Gầm – Xoài Mút.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q51-o2",
+            "origLetter": "B",
+            "text": "trận Ngọc Hồi – Đống Đa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q51-o3",
+            "origLetter": "C",
+            "text": "trận phòng tuyến Như Nguyệt.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Phòng tuyến sông Như Nguyệt (1077) là trận quyết chiến chống Tống của nhà Lý. Loại A (chống Xiêm 1785), B (chống Thanh 1789), D (chống Nguyên 1285)."
+          },
+          {
+            "id": "dc-su11-q51-o4",
+            "origLetter": "D",
+            "text": "trận Tây Kết – Hàm Tử.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Phòng tuyến sông Như Nguyệt (1077) là trận quyết chiến chống Tống của nhà Lý. Loại A (chống Xiêm 1785), B (chống Thanh 1789), D (chống Nguyên 1285)."
+        ]
+      },
+      {
+        "id": "dc-su11-q52",
+        "origNum": 52,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Năm 1075, trước hành động chuẩn bị xâm lược Đại Việt của nhà Tống, nhà Lý thực hiện kế sách nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q52-o1",
+            "origLetter": "A",
+            "text": "Tiên phát chế nhân.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Lý Thường Kiệt chủ động đánh trước để chặn thế mạnh của giặc (\"Tiên phát chế nhân\"). Loại B, C, D."
+          },
+          {
+            "id": "dc-su11-q52-o2",
+            "origLetter": "B",
+            "text": "Ngụ binh ư nông.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q52-o3",
+            "origLetter": "C",
+            "text": "Nội ứng, ngoại hợp.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q52-o4",
+            "origLetter": "D",
+            "text": "Viễn giao, cận công.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Lý Thường Kiệt chủ động đánh trước để chặn thế mạnh của giặc (\"Tiên phát chế nhân\"). Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q53",
+        "origNum": 53,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trận thủy chiến nổi tiếng năm 938 trên sông Bạch Đằng do Ngô Quyền lãnh đạo đã đánh bại quân xâm lược nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q53-o1",
+            "origLetter": "A",
+            "text": "Quân Nguyên – Mông.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q53-o2",
+            "origLetter": "B",
+            "text": "Quân Thanh.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q53-o3",
+            "origLetter": "C",
+            "text": "Quân Nam Hán.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Năm 938, Ngô Quyền đánh tan quân Nam Hán do Lưu Hoằng Tháo chỉ huy trên sông Bạch Đằng. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q53-o4",
+            "origLetter": "D",
+            "text": "Quân Xiêm.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Năm 938, Ngô Quyền đánh tan quân Nam Hán do Lưu Hoằng Tháo chỉ huy trên sông Bạch Đằng. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q54",
+        "origNum": 54,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Lãnh thổ Việt Nam nằm ở vị trí địa chiến lược quan trọng nào ở khu vực và thế giới?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q54-o1",
+            "origLetter": "A",
+            "text": "Nằm sâu trong nội địa châu Á, không giáp biển.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q54-o2",
+            "origLetter": "B",
+            "text": "Cầu nối giữa Đông Nam Á lục địa và hải đảo, tiếp giáp Biển Đông.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Việt Nam là cầu nối giữa Đông Nam Á lục địa và hải đảo, nằm trên tuyến giao thông hàng hải qua Biển Đông. Loại A, C, D."
+          },
+          {
+            "id": "dc-su11-q54-o3",
+            "origLetter": "C",
+            "text": "Nằm ở khu vực Bắc Cực.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q54-o4",
+            "origLetter": "D",
+            "text": "Nằm biệt lập ở Nam Mỹ.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Việt Nam là cầu nối giữa Đông Nam Á lục địa và hải đảo, nằm trên tuyến giao thông hàng hải qua Biển Đông. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q55",
+        "origNum": 55,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Cuộc kháng chiến chống quân xâm lược nào dưới đây ở Việt Nam không giành được thắng lợi?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q55-o1",
+            "origLetter": "A",
+            "text": "Kháng chiến chống quân Tống (1075 – 1077).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q55-o2",
+            "origLetter": "B",
+            "text": "Kháng chiến chống quân Nguyên – Mông (thế kỉ XIII).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q55-o3",
+            "origLetter": "C",
+            "text": "Kháng chiến chống quân Thanh (1789).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q55-o4",
+            "origLetter": "D",
+            "text": "Kháng chiến chống quân Minh của nhà Hồ (1406 – 1407).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Kháng chiến chống quân Minh của nhà Hồ (1406–1407) thất bại, Đại Việt rơi vào ách đô hộ nhà Minh. Loại A, B, C vì đều thắng lợi."
+          }
+        ],
+        "steps": [
+          "Kháng chiến chống quân Minh của nhà Hồ (1406–1407) thất bại, Đại Việt rơi vào ách đô hộ nhà Minh. Loại A, B, C vì đều thắng lợi."
+        ]
+      },
+      {
+        "id": "dc-su11-q56",
+        "origNum": 56,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nội dung nào sau đây không phản ánh đúng ý nghĩa của các cuộc kháng chiến thành công trong tiến trình lịch sử của dân tộc Việt Nam?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q56-o1",
+            "origLetter": "A",
+            "text": "Để lại những bài học kinh nghiệm quý giá cho dân tộc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q56-o2",
+            "origLetter": "B",
+            "text": "Nâng cao lòng tự hào và ý thức tự tôn, tự cường dân tộc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q56-o3",
+            "origLetter": "C",
+            "text": "Nối tiếp những truyền thống tốt đẹp cộng đồng dân tộc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q56-o4",
+            "origLetter": "D",
+            "text": "Bước đầu hình thành hệ tư tưởng trung quân và ái quốc.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Kháng chiến thắng lợi củng cố truyền thống yêu nước, tự cường và để lại bài học quân sự; không phải \"bước đầu hình thành hệ tư tưởng trung quân và ái quốc\". Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Kháng chiến thắng lợi củng cố truyền thống yêu nước, tự cường và để lại bài học quân sự; không phải \"bước đầu hình thành hệ tư tưởng trung quân và ái quốc\". Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q57",
+        "origNum": 57,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nguyên nhân chính dẫn đến sự thất bại của cuộc kháng chiến chống Pháp xâm lược của quân và dân từ 1858 đến 1884 là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q57-o1",
+            "origLetter": "A",
+            "text": "thiếu đường lối, giai cấp lãnh đạo đúng đắn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q57-o2",
+            "origLetter": "B",
+            "text": "sự so sánh lực lượng quá chênh lệch.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q57-o3",
+            "origLetter": "C",
+            "text": "thiếu kiên quyết đánh giặc và thắng giặc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q57-o4",
+            "origLetter": "D",
+            "text": "thái độ nhu nhược của triều đình.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Theo đáp án chuẩn bám sát đề này là D (thái độ nhu nhược, cầu hòa của triều đình nhà Nguyễn là nguyên nhân chính khiến kháng chiến thất bại từng bước từ 1858 đến 1884; lưu ý ý A cũng gần nghĩa về mặt hạn chế lịch sử). Loại B, C."
+          }
+        ],
+        "steps": [
+          "Theo đáp án chuẩn bám sát đề này là D (thái độ nhu nhược, cầu hòa của triều đình nhà Nguyễn là nguyên nhân chính khiến kháng chiến thất bại từng bước từ 1858 đến 1884; lưu ý ý A cũng gần nghĩa về mặt hạn chế lịch sử). Loại B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q58",
+        "origNum": 58,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Một trong những nguyên nhân quan trọng khiến cuộc kháng chiến của nhà Hồ chống quân Minh (1406 – 1407) thất bại là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q58-o1",
+            "origLetter": "A",
+            "text": "quân Minh không sử dụng vũ khí và lực lượng đông đảo.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q58-o2",
+            "origLetter": "B",
+            "text": "nhân dân không tham gia kháng chiến từ đầu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q58-o3",
+            "origLetter": "C",
+            "text": "nhà Hồ chưa tập hợp được sự đồng thuận, đoàn kết rộng rãi của nhân dân.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Nhà Hồ không đoàn kết được toàn dân, quá dựa vào thành lũy (\"lòng dân không theo\"). Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q58-o4",
+            "origLetter": "D",
+            "text": "Đại Việt không có hệ thống thành lũy phòng thủ.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Nhà Hồ không đoàn kết được toàn dân, quá dựa vào thành lũy (\"lòng dân không theo\"). Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q59",
+        "origNum": 59,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Vị trí địa chiến lược thuận lợi về kinh tế – giao thông cũng đặt ra thách thức nào cho lịch sử chống ngoại xâm của Việt Nam?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q59-o1",
+            "origLetter": "A",
+            "text": "Khiến đất nước không có tài nguyên thiên nhiên.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q59-o2",
+            "origLetter": "B",
+            "text": "Làm suy giảm truyền thống đoàn kết cộng đồng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q59-o3",
+            "origLetter": "C",
+            "text": "Ngăn cản giao lưu văn hóa với các nước láng giềng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q59-o4",
+            "origLetter": "D",
+            "text": "Dễ trở thành đối tượng nhòm ngó, xâm lược của các thế lực bành trướng.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Chính vị trí địa chiến lược quan trọng khiến Việt Nam thường xuyên bị các thế lực ngoại bang nhòm ngó xâm lược. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Chính vị trí địa chiến lược quan trọng khiến Việt Nam thường xuyên bị các thế lực ngoại bang nhòm ngó xâm lược. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-su11-q60",
+        "origNum": 60,
+        "part": 1,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Điểm chung của các cuộc kháng chiến thắng lợi tiêu biểu trong lịch sử Việt Nam là",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-su11-q60-o1",
+            "origLetter": "A",
+            "text": "chỉ dựa vào yếu tố thời tiết thuận lợi.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q60-o2",
+            "origLetter": "B",
+            "text": "không cần tổ chức phòng thủ hay phản công.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-su11-q60-o3",
+            "origLetter": "C",
+            "text": "phát huy tinh thần yêu nước, đoàn kết toàn dân và nghệ thuật quân sự sáng tạo.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Ba trụ cột tạo nên thắng lợi: yêu nước – đoàn kết toàn dân – nghệ thuật quân sự sáng tạo. Loại A, B, D."
+          },
+          {
+            "id": "dc-su11-q60-o4",
+            "origLetter": "D",
+            "text": "dựa hoàn toàn vào quân viện trợ từ bên ngoài.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Ba trụ cột tạo nên thắng lợi: yêu nước – đoàn kết toàn dân – nghệ thuật quân sự sáng tạo. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-su11-q61",
+        "origNum": 3,
+        "part": 2,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Sau năm 1978, công cuộc cải cách và mở cửa ở Trung Quốc đã chuyển trọng tâm sang phát triển kinh tế, thu hút vốn và công nghệ bên ngoài, từng bước xây dựng nền kinh tế thị trường đặc sắc Trung Quốc, đưa đất nước thoát khỏi tình trạng trì trệ kéo dài.” (Tạp chí Cộng sản)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Công cuộc cải cách, mở cửa ở Trung Quốc được triển khai từ sau năm 1978.",
+            "answer": true,
+            "explanation": "Đúng theo câu đầu tư liệu."
+          },
+          {
+            "label": "b",
+            "text": "Cải cách, mở cửa ở Trung Quốc diễn ra trước Chiến tranh thế giới thứ hai.",
+            "answer": false,
+            "explanation": "Sai mốc thời gian (năm 1978 là sau CTTG II)."
+          },
+          {
+            "label": "c",
+            "text": "Việc kết hợp cải cách kinh tế với mở cửa hội nhập giúp Trung Quốc huy động nguồn lực và thúc đẩy tăng trưởng.",
+            "answer": true,
+            "explanation": "Thu hút vốn, công nghệ bên ngoài giúp thoát trì trệ."
+          },
+          {
+            "label": "d",
+            "text": "Công cuộc cải cách, mở cửa đồng nghĩa với việc Trung Quốc từ bỏ hoàn toàn sự quản lí của Nhà nước đối với kinh tế.",
+            "answer": false,
+            "explanation": "Vẫn giữ sự quản lí, định hướng của Nhà nước XHCN."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng theo câu đầu tư liệu.",
+          "b) SAI. Sai mốc thời gian (năm 1978 là sau CTTG II).",
+          "c) ĐÚNG. Thu hút vốn, công nghệ bên ngoài giúp thoát trì trệ.",
+          "d) SAI. Vẫn giữ sự quản lí, định hướng của Nhà nước XHCN."
+        ]
+      },
+      {
+        "id": "dc-su11-q62",
+        "origNum": 4,
+        "part": 2,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Sự khủng hoảng và sụp đổ của mô hình chủ nghĩa xã hội ở Liên Xô và các nước Đông Âu cuối thế kỉ XX không chỉ do tác động chống phá từ bên ngoài mà còn bắt nguồn sâu xa từ những hạn chế kéo dài trong cơ chế quản lí kinh tế – xã hội và sự chậm trễ trong đổi mới.” (Báo Nhân Dân)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Đoạn tư liệu đề cập đến sự khủng hoảng, sụp đổ của mô hình chủ nghĩa xã hội ở Liên Xô và Đông Âu cuối thế kỉ XX.",
+            "answer": true,
+            "explanation": "Đúng nội dung trọng tâm của đoạn trích."
+          },
+          {
+            "label": "b",
+            "text": "Mô hình chủ nghĩa xã hội ở Liên Xô và Đông Âu sụp đổ hoàn toàn do yếu tố tự nhiên.",
+            "answer": false,
+            "explanation": "Không do yếu tố tự nhiên mà do hạn chế cơ chế quản lí và chống phá bên ngoài."
+          },
+          {
+            "label": "c",
+            "text": "Những khiếm khuyết trong cơ chế quản lí và chậm đổi mới là nguyên nhân chủ quan quan trọng dẫn đến khủng hoảng.",
+            "answer": true,
+            "explanation": "Đúng nguyên nhân chủ quan nêu trong tư liệu."
+          },
+          {
+            "label": "d",
+            "text": "Sự sụp đổ ở Liên Xô và Đông Âu chứng tỏ mọi mô hình phát triển theo định hướng xã hội chủ nghĩa đều thất bại.",
+            "answer": false,
+            "explanation": "Thực tế Việt Nam, Trung Quốc, Cu-ba, Lào vẫn tiếp tục phát triển."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nội dung trọng tâm của đoạn trích.",
+          "b) SAI. Không do yếu tố tự nhiên mà do hạn chế cơ chế quản lí và chống phá bên ngoài.",
+          "c) ĐÚNG. Đúng nguyên nhân chủ quan nêu trong tư liệu.",
+          "d) SAI. Thực tế Việt Nam, Trung Quốc, Cu-ba, Lào vẫn tiếp tục phát triển."
+        ]
+      },
+      {
+        "id": "dc-su11-q63",
+        "origNum": 5,
+        "part": 2,
+        "chapter": "Bài 4 - Sự phát triển của chủ nghĩa xã hội từ sau CTTG II đến nay",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Bước vào thập niên đầu thế kỉ XXI, các nước xã hội chủ nghĩa còn lại như Việt Nam, Trung Quốc, Cu-ba, Lào tiếp tục kiên định mục tiêu phát triển độc lập, chủ động hội nhập quốc tế và cải cách, đổi mới để nâng cao vị thế đất nước.” (VietnamPlus)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Việt Nam, Trung Quốc, Cu-ba, Lào là những quốc gia theo định hướng xã hội chủ nghĩa được nhắc tới trong đoạn trích.",
+            "answer": true,
+            "explanation": "Đúng nguyên văn 4 quốc gia trong tư liệu."
+          },
+          {
+            "label": "b",
+            "text": "Đoạn tư liệu khẳng định các nước xã hội chủ nghĩa ngừng đổi mới từ đầu thế kỉ XXI.",
+            "answer": false,
+            "explanation": "Ngược lại, các nước tiếp tục đẩy mạnh cải cách, đổi mới."
+          },
+          {
+            "label": "c",
+            "text": "Chủ động đổi mới và hội nhập quốc tế giúp các nước này thích ứng với bối cảnh mới và nâng cao vị thế.",
+            "answer": true,
+            "explanation": "Khớp với ý cuối của đoạn tư liệu."
+          },
+          {
+            "label": "d",
+            "text": "Độc lập dân tộc và phát triển đất nước không liên quan đến quá trình cải cách, đổi mới ở các nước này.",
+            "answer": false,
+            "explanation": "Cải cách, đổi mới là động lực trực tiếp để giữ độc lập và phát triển."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nguyên văn 4 quốc gia trong tư liệu.",
+          "b) SAI. Ngược lại, các nước tiếp tục đẩy mạnh cải cách, đổi mới.",
+          "c) ĐÚNG. Khớp với ý cuối của đoạn tư liệu.",
+          "d) SAI. Cải cách, đổi mới là động lực trực tiếp để giữ độc lập và phát triển."
+        ]
+      },
+      {
+        "id": "dc-su11-q64",
+        "origNum": 6,
+        "part": 2,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Điểm chung trong chính sách thống trị thực dân ở Đông Nam Á là khai thác, vơ vét và bòn rút của các quốc gia trong khu vực bằng chính sách thuế khoá đánh vào các tầng lớp nhân dân bản địa, cướp ruộng đất lập đồn điền, bóc lột sức người, khai thác tài nguyên...” (Lương Ninh, 2018, tr.377)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Thực dân phương Tây đã sử dụng nhiều thủ đoạn để cai trị, bóc lột nhân dân Đông Nam Á.",
+            "answer": true,
+            "explanation": "Đúng với các thủ đoạn thuế khóa, cướp ruộng, bóc lột sức người, khai thác tài nguyên."
+          },
+          {
+            "label": "b",
+            "text": "Chính sách cai trị của thực dân ở Đông Nam Á chỉ tập trung khai thác tài nguyên khoáng sản.",
+            "answer": false,
+            "explanation": "Còn khai thác nông nghiệp (cao su, cà phê, chè, lúa gạo) và công nghiệp."
+          },
+          {
+            "label": "c",
+            "text": "Cai trị, bóc lột nhân dân Đông Nam Á, thực dân phương Tây kết hợp phương thức bóc lột thực dân và phương thức bóc lột phong kiến.",
+            "answer": true,
+            "explanation": "Đặc điểm điển hình của chính sách cai trị thuộc địa."
+          },
+          {
+            "label": "d",
+            "text": "Thực dân phương Tây du nhập hoàn chỉnh phương thức sản xuất tư bản chủ nghĩa, đã làm thay đổi bộ mặt kinh tế các nước Đông Nam Á.",
+            "answer": false,
+            "explanation": "Không du nhập hoàn chỉnh mà kìm hãm, chỉ mở rộng bộ phận phục vụ chính quốc."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng với các thủ đoạn thuế khóa, cướp ruộng, bóc lột sức người, khai thác tài nguyên.",
+          "b) SAI. Còn khai thác nông nghiệp (cao su, cà phê, chè, lúa gạo) và công nghiệp.",
+          "c) ĐÚNG. Đặc điểm điển hình của chính sách cai trị thuộc địa.",
+          "d) SAI. Không du nhập hoàn chỉnh mà kìm hãm, chỉ mở rộng bộ phận phục vụ chính quốc."
+        ]
+      },
+      {
+        "id": "dc-su11-q65",
+        "origNum": 7,
+        "part": 2,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Cuộc thống trị Đông Nam Á của thực dân Âu – Mỹ diễn ra khá dài trong gần 4 thế kỉ. Kể từ khi đặt thương điếm đầu tiên vào thế kỉ XVI, sau đó là các cuộc chinh phục với nhiều thủ đoạn... đến cuối thế kỉ XIX đã hoàn tất công cuộc xâm lược các nước Đông Nam Á.” (Lương Ninh, 2005, tr.225)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Các nước Đông Nam Á đã có nền văn minh phát triển cao và giao lưu quốc tế trước khi thực dân Âu – Mỹ xâm lược vào thế kỉ VI.",
+            "answer": false,
+            "explanation": "Sai mốc thời gian: thực dân Âu – Mỹ xâm lược từ thế kỉ XVI, không phải thế kỉ VI."
+          },
+          {
+            "label": "b",
+            "text": "Các quốc gia Đông Nam Á khi bị xâm lược chủ yếu đang ở thời kì phong kiến độc lập, chưa có sự giao lưu với thế giới bên ngoài.",
+            "answer": true,
+            "explanation": "Khớp với thông tin trong đoạn trích đề bài."
+          },
+          {
+            "label": "c",
+            "text": "Quá trình xâm lược của chủ nghĩa thực dân Âu – Mỹ đã làm thay đổi cơ bản kết cấu xã hội và mâu thuẫn xã hội ở các nước Đông Nam Á.",
+            "answer": true,
+            "explanation": "Nảy sinh mâu thuẫn dân tộc giữa nhân dân thuộc địa với thực dân xâm lược."
+          },
+          {
+            "label": "d",
+            "text": "Quá trình xâm lược Đông Nam Á, các nước thực dân sử dụng vũ trang, quân sự và cả ngoại giao, trong đó ngoại giao có tính quyết định.",
+            "answer": false,
+            "explanation": "Sức mạnh vũ trang/quân sự mới là biện pháp quyết định, không phải ngoại giao."
+          }
+        ],
+        "steps": [
+          "a) SAI. Sai mốc thời gian: thực dân Âu – Mỹ xâm lược từ thế kỉ XVI, không phải thế kỉ VI.",
+          "b) ĐÚNG. Khớp với thông tin trong đoạn trích đề bài.",
+          "c) ĐÚNG. Nảy sinh mâu thuẫn dân tộc giữa nhân dân thuộc địa với thực dân xâm lược.",
+          "d) SAI. Sức mạnh vũ trang/quân sự mới là biện pháp quyết định, không phải ngoại giao."
+        ]
+      },
+      {
+        "id": "dc-su11-q66",
+        "origNum": 8,
+        "part": 2,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\nCùng đoạn tư liệu Lương Ninh (2005, tr.225) như Câu 7.",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Theo đoạn tư liệu, thực dân phương Tây đã xâm lược các nước Đông Nam Á từ thế kỉ XVI.",
+            "answer": true,
+            "explanation": "Đúng mốc đặt thương điếm đầu tiên vào thế kỉ XVI."
+          },
+          {
+            "label": "b",
+            "text": "Trước khi bị thực dân Âu – Mỹ xâm lược, Đông Nam Á đều là các quốc gia độc lập, tự chủ.",
+            "answer": false,
+            "explanation": "Tư liệu nêu có cả những vùng còn ở trình độ bộ tộc, tiền phong kiến."
+          },
+          {
+            "label": "c",
+            "text": "Quá trình xâm lược của chủ nghĩa thực dân Âu – Mỹ diễn ra lâu dài và gặp nhiều trở ngại.",
+            "answer": true,
+            "explanation": "Diễn ra gần 4 thế kỉ mới hoàn tất."
+          },
+          {
+            "label": "d",
+            "text": "Quá trình xâm lược Đông Nam Á, thực dân dùng vũ trang, quân sự không dùng ngoại giao.",
+            "answer": false,
+            "explanation": "Tư liệu nêu rõ dùng \"nhiều thủ đoạn, lúc mềm mỏng, lúc lừa bịp, khi cũng rất trắng trợn\"."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng mốc đặt thương điếm đầu tiên vào thế kỉ XVI.",
+          "b) SAI. Tư liệu nêu có cả những vùng còn ở trình độ bộ tộc, tiền phong kiến.",
+          "c) ĐÚNG. Diễn ra gần 4 thế kỉ mới hoàn tất.",
+          "d) SAI. Tư liệu nêu rõ dùng \"nhiều thủ đoạn, lúc mềm mỏng, lúc lừa bịp, khi cũng rất trắng trợn\"."
+        ]
+      },
+      {
+        "id": "dc-su11-q67",
+        "origNum": 9,
+        "part": 2,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Vương quốc Xiêm cuối thế kỉ XIX – đầu thế kỉ XX đứng trước sức ép lớn từ thực dân Anh và Pháp ở hai phía Đông và Tây. Nhờ tiến hành các cải cách hành chính, tài chính, giáo dục và thực hiện chính sách ngoại giao dung hòa, Xiêm đã tránh được ách đô hộ trực tiếp của thực dân phương Tây.” (Tạp chí Nghiên cứu Lịch sử)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Cuối thế kỉ XIX – đầu thế kỉ XX, Xiêm chịu sức ép từ các nước thực dân phương Tây.",
+            "answer": true,
+            "explanation": "Sức ép từ Anh (Tây) và Pháp (Đông)."
+          },
+          {
+            "label": "b",
+            "text": "Xiêm trở thành thuộc địa của thực dân Pháp ngay từ đầu thế kỉ XIX.",
+            "answer": false,
+            "explanation": "Xiêm không bị đô hộ trực tiếp."
+          },
+          {
+            "label": "c",
+            "text": "Cải cách kết hợp ngoại giao linh hoạt giúp Xiêm giữ vững nền độc lập tương đối trong khu vực.",
+            "answer": true,
+            "explanation": "Đúng ý nghĩa của cải cách và ngoại giao dung hòa."
+          },
+          {
+            "label": "d",
+            "text": "Công cuộc cải cách của Xiêm không mang lại bất kì thay đổi nào về quản lí nhà nước.",
+            "answer": false,
+            "explanation": "Có cải cách sâu rộng về hành chính, tài chính, giáo dục."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Sức ép từ Anh (Tây) và Pháp (Đông).",
+          "b) SAI. Xiêm không bị đô hộ trực tiếp.",
+          "c) ĐÚNG. Đúng ý nghĩa của cải cách và ngoại giao dung hòa.",
+          "d) SAI. Có cải cách sâu rộng về hành chính, tài chính, giáo dục."
+        ]
+      },
+      {
+        "id": "dc-su11-q68",
+        "origNum": 10,
+        "part": 2,
+        "chapter": "Bài 5 - Quá trình xâm lược và cai trị của CNTD ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Chế độ thực dân ở Đông Nam Á thiết lập bộ máy cai trị nhằm phục vụ mục đích vơ vét tài nguyên, mở rộng thị trường tiêu thụ hàng hóa công nghiệp của chính quốc và duy trì trật tự có lợi cho thực dân.” (Tạp chí Lịch sử Đảng)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Mục đích cai trị của thực dân ở Đông Nam Á gắn với khai thác tài nguyên và thị trường cho chính quốc.",
+            "answer": true,
+            "explanation": "Đúng nguyên văn tư liệu."
+          },
+          {
+            "label": "b",
+            "text": "Thực dân cai trị Đông Nam Á nhằm phát triển nền kinh tế tự chủ cho các nước bản địa.",
+            "answer": false,
+            "explanation": "Trái ngược hoàn toàn với mục đích vơ vét."
+          },
+          {
+            "label": "c",
+            "text": "Bộ máy cai trị thực dân phục vụ lợi ích của chính quốc hơn là lợi ích của nhân dân thuộc địa.",
+            "answer": true,
+            "explanation": "Duy trì trật tự có lợi cho chính quốc."
+          },
+          {
+            "label": "d",
+            "text": "Các nước thực dân không áp đặt thuế khóa hay thu hút nguyên liệu từ Đông Nam Á.",
+            "answer": false,
+            "explanation": "Thực tế áp đặt thuế khóa nặng nề để bóc lột."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nguyên văn tư liệu.",
+          "b) SAI. Trái ngược hoàn toàn với mục đích vơ vét.",
+          "c) ĐÚNG. Duy trì trật tự có lợi cho chính quốc.",
+          "d) SAI. Thực tế áp đặt thuế khóa nặng nề để bóc lột."
+        ]
+      },
+      {
+        "id": "dc-su11-q69",
+        "origNum": 11,
+        "part": 2,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Nhân dân Đông Nam Á vốn có truyền thống yêu nước bất khuất, kiên cường. Trong quá trình đấu tranh chống chủ nghĩa thực dân, các dân tộc trong khu vực đã trải qua nhiều giai đoạn với những hình thức và lực lượng lãnh đạo khác nhau...” (Tạp chí Lịch sử Đảng)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Đoạn tư liệu đề cập đến quá trình đấu tranh chống chủ nghĩa thực dân của các dân tộc ở Đông Nam Á qua nhiều giai đoạn với sự biến đổi về lực lượng lãnh đạo và hình thức đấu tranh.",
+            "answer": true,
+            "explanation": "Đúng nội dung đoạn trích."
+          },
+          {
+            "label": "b",
+            "text": "Phong trào đấu tranh giành độc lập ở Đông Nam Á diễn ra đơn tuyến, chỉ do giai cấp phong kiến lãnh đạo từ đầu đến khi giành độc lập hoàn toàn.",
+            "answer": false,
+            "explanation": "Chuyển từ phong kiến sang tư sản và vô sản."
+          },
+          {
+            "label": "c",
+            "text": "Sự chuyển biến từ đấu tranh mang khuynh hướng phong kiến sang đấu tranh theo khuynh hướng tư sản và vô sản phản ánh sự trưởng thành của các giai cấp, tầng lớp mới cùng tác động của bối cảnh lịch sử thời đại.",
+            "answer": true,
+            "explanation": "Phản ánh đúng quy luật lịch sử khu vực."
+          },
+          {
+            "label": "d",
+            "text": "Thắng lợi của cuộc đấu tranh chống chủ nghĩa thực dân ở Đông Nam Á chỉ phụ thuộc vào yếu tố khách quan từ bên ngoài mà không gắn với tinh thần bền bỉ của nhân dân bản địa.",
+            "answer": false,
+            "explanation": "Tinh thần yêu nước, bền bỉ của nhân dân bản địa là nhân tố quyết định."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nội dung đoạn trích.",
+          "b) SAI. Chuyển từ phong kiến sang tư sản và vô sản.",
+          "c) ĐÚNG. Phản ánh đúng quy luật lịch sử khu vực.",
+          "d) SAI. Tinh thần yêu nước, bền bỉ của nhân dân bản địa là nhân tố quyết định."
+        ]
+      },
+      {
+        "id": "dc-su11-q70",
+        "origNum": 12,
+        "part": 2,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Sau khi giành được độc lập dân tộc, các quốc gia Đông Nam Á bước vào giai đoạn tái thiết kinh tế, củng cố bộ máy nhà nước và từng bước mở rộng hợp tác khu vực để ổn định đời sống nhân dân.” (Báo Nhân Dân)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Sau khi giành độc lập, các nước Đông Nam Á bước vào thời kì tái thiết kinh tế và củng cố nhà nước.",
+            "answer": true,
+            "explanation": "Đúng nguyên văn tư liệu."
+          },
+          {
+            "label": "b",
+            "text": "Sau khi giành độc lập, các nước Đông Nam Á không cần phát triển kinh tế.",
+            "answer": false,
+            "explanation": "Trái với nhiệm vụ tái thiết kinh tế."
+          },
+          {
+            "label": "c",
+            "text": "Tái thiết kinh tế và hợp tác khu vực là những hướng đi quan trọng giúp các nước ổn định và phát triển.",
+            "answer": true,
+            "explanation": "Đúng ý nghĩa của chiến lược sau độc lập."
+          },
+          {
+            "label": "d",
+            "text": "Hợp tác khu vực ở Đông Nam Á chỉ diễn ra trước khi các nước giành được độc lập.",
+            "answer": false,
+            "explanation": "Diễn ra mạnh mẽ sau khi giành độc lập."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nguyên văn tư liệu.",
+          "b) SAI. Trái với nhiệm vụ tái thiết kinh tế.",
+          "c) ĐÚNG. Đúng ý nghĩa của chiến lược sau độc lập.",
+          "d) SAI. Diễn ra mạnh mẽ sau khi giành độc lập."
+        ]
+      },
+      {
+        "id": "dc-su11-q71",
+        "origNum": 13,
+        "part": 2,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Ảnh hưởng của chế độ thực dân để lại cho các nước Đông Nam Á nhiều di sản phức tạp, từ cơ cấu kinh tế kém đa dạng đến những chênh lệch về phát triển xã hội và giáo dục cần thời gian dài khắc phục.” (VietnamPlus)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Chế độ thực dân để lại những ảnh hưởng lâu dài đối với kinh tế và xã hội ở Đông Nam Á.",
+            "answer": true,
+            "explanation": "Đúng nguyên văn tư liệu."
+          },
+          {
+            "label": "b",
+            "text": "Sau khi thực dân rút đi, mọi hậu quả kinh tế – xã hội ở Đông Nam Á tự động biến mất ngay lập tức.",
+            "answer": false,
+            "explanation": "Cần thời gian dài khắc phục."
+          },
+          {
+            "label": "c",
+            "text": "Các nước Đông Nam Á cần nhiều nỗ lực cải cách, phát triển nội lực để khắc phục di sản thực dân.",
+            "answer": true,
+            "explanation": "Đúng yêu cầu thực tiễn sau độc lập."
+          },
+          {
+            "label": "d",
+            "text": "Di sản của chế độ thực dân không tác động gì đến quá trình phát triển sau độc lập.",
+            "answer": false,
+            "explanation": "Tác động trực tiếp và lâu dài."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nguyên văn tư liệu.",
+          "b) SAI. Cần thời gian dài khắc phục.",
+          "c) ĐÚNG. Đúng yêu cầu thực tiễn sau độc lập.",
+          "d) SAI. Tác động trực tiếp và lâu dài."
+        ]
+      },
+      {
+        "id": "dc-su11-q72",
+        "origNum": 14,
+        "part": 2,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Trong cuộc đấu tranh chống chủ nghĩa thực dân ở Đông Nam Á, nhiều quốc gia đã kết hợp đa dạng các hình thức đấu tranh chính trị, tư tưởng và vũ trang, tạo nên sức mạnh tổng hợp của phong trào giải phóng dân tộc.” (Tạp chí Lịch sử Đảng)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Phong trào chống thực dân ở Đông Nam Á sử dụng nhiều hình thức đấu tranh khác nhau.",
+            "answer": true,
+            "explanation": "Chính trị, tư tưởng và vũ trang."
+          },
+          {
+            "label": "b",
+            "text": "Các dân tộc Đông Nam Á chỉ sử dụng duy nhất một hình thức đấu tranh trong suốt lịch sử.",
+            "answer": false,
+            "explanation": "Kết hợp đa dạng nhiều hình thức."
+          },
+          {
+            "label": "c",
+            "text": "Sự kết hợp các hình thức đấu tranh góp phần nâng cao hiệu quả cuộc đấu tranh giành độc lập.",
+            "answer": true,
+            "explanation": "Tạo sức mạnh tổng hợp."
+          },
+          {
+            "label": "d",
+            "text": "Đấu tranh giành độc lập ở Đông Nam Á không có sự tham gia của quần chúng nhân dân.",
+            "answer": false,
+            "explanation": "Quần chúng nhân dân là lực lượng nòng cốt."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Chính trị, tư tưởng và vũ trang.",
+          "b) SAI. Kết hợp đa dạng nhiều hình thức.",
+          "c) ĐÚNG. Tạo sức mạnh tổng hợp.",
+          "d) SAI. Quần chúng nhân dân là lực lượng nòng cốt."
+        ]
+      },
+      {
+        "id": "dc-su11-q73",
+        "origNum": 15,
+        "part": 2,
+        "chapter": "Bài 6 - Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Hành trình giành độc lập của các dân tộc Đông Nam Á gắn liền với khát vọng tự quyết, khẳng định chủ quyền quốc gia và mở ra trang sử mới cho các dân tộc trong khu vực.” (Báo Quân đội nhân dân)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Độc lập dân tộc và chủ quyền quốc gia là khát vọng lớn của nhân dân Đông Nam Á.",
+            "answer": true,
+            "explanation": "Đúng nội dung đoạn trích."
+          },
+          {
+            "label": "b",
+            "text": "Các nước Đông Nam Á không có khát vọng tự quyết trong lịch sử cận – hiện đại.",
+            "answer": false,
+            "explanation": "Trái ngược hoàn toàn tư liệu."
+          },
+          {
+            "label": "c",
+            "text": "Thắng lợi của phong trào giải phóng dân tộc mở ra giai đoạn phát triển mới cho các nước khu vực.",
+            "answer": true,
+            "explanation": "Mở ra trang sử mới."
+          },
+          {
+            "label": "d",
+            "text": "Khát vọng độc lập dân tộc làm cản trở quá trình xây dựng quốc gia ở Đông Nam Á.",
+            "answer": false,
+            "explanation": "Là động lực to lớn để xây dựng quốc gia."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nội dung đoạn trích.",
+          "b) SAI. Trái ngược hoàn toàn tư liệu.",
+          "c) ĐÚNG. Mở ra trang sử mới.",
+          "d) SAI. Là động lực to lớn để xây dựng quốc gia."
+        ]
+      },
+      {
+        "id": "dc-su11-q74",
+        "origNum": 16,
+        "part": 2,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Khi nước triều lên, Quyền sai người đem thuyền nhẹ ra khiêu chiến, giả thua chạy để dụ địch đuổi theo. Hoằng Tháo quả nhiên tiến quân vào. Khi binh thuyền đã vào trong vùng cắm cọc, nước triều rút, cọc nhô lên...” (Đại Việt sử kí toàn thư, Tập 1, 1998, tr.203)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Đoạn tư liệu cung cấp tri thức lịch sử về trận đại thuỷ chiến trên sông Bạch Đằng năm 938 do Ngô Quyền lãnh đạo.",
+            "answer": true,
+            "explanation": "Đúng sự kiện trận Bạch Đằng 938."
+          },
+          {
+            "label": "b",
+            "text": "Ngô Quyền có nghệ thuật quân sự độc đáo: lợi dụng địa hình và thuỷ triều để xây dựng bãi cọc ngầm tiêu diệt đối phương.",
+            "answer": true,
+            "explanation": "Đúng nghệ thuật quân sự trận Bạch Đằng."
+          },
+          {
+            "label": "c",
+            "text": "Chiến thắng Bạch Đằng năm 938 kết thúc thời kì Bắc thuộc lần thứ hai, mở ra thời kì độc lập tự chủ lâu dài của dân tộc.",
+            "answer": true,
+            "explanation": "Mở ra thời kì độc lập tự chủ lâu dài (lưu ý học thuật: chuẩn SGK ghi chấm dứt hơn 1.000 năm Bắc thuộc; trên ảnh đã gạch chữ S cũ và chọn Đ)."
+          },
+          {
+            "label": "d",
+            "text": "Sau trận đại thuỷ chiến sông Bạch Đằng năm 938, các triều đại phong kiến phương Bắc từ bỏ âm mưu xâm lược Việt Nam.",
+            "answer": false,
+            "explanation": "Các triều đại sau vẫn tiếp tục xâm lược (Tống, Nguyên, Minh, Thanh)."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng sự kiện trận Bạch Đằng 938.",
+          "b) ĐÚNG. Đúng nghệ thuật quân sự trận Bạch Đằng.",
+          "c) ĐÚNG. Mở ra thời kì độc lập tự chủ lâu dài (lưu ý học thuật: chuẩn SGK ghi chấm dứt hơn 1.000 năm Bắc thuộc; trên ảnh đã gạch chữ S cũ và chọn Đ).",
+          "d) SAI. Các triều đại sau vẫn tiếp tục xâm lược (Tống, Nguyên, Minh, Thanh)."
+        ]
+      },
+      {
+        "id": "dc-su11-q75",
+        "origNum": 17,
+        "part": 2,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Quân Mông Cổ dựa vào sức ngựa có thể tiến ào ạt nhanh chóng. Sự vận động thần tốc thường uy hiếp được tinh thần của đối phương... Nhưng chiến trường Đại Việt không phải như những thảo nguyên miền Bắc...” (Hà Văn Tấn, Phạm Thị Tâm, 1970, tr.344–345)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Sức mạnh của quân Mông Cổ là lực lượng kị binh và khi tác chiến ở vùng đồng bằng.",
+            "answer": true,
+            "explanation": "Đúng sở trường kị binh thảo nguyên."
+          },
+          {
+            "label": "b",
+            "text": "Trong ba lần xâm lược Đại Việt, quân Mông – Nguyên đều gặp bất lợi về địa hình.",
+            "answer": true,
+            "explanation": "Sông ngòi chia cắt cản trở kị binh."
+          },
+          {
+            "label": "c",
+            "text": "Từ thực tiễn quân dân nhà Trần ba lần đánh thắng quân xâm lược Mông – Nguyên, phải biết kết hợp các yếu tố thiên thời, địa lợi và nhân hoà trong xây dựng và bảo vệ Tổ quốc.",
+            "answer": true,
+            "explanation": "Đúng bài học rút ra."
+          },
+          {
+            "label": "d",
+            "text": "Yếu tố quyết định để quân dân nhà Trần giành thắng lợi trong ba lần kháng chiến chống quân xâm lược Mông – Nguyên thế kỉ XIII là tận dụng tốt điều kiện địa hình hiểm trở.",
+            "answer": false,
+            "explanation": "Yếu tố quyết định là tinh thần đoàn kết toàn dân và đường lối lãnh đạo sáng suốt."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng sở trường kị binh thảo nguyên.",
+          "b) ĐÚNG. Sông ngòi chia cắt cản trở kị binh.",
+          "c) ĐÚNG. Đúng bài học rút ra.",
+          "d) SAI. Yếu tố quyết định là tinh thần đoàn kết toàn dân và đường lối lãnh đạo sáng suốt."
+        ]
+      },
+      {
+        "id": "dc-su11-q76",
+        "origNum": 18,
+        "part": 2,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Việt Nam nằm ở vị trí địa chiến lược đặc biệt quan trọng ở Đông Nam Á và khu vực Biển Đông, vừa là cửa ngõ giao lưu kinh tế – văn hóa, vừa là địa bàn trọng yếu trong lịch sử dựng nước và giữ nước.” (Báo Quân đội nhân dân)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Việt Nam có vị trí địa chiến lược quan trọng gắn với khu vực Đông Nam Á và Biển Đông.",
+            "answer": true,
+            "explanation": "Đúng nguyên văn tư liệu."
+          },
+          {
+            "label": "b",
+            "text": "Việt Nam không có bờ biển và không nằm trên các tuyến giao lưu khu vực.",
+            "answer": false,
+            "explanation": "Việt Nam có đường bờ biển dài tiếp giáp Biển Đông."
+          },
+          {
+            "label": "c",
+            "text": "Vị trí địa chiến lược vừa mang lại cơ hội giao lưu vừa đặt ra yêu cầu cao về quốc phòng, an ninh.",
+            "answer": true,
+            "explanation": "Tính hai mặt của vị trí địa chiến lược."
+          },
+          {
+            "label": "d",
+            "text": "Vị trí địa chiến lược của Việt Nam không có ý nghĩa gì đối với lịch sử chống ngoại xâm.",
+            "answer": false,
+            "explanation": "Có ý nghĩa đặc biệt trọng yếu."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nguyên văn tư liệu.",
+          "b) SAI. Việt Nam có đường bờ biển dài tiếp giáp Biển Đông.",
+          "c) ĐÚNG. Tính hai mặt của vị trí địa chiến lược.",
+          "d) SAI. Có ý nghĩa đặc biệt trọng yếu."
+        ]
+      },
+      {
+        "id": "dc-su11-q77",
+        "origNum": 19,
+        "part": 2,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Trong lịch sử chống ngoại xâm của dân tộc Việt Nam, những cuộc kháng chiến thắng lợi đều gắn liền với sự phát huy tinh thần yêu nước, đoàn kết toàn dân và nghệ thuật quân sự lấy ít địch nhiều, lấy nhỏ thắng lớn.” (Tạp chí Lịch sử Đảng)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tinh thần đoàn kết toàn dân và nghệ thuật quân sự sáng tạo là nét nổi bật của các cuộc kháng chiến thắng lợi.",
+            "answer": true,
+            "explanation": "Đúng nội dung tư liệu."
+          },
+          {
+            "label": "b",
+            "text": "Các cuộc kháng chiến thắng lợi trong lịch sử Việt Nam đều diễn ra mà không cần sự ủng hộ của nhân dân.",
+            "answer": false,
+            "explanation": "Nhân dân luôn là chỗ dựa quyết định thắng lợi."
+          },
+          {
+            "label": "c",
+            "text": "Nghệ thuật quân sự linh hoạt giúp dân tộc Việt Nam vượt qua những bất lợi về tương quan lực lượng.",
+            "answer": true,
+            "explanation": "Lấy ít địch nhiều, lấy nhỏ thắng lớn."
+          },
+          {
+            "label": "d",
+            "text": "Lịch sử chống ngoại xâm của Việt Nam không để lại bài học nào cho hiện tại.",
+            "answer": false,
+            "explanation": "Để lại rất nhiều bài học quý giá."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nội dung tư liệu.",
+          "b) SAI. Nhân dân luôn là chỗ dựa quyết định thắng lợi.",
+          "c) ĐÚNG. Lấy ít địch nhiều, lấy nhỏ thắng lớn.",
+          "d) SAI. Để lại rất nhiều bài học quý giá."
+        ]
+      },
+      {
+        "id": "dc-su11-q78",
+        "origNum": 20,
+        "part": 2,
+        "chapter": "Bài 7 - Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Đọc đoạn tư liệu sau đây:\n“Bên cạnh các cuộc kháng chiến thắng lợi, lịch sử Việt Nam cũng ghi nhận những cuộc kháng chiến không thành công như cuộc kháng chiến chống quân Minh của nhà Hồ, để lại nhiều bài học sâu sắc về đoàn kết nội bộ và xây dựng lực lượng.” (Tạp chí Nghiên cứu Lịch sử)",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Kháng chiến chống quân Minh của nhà Hồ là một cuộc kháng chiến không thành công trong lịch sử Việt Nam.",
+            "answer": true,
+            "explanation": "Đúng sự kiện năm 1406–1407."
+          },
+          {
+            "label": "b",
+            "text": "Mọi cuộc kháng chiến trong lịch sử Việt Nam đều giành thắng lợi tuyệt đối.",
+            "answer": false,
+            "explanation": "Có một số cuộc không thành công như nhà Hồ chống Minh."
+          },
+          {
+            "label": "c",
+            "text": "Việc tìm hiểu nguyên nhân thất bại giúp rút ra bài học sâu sắc về đoàn kết và giữ nước.",
+            "answer": true,
+            "explanation": "Đúng tinh thần tư liệu."
+          },
+          {
+            "label": "d",
+            "text": "Những cuộc kháng chiến không thành công không có giá trị tham khảo cho công cuộc bảo vệ Tổ quốc.",
+            "answer": false,
+            "explanation": "Ngược lại, có giá trị cảnh tỉnh và tham khảo rất lớn."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng sự kiện năm 1406–1407.",
+          "b) SAI. Có một số cuộc không thành công như nhà Hồ chống Minh.",
+          "c) ĐÚNG. Đúng tinh thần tư liệu.",
+          "d) SAI. Ngược lại, có giá trị cảnh tỉnh và tham khảo rất lớn."
+        ]
+      }
+    ],
+    "essays": [
+      {
+        "id": "dc-su11-e1",
+        "origNum": 1,
+        "chapter": "Bài 4 - Chủ nghĩa xã hội & Trách nhiệm công dân",
+        "stem": "Trước những thông tin trái chiều trên mạng xã hội liên quan đến con đường đi lên chủ nghĩa xã hội và lịch sử đất nước, em cần có thái độ và cách ứng xử như thế nào để thể hiện trách nhiệm của một công dân trẻ?",
+        "steps": [
+          "Giữ thái độ bình tĩnh, khách quan, tỉnh táo; không vội tin hay chia sẻ thông tin chưa được kiểm chứng.",
+          "Chủ động kiểm chứng nguồn tin từ các kênh chính thống (báo chí nhà nước, SGK, cổng thông tin của cơ quan chức năng).",
+          "Tôn trọng sự thật lịch sử, lên án và không tiếp tay cho các luận điệu xuyên tạc, kích động.",
+          "Chia sẻ những thông tin tích cực, câu chuyện lịch sử chân thực bằng ngôn ngữ văn minh, phù hợp pháp luật."
+        ],
+        "finalAnswer": "Trình bày đủ các ý trọng tâm theo gợi ý trên, liên hệ thực tế bản thân rõ ràng, lập luận chặt chẽ."
+      },
+      {
+        "id": "dc-su11-e2",
+        "origNum": 2,
+        "chapter": "Bài 7 - Thế trận lòng dân & Khối đại đoàn kết",
+        "stem": "Từ bài học giữ nước gắn với “thế trận lòng dân” trong lịch sử chống ngoại xâm của dân tộc, học sinh cần làm gì để góp phần củng cố khối đại đoàn kết trong nhà trường và cộng đồng?",
+        "steps": [
+          "Trong nhà trường: xây dựng tình bạn đoàn kết, tôn trọng sự khác biệt, giúp đỡ nhau trong học tập; tích cực tham gia hoạt động tập thể của lớp, Đoàn trường; nói không với bạo lực học đường và chia rẽ nội bộ.",
+          "Trong cộng đồng: kính trọng người lớn tuổi, hiếu thảo với gia đình; chấp hành nội quy, pháp luật; hưởng ứng phong trào thiện nguyện, đền ơn đáp nghĩa, bảo vệ môi trường xanh – sạch – đẹp."
+        ],
+        "finalAnswer": "Trình bày đủ các ý trọng tâm theo gợi ý trên, liên hệ thực tế bản thân rõ ràng, lập luận chặt chẽ."
+      },
+      {
+        "id": "dc-su11-e3",
+        "origNum": 3,
+        "chapter": "Bài 7 - Bảo vệ chủ quyền biển, đảo & biên giới",
+        "stem": "Trước yêu cầu bảo vệ chủ quyền biển, đảo và biên giới quốc gia hiện nay, em hãy đề xuất 2–3 việc làm cụ thể của bản thân nhằm nâng cao hiểu biết và trách nhiệm bảo vệ Tổ quốc.",
+        "steps": [
+          "Chủ động học tập môn Lịch sử, Địa lí và tìm hiểu các bằng chứng lịch sử – pháp lí khẳng định chủ quyền biển, đảo (Hoàng Sa, Trường Sa) và biên giới Việt Nam.",
+          "Tham gia các cuộc thi, hoạt động tuyên truyền do nhà trường/Đoàn thanh niên phát động (triển lãm ảnh, viết thư gửi chiến sĩ biên giới – hải đảo).",
+          "Ứng xử trách nhiệm trên không gian mạng: lan tỏa hình ảnh đẹp về quê hương, cảnh giác trước thông tin sai lệch về chủ quyền quốc gia."
+        ],
+        "finalAnswer": "Trình bày đủ các ý trọng tâm theo gợi ý trên, liên hệ thực tế bản thân rõ ràng, lập luận chặt chẽ."
+      },
+      {
+        "id": "dc-su11-e4",
+        "origNum": 4,
+        "chapter": "Bài 7 - Phương pháp khai thác tư liệu lịch sử",
+        "stem": "Khi tìm hiểu các tư liệu lịch sử về các cuộc kháng chiến chống ngoại xâm của dân tộc Việt Nam, em cần vận dụng phương pháp nào để chọn lọc, sử dụng tư liệu chính xác và phục vụ hiệu quả cho học tập?",
+        "steps": [
+          "Xác định rõ nguồn gốc tư liệu: ưu tiên tư liệu gốc (chính sử, văn bản pháp lí, di tích, nhân chứng) và các công trình nghiên cứu uy tín, SGK.",
+          "Đối chiếu chéo nhiều nguồn tư liệu khác nhau để kiểm chứng độ tin cậy, tránh hiểu phiến diện hoặc nhầm lẫn mốc thời gian, nhân vật.",
+          "Đặt tư liệu trong đúng bối cảnh lịch sử (không gian, thời gian) khi phân tích và trích dẫn.",
+          "Hệ thống hóa thông tin bằng sơ đồ tư duy, bảng niên biểu để dễ ghi nhớ và vận dụng làm bài."
+        ],
+        "finalAnswer": "Trình bày đủ các ý trọng tâm theo gợi ý trên, liên hệ thực tế bản thân rõ ràng, lập luận chặt chẽ."
+      }
+    ]
   },
   {
     "id": "ck1-gdqpan-11",
@@ -10560,12 +17597,3437 @@ window.OUTLINE_11_SUBJECTS = [
   },
   {
     "id": "ck1-tin-11",
-    "subject": "Tin học / GDKT&PL",
-    "shortName": "Môn 9 (Tin / KTPL)",
+    "subject": "Tin học",
+    "shortName": "Tin học 11",
     "icon": "cpu",
-    "color": "slate",
-    "status": "pending",
-    "title": "Đề cương Cuối HK I — Môn thứ 9",
-    "summary": "Chờ bạn gửi file/ảnh đề cương môn thứ 9"
+    "color": "cyan",
+    "status": "ready",
+    "school": "THPT Số 2 Trần Cao Vân · Tổ CN-Tin · GV: Nguyễn Công Tuấn · 2026–2027",
+    "title": "Đề cương Ôn tập Cuối HK I — Tin học 11 (Chính thức)",
+    "summary": "60 câu Phần I (40 NB + 20 TH) · 20 câu Phần II Đ/S (C61–C80) · Đủ lời giải chi tiết",
+    "duration": 50,
+    "questions": [
+      {
+        "id": "dc-tin11-q1",
+        "origNum": 1,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong ba nguyên tắc nhận biết và phòng tránh lừa đảo trên không gian số, nguyên tắc thứ nhất là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q1-o1",
+            "origLetter": "A",
+            "text": "Chuyển tiền ngay!",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q1-o2",
+            "origLetter": "B",
+            "text": "Chia sẻ mật khẩu!",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q1-o3",
+            "origLetter": "C",
+            "text": "Hãy chậm lại!",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Ba nguyên tắc chuẩn: 1. Hãy chậm lại! – 2. Kiểm tra ngay! – 3. Dừng lại, không gửi! Loại A, B, D vì đều là hành động nguy hiểm."
+          },
+          {
+            "id": "dc-tin11-q1-o4",
+            "origLetter": "D",
+            "text": "Mở liên kết lại!",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Ba nguyên tắc chuẩn: 1. Hãy chậm lại! – 2. Kiểm tra ngay! – 3. Dừng lại, không gửi! Loại A, B, D vì đều là hành động nguy hiểm."
+        ]
+      },
+      {
+        "id": "dc-tin11-q2",
+        "origNum": 2,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Kẻ lừa đảo cố gắng thuyết phục thiết bị của nạn nhân đang gặp sự cố và yêu cầu thanh toán ngay lập tức cho dịch vụ khắc phục sự cố không tồn tại thuộc dạng lừa đảo nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q2-o1",
+            "origLetter": "A",
+            "text": "Lừa đảo hỗ trợ kĩ thuật.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Dựng chuyện máy tính lỗi/nhiễm virus để bán dịch vụ sửa chữa giả là lừa đảo hỗ trợ kĩ thuật. Loại B, C (tin tốt/trúng thưởng), D (mua bán qua sàn giả)."
+          },
+          {
+            "id": "dc-tin11-q2-o2",
+            "origLetter": "B",
+            "text": "Lừa đảo mạo danh trúng thưởng xổ số.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q2-o3",
+            "origLetter": "C",
+            "text": "Lừa đảo dưới dạng thông báo tin tốt.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q2-o4",
+            "origLetter": "D",
+            "text": "Lừa đảo qua website thương mại điện tử giả mạo.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Dựng chuyện máy tính lỗi/nhiễm virus để bán dịch vụ sửa chữa giả là lừa đảo hỗ trợ kĩ thuật. Loại B, C (tin tốt/trúng thưởng), D (mua bán qua sàn giả)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q3",
+        "origNum": 3,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hành vi kẻ xấu gọi điện hoặc gửi thư điện tử xưng là nhân viên cơ quan chức năng, cơ quan nhà nước yêu cầu thanh toán ngay một khoản tiền thuộc dạng lừa đảo nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q3-o1",
+            "origLetter": "A",
+            "text": "Lừa đảo dưới dạng thông báo tin tốt.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q3-o2",
+            "origLetter": "B",
+            "text": "Lừa đảo dưới dạng thông báo tin xấu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đe dọa vi phạm pháp luật, nợ phạt, sự cố xấu thuộc dạng thông báo tin xấu. Loại A, C (lợi ích hấp dẫn), D (lỗi thiết bị)."
+          },
+          {
+            "id": "dc-tin11-q3-o3",
+            "origLetter": "C",
+            "text": "Lừa đảo bán hàng giá rẻ bất ngờ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q3-o4",
+            "origLetter": "D",
+            "text": "Lừa đảo hỗ trợ kĩ thuật.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đe dọa vi phạm pháp luật, nợ phạt, sự cố xấu thuộc dạng thông báo tin xấu. Loại A, C (lợi ích hấp dẫn), D (lỗi thiết bị)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q4",
+        "origNum": 4,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong nguyên tắc \"Kiểm tra ngay!\" khi gặp tin nhắn thông báo trúng thưởng trên Internet, người dùng cần thực hiện việc nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q4-o1",
+            "origLetter": "A",
+            "text": "Cung cấp ngay mã OTP cho người gửi tin nhắn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q4-o2",
+            "origLetter": "B",
+            "text": "Tìm hiểu thêm thông tin về giải thưởng hoặc chương trình khuyến mại trên Internet.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Cần xác minh chéo thông tin khuyến mại/giải thưởng từ nguồn chính thức. Loại A (mất tài khoản), C (mất tiền), D (phát tán lừa đảo)."
+          },
+          {
+            "id": "dc-tin11-q4-o3",
+            "origLetter": "C",
+            "text": "Trả trước một khoản phí nhỏ để nhận thưởng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q4-o4",
+            "origLetter": "D",
+            "text": "Chuyển tiếp tin nhắn đó cho toàn bộ danh bạ bạn bè.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Cần xác minh chéo thông tin khuyến mại/giải thưởng từ nguồn chính thức. Loại A (mất tài khoản), C (mất tiền), D (phát tán lừa đảo)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q5",
+        "origNum": 5,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Khi mua bán hàng qua mạng, phương thức giao dịch nào được khuyến nghị lựa chọn để đảm bảo an toàn nếu có thể?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q5-o1",
+            "origLetter": "A",
+            "text": "Cung cấp số thẻ tín dụng qua tin nhắn SMS.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q5-o2",
+            "origLetter": "B",
+            "text": "Chuyển tiền nhanh trước qua tài khoản cá nhân lạ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q5-o3",
+            "origLetter": "C",
+            "text": "Nhận hàng – trả tiền.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Thanh toán khi nhận hàng (COD) giúp giảm rủi ro bị lừa mất tiền trước. Loại A, B, D vì đều dễ bị chiếm đoạt tiền hoặc lộ thông tin thẻ."
+          },
+          {
+            "id": "dc-tin11-q5-o4",
+            "origLetter": "D",
+            "text": "Thanh toán bằng thẻ cào điện thoại.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Thanh toán khi nhận hàng (COD) giúp giảm rủi ro bị lừa mất tiền trước. Loại A, B, D vì đều dễ bị chiếm đoạt tiền hoặc lộ thông tin thẻ."
+        ]
+      },
+      {
+        "id": "dc-tin11-q6",
+        "origNum": 6,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quy tắc ứng xử trong môi trường số được ban hành theo Quyết định số 874/QĐ-BTTTT ngày 17/6/2021 gồm bốn quy tắc chính nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q6-o1",
+            "origLetter": "A",
+            "text": "Tuân thủ pháp luật; Miễn phí; Tự do chia sẻ dữ liệu cá nhân; Giải trí.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q6-o2",
+            "origLetter": "B",
+            "text": "Ẩn danh hoàn toàn; Lành mạnh; Thu phí dịch vụ; Hợp tác.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q6-o3",
+            "origLetter": "C",
+            "text": "Tự do ngôn luận tuyệt đối; Bảo mật; Tốc độ nhanh; Chia sẻ mọi nguồn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q6-o4",
+            "origLetter": "D",
+            "text": "Tôn trọng, tuân thủ pháp luật; Lành mạnh; An toàn, bảo mật thông tin; Trách nhiệm.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng 4 quy tắc chung trong Bộ Quy tắc ứng xử trên mạng xã hội (QĐ 874/QĐ-BTTTT). Loại A, B, C vì chứa các cụm sai."
+          }
+        ],
+        "steps": [
+          "Đúng 4 quy tắc chung trong Bộ Quy tắc ứng xử trên mạng xã hội (QĐ 874/QĐ-BTTTT). Loại A, B, C vì chứa các cụm sai."
+        ]
+      },
+      {
+        "id": "dc-tin11-q7",
+        "origNum": 7,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quy tắc nào đòi hỏi mọi hành vi, ứng xử trên mạng xã hội phải phù hợp với các giá trị đạo đức, văn hoá truyền thống tốt đẹp của dân tộc Việt Nam?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q7-o1",
+            "origLetter": "A",
+            "text": "Quy tắc an toàn, bảo mật thông tin.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q7-o2",
+            "origLetter": "B",
+            "text": "Quy tắc tốc độ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q7-o3",
+            "origLetter": "C",
+            "text": "Quy tắc lành mạnh.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng nội dung quy tắc lành mạnh. Loại A (bảo vệ dữ liệu), B (không có quy tắc này), D (chịu trách nhiệm khi vi phạm)."
+          },
+          {
+            "id": "dc-tin11-q7-o4",
+            "origLetter": "D",
+            "text": "Quy tắc trách nhiệm.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng nội dung quy tắc lành mạnh. Loại A (bảo vệ dữ liệu), B (không có quy tắc này), D (chịu trách nhiệm khi vi phạm)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q8",
+        "origNum": 8,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Quy tắc ứng xử nào hướng tới việc cần chịu trách nhiệm về các hành vi, ứng xử trên mạng xã hội và chủ động phối hợp với cơ quan chức năng khi có yêu cầu xử lí vi phạm?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q8-o1",
+            "origLetter": "A",
+            "text": "Quy tắc thương mại.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q8-o2",
+            "origLetter": "B",
+            "text": "Quy tắc lành mạnh.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q8-o3",
+            "origLetter": "C",
+            "text": "Quy tắc trách nhiệm.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng nội dung quy tắc trách nhiệm. Loại A, D (không phải tên quy tắc), B (giá trị đạo đức, văn hoá)."
+          },
+          {
+            "id": "dc-tin11-q8-o4",
+            "origLetter": "D",
+            "text": "Quy tắc giải trí.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng nội dung quy tắc trách nhiệm. Loại A, D (không phải tên quy tắc), B (giá trị đạo đức, văn hoá)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q9",
+        "origNum": 9,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Việc nào sau đây thuộc nhóm nên làm khi tham gia mạng xã hội?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q9-o1",
+            "origLetter": "A",
+            "text": "Sử dụng ngôn ngữ phản cảm, vô văn hoá.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q9-o2",
+            "origLetter": "B",
+            "text": "Chia sẻ thông tin chính thống, thông tin tích cực.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Chia sẻ thông tin chính thống, tích cực được khuyến khích. Loại A, C, D vì đều là hành vi vi phạm quy tắc ứng xử."
+          },
+          {
+            "id": "dc-tin11-q9-o3",
+            "origLetter": "C",
+            "text": "Chia sẻ thông tin từ mọi nguồn không cần kiểm chứng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q9-o4",
+            "origLetter": "D",
+            "text": "Tung tin giả, sai sự thật.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Chia sẻ thông tin chính thống, tích cực được khuyến khích. Loại A, C, D vì đều là hành vi vi phạm quy tắc ứng xử."
+        ]
+      },
+      {
+        "id": "dc-tin11-q10",
+        "origNum": 10,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hành vi nào sau đây thuộc nhóm không nên làm khi tham gia mạng xã hội?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q10-o1",
+            "origLetter": "A",
+            "text": "Đăng tải nội dung vi phạm pháp luật hoặc sử dụng từ ngữ gây thù hận, kích động bạo lực.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đăng nội dung vi phạm pháp luật, kích động bạo lực là hành vi không nên làm. Loại B, C, D vì đều là hành vi tích cực nên làm."
+          },
+          {
+            "id": "dc-tin11-q10-o2",
+            "origLetter": "B",
+            "text": "Tìm hiểu và tuân thủ các điều khoản quy định khi tham gia mạng xã hội.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q10-o3",
+            "origLetter": "C",
+            "text": "Thông báo kịp thời cho cơ quan chức năng và người thân khi bị mất quyền kiểm soát tài khoản.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q10-o4",
+            "origLetter": "D",
+            "text": "Quảng bá hình ảnh tốt đẹp của con người Việt Nam.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đăng nội dung vi phạm pháp luật, kích động bạo lực là hành vi không nên làm. Loại B, C, D vì đều là hành vi tích cực nên làm."
+        ]
+      },
+      {
+        "id": "dc-tin11-q11",
+        "origNum": 11,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong bài toán quản lí, các công việc thêm, xoá và chỉnh sửa dữ liệu được gọi chung là thao tác gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q11-o1",
+            "origLetter": "A",
+            "text": "Thống kê dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q11-o2",
+            "origLetter": "B",
+            "text": "Cập nhật dữ liệu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Cập nhật dữ liệu gồm 3 thao tác cơ bản: thêm, xoá và sửa. Loại A, C (không làm thay đổi dữ liệu gốc), D (dự phòng)."
+          },
+          {
+            "id": "dc-tin11-q11-o3",
+            "origLetter": "C",
+            "text": "Truy xuất dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q11-o4",
+            "origLetter": "D",
+            "text": "Sao lưu dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Cập nhật dữ liệu gồm 3 thao tác cơ bản: thêm, xoá và sửa. Loại A, C (không làm thay đổi dữ liệu gốc), D (dự phòng)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q12",
+        "origNum": 12,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Việc tìm kiếm, sắp xếp hay lọc ra các dữ liệu theo những tiêu chí nào đó từ dữ liệu đã có thường được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q12-o1",
+            "origLetter": "A",
+            "text": "Truy xuất dữ liệu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Tìm kiếm, sắp xếp, lọc dữ liệu là thao tác truy xuất dữ liệu. Loại B, D (cập nhật), C (không liên quan)."
+          },
+          {
+            "id": "dc-tin11-q12-o2",
+            "origLetter": "B",
+            "text": "Nhập dữ liệu thủ công.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q12-o3",
+            "origLetter": "C",
+            "text": "Sao chép phần cứng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q12-o4",
+            "origLetter": "D",
+            "text": "Xoá dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Tìm kiếm, sắp xếp, lọc dữ liệu là thao tác truy xuất dữ liệu. Loại B, D (cập nhật), C (không liên quan)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q13",
+        "origNum": 13,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Công việc phân tích, thống kê, tính toán từ dữ liệu đã có (như lập bảng phân loại tỉ lệ kết quả học tập) để thu được thông tin cần thiết được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q13-o1",
+            "origLetter": "A",
+            "text": "Khai thác thông tin từ dữ liệu đã có.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng khái niệm khai thác thông tin từ dữ liệu đã có. Loại B, C, D vì không mô tả phân tích/thống kê."
+          },
+          {
+            "id": "dc-tin11-q13-o2",
+            "origLetter": "B",
+            "text": "Mã hoá phần cứng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q13-o3",
+            "origLetter": "C",
+            "text": "Sửa lỗi chính tả văn bản.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q13-o4",
+            "origLetter": "D",
+            "text": "Thu thập dữ liệu thủ công.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng khái niệm khai thác thông tin từ dữ liệu đã có. Loại B, C, D vì không mô tả phân tích/thống kê."
+        ]
+      },
+      {
+        "id": "dc-tin11-q14",
+        "origNum": 14,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Tại các quầy thanh toán ở siêu thị lớn, thiết bị nào giúp thu thập tự động dữ liệu về mặt hàng dán trên bao bì mà không cần nhập thủ công?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q14-o1",
+            "origLetter": "A",
+            "text": "Máy in kim.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q14-o2",
+            "origLetter": "B",
+            "text": "Đầu đọc mã vạch.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đầu đọc mã vạch quét nhanh mã sản phẩm dán trên bao bì. Loại A, C (thiết bị ra), D (nhập thủ công)."
+          },
+          {
+            "id": "dc-tin11-q14-o3",
+            "origLetter": "C",
+            "text": "Loa ngoài.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q14-o4",
+            "origLetter": "D",
+            "text": "Bàn phím cơ.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đầu đọc mã vạch quét nhanh mã sản phẩm dán trên bao bì. Loại A, C (thiết bị ra), D (nhập thủ công)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q15",
+        "origNum": 15,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong ngành điện lực, thiết bị nào được lắp đặt thay thế đồng hồ đo điện cơ khí để tự động gửi lượng điện tiêu thụ và các thông số kĩ thuật về công ti điện lực?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q15-o1",
+            "origLetter": "A",
+            "text": "Công tơ điện tử.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Công tơ điện tử tự động đo và truyền số liệu về trung tâm. Loại B, C, D vì không đo điện năng."
+          },
+          {
+            "id": "dc-tin11-q15-o2",
+            "origLetter": "B",
+            "text": "Đầu đọc thẻ từ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q15-o3",
+            "origLetter": "C",
+            "text": "Ổ đĩa quang.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q15-o4",
+            "origLetter": "D",
+            "text": "Máy quét ảnh phẳng.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Công tơ điện tử tự động đo và truyền số liệu về trung tâm. Loại B, C, D vì không đo điện năng."
+        ]
+      },
+      {
+        "id": "dc-tin11-q16",
+        "origNum": 16,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Phát biểu nào sau đây nêu đúng khái niệm Cơ sở dữ liệu (CSDL)?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q16-o1",
+            "origLetter": "A",
+            "text": "CSDL là một trình duyệt web dùng để tìm kiếm thông tin trên Internet.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q16-o2",
+            "origLetter": "B",
+            "text": "CSDL là tập hợp các linh kiện phần cứng gắn trên bo mạch chủ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q16-o3",
+            "origLetter": "C",
+            "text": "CSDL là một phần mềm dùng để soạn thảo văn bản hành chính.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q16-o4",
+            "origLetter": "D",
+            "text": "CSDL là một tập hợp các dữ liệu có liên quan với nhau, được lưu trữ một cách có tổ chức trên hệ thống máy tính.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng định nghĩa chuẩn của CSDL. Loại A (trình duyệt), B (phần cứng), C (soạn thảo văn bản)."
+          }
+        ],
+        "steps": [
+          "Đúng định nghĩa chuẩn của CSDL. Loại A (trình duyệt), B (phần cứng), C (soạn thảo văn bản)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q17",
+        "origNum": 17,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thuộc tính nào của CSDL dễ hình dung nhất khi dữ liệu được lưu trữ dưới dạng bảng gồm các hàng và các cột?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q17-o1",
+            "origLetter": "A",
+            "text": "Tính bảo mật.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q17-o2",
+            "origLetter": "B",
+            "text": "Tính nhất quán.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q17-o3",
+            "origLetter": "C",
+            "text": "Tính toàn vẹn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q17-o4",
+            "origLetter": "D",
+            "text": "Tính cấu trúc.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Lưu trữ theo bảng gồm hàng và cột thể hiện rõ tính cấu trúc. Loại A, B, C vì không mô tả cấu trúc bảng."
+          }
+        ],
+        "steps": [
+          "Lưu trữ theo bảng gồm hàng và cột thể hiện rõ tính cấu trúc. Loại A, B, C vì không mô tả cấu trúc bảng."
+        ]
+      },
+      {
+        "id": "dc-tin11-q18",
+        "origNum": 18,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thuộc tính yêu cầu hạn chế việc lưu trữ các dữ liệu trùng lặp cũng như những dữ liệu dễ dàng có được thông qua việc khai thác thông tin từ dữ liệu đã có gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q18-o1",
+            "origLetter": "A",
+            "text": "Tính không dư thừa.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng định nghĩa tính không dư thừa. Loại B, C, D."
+          },
+          {
+            "id": "dc-tin11-q18-o2",
+            "origLetter": "B",
+            "text": "Tính bảo mật và an toàn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q18-o3",
+            "origLetter": "C",
+            "text": "Tính toàn vẹn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q18-o4",
+            "origLetter": "D",
+            "text": "Tính cấu trúc.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng định nghĩa tính không dư thừa. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q19",
+        "origNum": 19,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thuộc tính quy định các giá trị dữ liệu lưu trữ phải thoả mãn những ràng buộc cụ thể tuỳ thuộc vào thực tế (ví dụ: điểm đánh giá không âm và nhỏ hơn hoặc bằng 10) gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q19-o1",
+            "origLetter": "A",
+            "text": "Tính không dư thừa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q19-o2",
+            "origLetter": "B",
+            "text": "Tính toàn vẹn.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng định nghĩa tính toàn vẹn dữ liệu. Loại A, C, D."
+          },
+          {
+            "id": "dc-tin11-q19-o3",
+            "origLetter": "C",
+            "text": "Tính độc lập dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q19-o4",
+            "origLetter": "D",
+            "text": "Tính cấu trúc.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng định nghĩa tính toàn vẹn dữ liệu. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q20",
+        "origNum": 20,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Thuộc tính nào đảm bảo dữ liệu không bị truy xuất trái phép, chống sao chép bất hợp lệ và có thể khôi phục khi xảy ra sự cố phần cứng hay phần mềm?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q20-o1",
+            "origLetter": "A",
+            "text": "Tính cấu trúc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q20-o2",
+            "origLetter": "B",
+            "text": "Tính độc lập dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q20-o3",
+            "origLetter": "C",
+            "text": "Tính không dư thừa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q20-o4",
+            "origLetter": "D",
+            "text": "Tính bảo mật và an toàn.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng định nghĩa tính bảo mật và an toàn dữ liệu. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Đúng định nghĩa tính bảo mật và an toàn dữ liệu. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-tin11-q21",
+        "origNum": 21,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hệ quản trị cơ sở dữ liệu (Hệ QTCSDL) là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q21-o1",
+            "origLetter": "A",
+            "text": "Tập hợp các tệp văn bản lưu trữ rời rạc trên ổ đĩa cứng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q21-o2",
+            "origLetter": "B",
+            "text": "Bộ phần mềm chuyên dụng cung cấp phương thức để lưu trữ, cập nhật và truy xuất dữ liệu của CSDL, bảo mật và an toàn dữ liệu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng định nghĩa Hệ QTCSDL. Loại A (tệp rời rạc), C (hệ điều hành), D (thiết bị lưu trữ)."
+          },
+          {
+            "id": "dc-tin11-q21-o3",
+            "origLetter": "C",
+            "text": "Hệ điều hành chuyên dùng cho điện thoại thông minh.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q21-o4",
+            "origLetter": "D",
+            "text": "Thiết bị lưu trữ ngoài có dung lượng lớn gắn qua cổng USB.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng định nghĩa Hệ QTCSDL. Loại A (tệp rời rạc), C (hệ điều hành), D (thiết bị lưu trữ)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q22",
+        "origNum": 22,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nhóm chức năng nào của Hệ QTCSDL cho phép khai báo CSDL với tên gọi xác định, tạo lập hoặc sửa đổi kiến trúc bên trong mỗi CSDL?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q22-o1",
+            "origLetter": "A",
+            "text": "Nhóm chức năng cập nhật và truy xuất dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q22-o2",
+            "origLetter": "B",
+            "text": "Nhóm chức năng định nghĩa dữ liệu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Khai báo, tạo lập và sửa đổi cấu trúc thuộc nhóm định nghĩa dữ liệu. Loại A, D (nhóm khác), C (không có)."
+          },
+          {
+            "id": "dc-tin11-q22-o3",
+            "origLetter": "C",
+            "text": "Nhóm chức năng xử lí đồ hoạ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q22-o4",
+            "origLetter": "D",
+            "text": "Nhóm chức năng bảo mật, an toàn CSDL.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Khai báo, tạo lập và sửa đổi cấu trúc thuộc nhóm định nghĩa dữ liệu. Loại A, D (nhóm khác), C (không có)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q23",
+        "origNum": 23,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Nhóm chức năng thao tác dữ liệu của Hệ QTCSDL bao gồm hai chức năng nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q23-o1",
+            "origLetter": "A",
+            "text": "Cập nhật dữ liệu và truy xuất dữ liệu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Nhóm thao tác dữ liệu gồm cập nhật và truy xuất. Loại B, D (nhóm định nghĩa/bảo mật), C (nhiệm vụ hệ điều hành)."
+          },
+          {
+            "id": "dc-tin11-q23-o2",
+            "origLetter": "B",
+            "text": "Khai báo tên CSDL và sao lưu dự phòng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q23-o3",
+            "origLetter": "C",
+            "text": "Cài đặt hệ điều hành và diệt virus.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q23-o4",
+            "origLetter": "D",
+            "text": "Kiểm soát giao dịch và phân quyền truy cập.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Nhóm thao tác dữ liệu gồm cập nhật và truy xuất. Loại B, D (nhóm định nghĩa/bảo mật), C (nhiệm vụ hệ điều hành)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q24",
+        "origNum": 24,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Để những người phát triển ứng dụng CSDL có thể gửi truy vấn đến CSDL từ phần mềm họ phát triển, Hệ QTCSDL cung cấp công cụ nào dưới dạng thư viện hàm riêng cho từng ngôn ngữ lập trình?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q24-o1",
+            "origLetter": "A",
+            "text": "Bộ định tuyến mạng không dây.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q24-o2",
+            "origLetter": "B",
+            "text": "Trình chống phân mảnh đĩa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q24-o3",
+            "origLetter": "C",
+            "text": "Giao diện lập trình ứng dụng (API).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). API là thư viện giao diện giúp phần mềm ứng dụng kết nối với Hệ QTCSDL. Loại A, B, D."
+          },
+          {
+            "id": "dc-tin11-q24-o4",
+            "origLetter": "D",
+            "text": "Bảng tính điện tử.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "API là thư viện giao diện giúp phần mềm ứng dụng kết nối với Hệ QTCSDL. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q25",
+        "origNum": 25,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Phần mềm nào sau đây không phải là một Hệ QTCSDL phổ biến được nêu trong bài học?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q25-o1",
+            "origLetter": "A",
+            "text": "Unikey.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Unikey là bộ gõ tiếng Việt, không phải Hệ QTCSDL. Loại B, C, D vì đều là Hệ QTCSDL phổ biến."
+          },
+          {
+            "id": "dc-tin11-q25-o2",
+            "origLetter": "B",
+            "text": "Oracle.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q25-o3",
+            "origLetter": "C",
+            "text": "MySQL.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q25-o4",
+            "origLetter": "D",
+            "text": "Microsoft SQL Server.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Unikey là bộ gõ tiếng Việt, không phải Hệ QTCSDL. Loại B, C, D vì đều là Hệ QTCSDL phổ biến."
+        ]
+      },
+      {
+        "id": "dc-tin11-q26",
+        "origNum": 26,
+        "part": 1,
+        "chapter": "Bài 13 - Cơ sở dữ liệu quan hệ",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Một Hệ cơ sở dữ liệu (Hệ CSDL) gồm ba thành phần nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q26-o1",
+            "origLetter": "A",
+            "text": "Phần cứng CPU, bộ nhớ RAM và ổ cứng SSD.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q26-o2",
+            "origLetter": "B",
+            "text": "Trình duyệt web, máy tìm kiếm và mạng xã hội.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q26-o3",
+            "origLetter": "C",
+            "text": "Bàn phím, chuột và màn hình hiển thị.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q26-o4",
+            "origLetter": "D",
+            "text": "CSDL, hệ QTCSDL và các phần mềm ứng dụng CSDL.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng 3 thành phần cơ bản của một Hệ CSDL. Loại A, C (phần cứng), B (ứng dụng web)."
+          }
+        ],
+        "steps": [
+          "Đúng 3 thành phần cơ bản của một Hệ CSDL. Loại A, C (phần cứng), B (ứng dụng web)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q27",
+        "origNum": 27,
+        "part": 1,
+        "chapter": "Bài 13 - Cơ sở dữ liệu quan hệ",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong mô hình hai thành phần của Hệ QTCSDL nhiều người dùng, thành phần làm nhiệm vụ tổ chức giao diện tương tác với người dùng và gửi yêu cầu xử lí dữ liệu đến phần \"chủ\" được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q27-o1",
+            "origLetter": "A",
+            "text": "Phần mềm \"khách\".",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Mô hình khách–chủ: phần giao tiếp người dùng gửi yêu cầu là phần mềm \"khách\". Loại B, C, D."
+          },
+          {
+            "id": "dc-tin11-q27-o2",
+            "origLetter": "B",
+            "text": "Phần mềm hệ điều hành.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q27-o3",
+            "origLetter": "C",
+            "text": "Hệ CSDL cục bộ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q27-o4",
+            "origLetter": "D",
+            "text": "Bảng dữ liệu quan hệ.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Mô hình khách–chủ: phần giao tiếp người dùng gửi yêu cầu là phần mềm \"khách\". Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q28",
+        "origNum": 28,
+        "part": 1,
+        "chapter": "Bài 13 - Cơ sở dữ liệu quan hệ",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Hệ CSDL mà CSDL được lưu trữ tập trung trên một máy tính được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q28-o1",
+            "origLetter": "A",
+            "text": "Hệ CSDL ngang hàng toàn cầu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q28-o2",
+            "origLetter": "B",
+            "text": "Hệ CSDL đám mây đa trạm.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q28-o3",
+            "origLetter": "C",
+            "text": "Hệ CSDL tập trung.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Lưu trữ trên một máy tính duy nhất gọi là Hệ CSDL tập trung. Loại D (nhiều máy trên mạng), A, B."
+          },
+          {
+            "id": "dc-tin11-q28-o4",
+            "origLetter": "D",
+            "text": "Hệ CSDL phân tán.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Lưu trữ trên một máy tính duy nhất gọi là Hệ CSDL tập trung. Loại D (nhiều máy trên mạng), A, B."
+        ]
+      },
+      {
+        "id": "dc-tin11-q29",
+        "origNum": 29,
+        "part": 1,
+        "chapter": "Bài 13 - Cơ sở dữ liệu quan hệ",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong Hệ CSDL phân tán, ứng dụng chạy tại một trạm và chỉ sử dụng dữ liệu cục bộ của trạm này để cho ra kết quả cuối cùng được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q29-o1",
+            "origLetter": "A",
+            "text": "Ứng dụng đơn lẻ ngoại tuyến.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q29-o2",
+            "origLetter": "B",
+            "text": "Ứng dụng toàn cục.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q29-o3",
+            "origLetter": "C",
+            "text": "Ứng dụng cục bộ.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Chỉ dùng dữ liệu của chính trạm đó → ứng dụng cục bộ. Loại B (≥ 2 trạm), A, D."
+          },
+          {
+            "id": "dc-tin11-q29-o4",
+            "origLetter": "D",
+            "text": "Ứng dụng phần cứng.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Chỉ dùng dữ liệu của chính trạm đó → ứng dụng cục bộ. Loại B (≥ 2 trạm), A, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q30",
+        "origNum": 30,
+        "part": 1,
+        "chapter": "Bài 13 - Cơ sở dữ liệu quan hệ",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong Hệ CSDL phân tán, ứng dụng chạy tại một trạm và sử dụng dữ liệu của ít nhất hai trạm để cho ra kết quả cuối cùng được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q30-o1",
+            "origLetter": "A",
+            "text": "Ứng dụng cục bộ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q30-o2",
+            "origLetter": "B",
+            "text": "Phần mềm định nghĩa dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q30-o3",
+            "origLetter": "C",
+            "text": "Giao diện máy chủ tệp.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q30-o4",
+            "origLetter": "D",
+            "text": "Ứng dụng toàn cục (ứng dụng phân tán).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Dùng dữ liệu từ ≥ 2 trạm → ứng dụng toàn cục (phân tán). Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Dùng dữ liệu từ ≥ 2 trạm → ứng dụng toàn cục (phân tán). Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-tin11-q31",
+        "origNum": 31,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Mô hình CSDL quan hệ được đề xuất từ những năm 1970 bởi nhà khoa học nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q31-o1",
+            "origLetter": "A",
+            "text": "Edgar Frank Codd.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Edgar F. Codd (IBM) đề xuất mô hình CSDL quan hệ năm 1970. Loại B (Linux), C (Microsoft), D (WWW)."
+          },
+          {
+            "id": "dc-tin11-q31-o2",
+            "origLetter": "B",
+            "text": "Linus Torvalds.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q31-o3",
+            "origLetter": "C",
+            "text": "Bill Gates.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q31-o4",
+            "origLetter": "D",
+            "text": "Tim Berners-Lee.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Edgar F. Codd (IBM) đề xuất mô hình CSDL quan hệ năm 1970. Loại B (Linux), C (Microsoft), D (WWW)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q32",
+        "origNum": 32,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong CSDL quan hệ, mỗi hàng của bảng được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q32-o1",
+            "origLetter": "A",
+            "text": "Kiểu dữ liệu (data type).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q32-o2",
+            "origLetter": "B",
+            "text": "Khoá ngoài (foreign key).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q32-o3",
+            "origLetter": "C",
+            "text": "Trường (field).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q32-o4",
+            "origLetter": "D",
+            "text": "Bản ghi (record).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Hàng = bản ghi (record); cột = trường (field). Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Hàng = bản ghi (record); cột = trường (field). Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-tin11-q33",
+        "origNum": 33,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong CSDL quan hệ, mỗi cột trong bảng thể hiện thuộc tính của đối tượng được quản lí trong bảng được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q33-o1",
+            "origLetter": "A",
+            "text": "Bản ghi (record).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q33-o2",
+            "origLetter": "B",
+            "text": "Trường (field).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Cột thể hiện thuộc tính được gọi là trường (field). Loại A (hàng), C, D."
+          },
+          {
+            "id": "dc-tin11-q33-o3",
+            "origLetter": "C",
+            "text": "Giao dịch.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q33-o4",
+            "origLetter": "D",
+            "text": "Bảng ghi chú.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Cột thể hiện thuộc tính được gọi là trường (field). Loại A (hàng), C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q34",
+        "origNum": 34,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong một bảng của CSDL quan hệ, trường hay nhóm trường có giá trị tại các bản ghi không trùng nhau, giúp xác định duy nhất một bản ghi được gọi là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q34-o1",
+            "origLetter": "A",
+            "text": "Dữ liệu văn bản.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q34-o2",
+            "origLetter": "B",
+            "text": "Khoá của bảng.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Đúng định nghĩa khoá của bảng. Loại A, C, D."
+          },
+          {
+            "id": "dc-tin11-q34-o3",
+            "origLetter": "C",
+            "text": "Tên bảng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q34-o4",
+            "origLetter": "D",
+            "text": "Thuộc tính dư thừa.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng định nghĩa khoá của bảng. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q35",
+        "origNum": 35,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trường hay nhóm các trường k của bảng (A) làm thành khoá chính ở một bảng khác (B) được gọi là gì của bảng A?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q35-o1",
+            "origLetter": "A",
+            "text": "Khoá ngoài.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Đúng định nghĩa khoá ngoài (foreign key). Loại B, C, D."
+          },
+          {
+            "id": "dc-tin11-q35-o2",
+            "origLetter": "B",
+            "text": "Khoá tự động.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q35-o3",
+            "origLetter": "C",
+            "text": "Bản ghi phụ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q35-o4",
+            "origLetter": "D",
+            "text": "Kiểu dữ liệu lôgic.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng định nghĩa khoá ngoài (foreign key). Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q36",
+        "origNum": 36,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Ngôn ngữ truy vấn định chuẩn dùng cho định nghĩa, cập nhật, truy xuất và điều khiển dữ liệu từ các CSDL quan hệ là:",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q36-o1",
+            "origLetter": "A",
+            "text": "SQL (Structured Query Language).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). SQL là ngôn ngữ chuẩn cho CSDL quan hệ. Loại B, C (ngôn ngữ web), D (giao thức truyền siêu văn bản)."
+          },
+          {
+            "id": "dc-tin11-q36-o2",
+            "origLetter": "B",
+            "text": "CSS (Cascading Style Sheets).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q36-o3",
+            "origLetter": "C",
+            "text": "HTML (HyperText Markup Language).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q36-o4",
+            "origLetter": "D",
+            "text": "HTTP (HyperText Transfer Protocol).",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "SQL là ngôn ngữ chuẩn cho CSDL quan hệ. Loại B, C (ngôn ngữ web), D (giao thức truyền siêu văn bản)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q37",
+        "origNum": 37,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Ngôn ngữ SQL bao gồm ba thành phần nào sau đây?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q37-o1",
+            "origLetter": "A",
+            "text": "SELECT, FROM và WHERE.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q37-o2",
+            "origLetter": "B",
+            "text": "INT, CHAR và VARCHAR.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q37-o3",
+            "origLetter": "C",
+            "text": "HTML, CSS và JavaScript.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q37-o4",
+            "origLetter": "D",
+            "text": "DDL, DML và DCL.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). SQL gồm 3 thành phần: DDL (định nghĩa), DML (thao tác), DCL (kiểm soát). Loại A (mệnh đề), B (kiểu dữ liệu), C (web)."
+          }
+        ],
+        "steps": [
+          "SQL gồm 3 thành phần: DDL (định nghĩa), DML (thao tác), DCL (kiểm soát). Loại A (mệnh đề), B (kiểu dữ liệu), C (web)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q38",
+        "origNum": 38,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong thành phần DDL của SQL, câu truy vấn nào dùng để khởi tạo một bảng mới?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q38-o1",
+            "origLetter": "A",
+            "text": "SELECT FROM",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q38-o2",
+            "origLetter": "B",
+            "text": "CREATE DATABASE",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q38-o3",
+            "origLetter": "C",
+            "text": "CREATE TABLE",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). CREATE TABLE dùng để tạo bảng mới. Loại A (truy xuất), B (tạo CSDL), D (thêm bản ghi)."
+          },
+          {
+            "id": "dc-tin11-q38-o4",
+            "origLetter": "D",
+            "text": "INSERT INTO",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "CREATE TABLE dùng để tạo bảng mới. Loại A (truy xuất), B (tạo CSDL), D (thêm bản ghi)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q39",
+        "origNum": 39,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong SQL, kiểu dữ liệu nào dùng để lưu trữ xâu kí tự có độ dài thay đổi, không vượt quá n kí tự?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q39-o1",
+            "origLetter": "A",
+            "text": "BOOLEAN",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q39-o2",
+            "origLetter": "B",
+            "text": "INT",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q39-o3",
+            "origLetter": "C",
+            "text": "VARCHAR(n)",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). VARCHAR(n) là xâu độ dài thay đổi. Loại D (độ dài cố định), A (lôgic), B (số nguyên)."
+          },
+          {
+            "id": "dc-tin11-q39-o4",
+            "origLetter": "D",
+            "text": "CHAR(n)",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "VARCHAR(n) là xâu độ dài thay đổi. Loại D (độ dài cố định), A (lôgic), B (số nguyên)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q40",
+        "origNum": 40,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Nhận biết",
+        "hasAnswerKey": true,
+        "stem": "Trong thành phần DCL của SQL, hai câu truy vấn nào dùng để cấp quyền và thu hồi quyền đối với người dùng?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q40-o1",
+            "origLetter": "A",
+            "text": "GRANT và REVOKE.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). GRANT cấp quyền, REVOKE thu hồi quyền. Loại B (DDL), C, D (DML)."
+          },
+          {
+            "id": "dc-tin11-q40-o2",
+            "origLetter": "B",
+            "text": "CREATE và ALTER.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q40-o3",
+            "origLetter": "C",
+            "text": "INSERT và DELETE.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q40-o4",
+            "origLetter": "D",
+            "text": "SELECT và ORDER BY.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "GRANT cấp quyền, REVOKE thu hồi quyền. Loại B (DDL), C, D (DML)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q41",
+        "origNum": 41,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Vì sao dữ liệu lưu trữ trong các bài toán quản lí cần phải được cập nhật thường xuyên?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q41-o1",
+            "origLetter": "A",
+            "text": "Vì việc cập nhật liên tục giúp tăng tốc độ xung nhịp của CPU lên gấp đôi.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q41-o2",
+            "origLetter": "B",
+            "text": "Vì hệ quản trị cơ sở dữ liệu yêu cầu phải tạo lại cấu trúc bảng mới mỗi ngày.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q41-o3",
+            "origLetter": "C",
+            "text": "Vì dữ liệu thực tế luôn biến động theo thời gian và việc nhập liệu ban đầu có thể xảy ra sai sót, nhầm lẫn cần chỉnh sửa để đảm bảo tính đúng đắn.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Phản ánh đúng biến động thực tế và khắc phục sai sót nhập liệu. Loại A, B, D vì sai bản chất kĩ thuật."
+          },
+          {
+            "id": "dc-tin11-q41-o4",
+            "origLetter": "D",
+            "text": "Vì hệ điều hành bắt buộc người dùng phải đổi tên tất cả các bảng mỗi ngày.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Phản ánh đúng biến động thực tế và khắc phục sai sót nhập liệu. Loại A, B, D vì sai bản chất kĩ thuật."
+        ]
+      },
+      {
+        "id": "dc-tin11-q42",
+        "origNum": 42,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trong quản lí điểm môn Tin học của lớp 11A, thao tác nào sau đây là truy xuất dữ liệu (không phải cập nhật dữ liệu)?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q42-o1",
+            "origLetter": "A",
+            "text": "Sửa lại tên của một học sinh bị viết sai dấu tiếng Việt trong sổ điểm.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q42-o2",
+            "origLetter": "B",
+            "text": "Xoá một con điểm 0 nhập nhầm cho học sinh nghỉ học có lí do.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q42-o3",
+            "origLetter": "C",
+            "text": "Lọc và lập danh sách các học sinh có điểm đánh giá cuối kì từ 8 trở lên, sắp xếp giảm dần.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Lọc, lập danh sách, sắp xếp là truy xuất dữ liệu. Loại A (sửa), B (xoá), D (thêm) vì đều là cập nhật."
+          },
+          {
+            "id": "dc-tin11-q42-o4",
+            "origLetter": "D",
+            "text": "Nhập bổ sung cột điểm đánh giá giữa kì mới chấm cho cả lớp.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Lọc, lập danh sách, sắp xếp là truy xuất dữ liệu. Loại A (sửa), B (xoá), D (thêm) vì đều là cập nhật."
+        ]
+      },
+      {
+        "id": "dc-tin11-q43",
+        "origNum": 43,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Sự khác nhau cơ bản giữa truy xuất dữ liệu và khai thác thông tin (như lập bảng thống kê tỉ lệ Tốt, Khá, Đạt, Chưa đạt) là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q43-o1",
+            "origLetter": "A",
+            "text": "Truy xuất dữ liệu chỉ thực hiện trên giấy, còn khai thác thông tin chỉ thực hiện bằng lời nói.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q43-o2",
+            "origLetter": "B",
+            "text": "Truy xuất dữ liệu chỉ tìm kiếm, sắp xếp, lọc ra dữ liệu có sẵn theo tiêu chí; còn khai thác thông tin đòi hỏi phải phân tích, thống kê, tính toán từ dữ liệu đã có để tạo thông tin mới hữu ích.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Phân biệt chính xác truy xuất có sẵn với phân tích/thống kê tạo thông tin mới. Loại A, C, D."
+          },
+          {
+            "id": "dc-tin11-q43-o3",
+            "origLetter": "C",
+            "text": "Khai thác thông tin là thao tác xoá bỏ dữ liệu cũ, còn truy xuất dữ liệu là nhập dữ liệu mới.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q43-o4",
+            "origLetter": "D",
+            "text": "Hai khái niệm này hoàn toàn đồng nhất, không có bất kì điểm khác biệt nào.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Phân biệt chính xác truy xuất có sẵn với phân tích/thống kê tạo thông tin mới. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q44",
+        "origNum": 44,
+        "part": 1,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Tại các siêu thị lớn, việc áp dụng mã vạch và đầu đọc mã vạch tại quầy thanh toán mang lại hiệu quả gì cho bài toán quản lí?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q44-o1",
+            "origLetter": "A",
+            "text": "Loại bỏ hoàn toàn nhu cầu kiểm tra hàng hoá trong kho.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q44-o2",
+            "origLetter": "B",
+            "text": "Làm giảm số lượng mặt hàng có thể bày bán trên quầy.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q44-o3",
+            "origLetter": "C",
+            "text": "Giúp nhân viên thu ngân không cần sử dụng máy tính hay phần mềm quản lí.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q44-o4",
+            "origLetter": "D",
+            "text": "Khắc phục tình trạng tắc nghẽn khi nhập thủ công, lập hoá đơn nhanh và tự động lưu trữ dữ liệu bán hàng để thống kê doanh thu, báo tồn kho kịp thời.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Đúng lợi ích tự động hóa thu thập dữ liệu tại siêu thị. Loại A, B, C vì sai thực tế."
+          }
+        ],
+        "steps": [
+          "Đúng lợi ích tự động hóa thu thập dữ liệu tại siêu thị. Loại A, B, C vì sai thực tế."
+        ]
+      },
+      {
+        "id": "dc-tin11-q45",
+        "origNum": 45,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Lợi ích kĩ thuật lớn nhất mà ngành điện lực thu được từ việc thu thập dữ liệu liên tục qua công tơ điện tử so với đồng hồ cơ khí là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q45-o1",
+            "origLetter": "A",
+            "text": "Giúp người dân tự do thay đổi chỉ số tiêu thụ điện hàng tháng trên công tơ.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q45-o2",
+            "origLetter": "B",
+            "text": "Không cần đường dây tải điện nối đến các hộ gia đình.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q45-o3",
+            "origLetter": "C",
+            "text": "Không chỉ tính hoá đơn tự động mà còn phân tích được các giá trị tức thời để phát hiện khu vực mất điện, quá tải và ra quyết định điều phối kịp thời.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Giám sát tức thời để phát hiện sự cố, quá tải và điều phối điện. Loại A, B, D vì phi lí."
+          },
+          {
+            "id": "dc-tin11-q45-o4",
+            "origLetter": "D",
+            "text": "Giúp giảm giá trị điện áp của lưới điện quốc gia xuống mức 0 V.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Giám sát tức thời để phát hiện sự cố, quá tải và điều phối điện. Loại A, B, D vì phi lí."
+        ]
+      },
+      {
+        "id": "dc-tin11-q46",
+        "origNum": 46,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Nếu lưu trữ thủ công cả bảng điểm môn học và bảng điểm tổng hợp của lớp một cách tách rời, vấn đề gì dễ xảy ra nhất?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q46-o1",
+            "origLetter": "A",
+            "text": "Không thể sắp xếp danh sách học sinh theo thứ tự bảng chữ cái.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q46-o2",
+            "origLetter": "B",
+            "text": "Dữ liệu bị lặp lại gây dư thừa và dễ dẫn đến sự không nhất quán (ví dụ cùng một học sinh nhưng điểm môn Toán ở hai bảng lại ghi khác nhau).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Lưu trữ tách rời gây dư thừa và mất tính nhất quán khi cập nhật. Loại A, C, D."
+          },
+          {
+            "id": "dc-tin11-q46-o3",
+            "origLetter": "C",
+            "text": "Không thể nhập số nguyên vào bảng điểm.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q46-o4",
+            "origLetter": "D",
+            "text": "Các phần mềm ứng dụng sẽ tự động xoá bỏ bảng điểm môn học.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Lưu trữ tách rời gây dư thừa và mất tính nhất quán khi cập nhật. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q47",
+        "origNum": 47,
+        "part": 1,
+        "chapter": "Bài 10 - Lưu trữ dữ liệu & Khai thác thông tin",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Vì sao cần tổ chức lưu trữ dữ liệu một cách độc lập với việc xây dựng phát triển phần mềm?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q47-o1",
+            "origLetter": "A",
+            "text": "Để người lập trình không cần sử dụng bất kì ngôn ngữ lập trình nào.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q47-o2",
+            "origLetter": "B",
+            "text": "Để dữ liệu chỉ có thể đọc được bằng một phần mềm duy nhất trên thế giới.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q47-o3",
+            "origLetter": "C",
+            "text": "Để khi thay đổi cách tổ chức hoặc lưu trữ dữ liệu, các mô đun phần mềm ứng dụng không cần phải viết lại hay chỉnh sửa câu lệnh đọc/tách dữ liệu, giúp dễ bảo trì và phát triển.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Đúng ý nghĩa của tính độc lập dữ liệu. Loại A, B, D."
+          },
+          {
+            "id": "dc-tin11-q47-o4",
+            "origLetter": "D",
+            "text": "Để phần mềm ứng dụng không bao giờ cần truy cập vào dữ liệu khi chạy.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Đúng ý nghĩa của tính độc lập dữ liệu. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q48",
+        "origNum": 48,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trong bảng điểm môn học trên máy tính, vì sao người ta thường không lưu trữ cố định cột \"Điểm trung bình\" vào CSDL?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q48-o1",
+            "origLetter": "A",
+            "text": "Vì điểm trung bình có thể dễ dàng tính toán suy ra từ các cột điểm thành phần đã có; lưu sẵn sẽ vi phạm tính không dư thừa và dễ sai lệch khi sửa điểm thành phần.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Tránh dư thừa dữ liệu và sai lệch khi cập nhật điểm thành phần. Loại B, C, D."
+          },
+          {
+            "id": "dc-tin11-q48-o2",
+            "origLetter": "B",
+            "text": "Vì CSDL không có khả năng lưu trữ số thập phân.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q48-o3",
+            "origLetter": "C",
+            "text": "Vì điểm trung bình vi phạm tính bảo mật của học sinh.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q48-o4",
+            "origLetter": "D",
+            "text": "Vì phần mềm bảng tính không hỗ trợ phép tính cộng và chia.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Tránh dư thừa dữ liệu và sai lệch khi cập nhật điểm thành phần. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q49",
+        "origNum": 49,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Tình huống hai đại lí bán vé máy bay bán cùng một vị trí ghế ngồi trên một chuyến bay cho hai hành khách khác nhau là sự vi phạm trực tiếp thuộc tính nào của CSDL?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q49-o1",
+            "origLetter": "A",
+            "text": "Tính cấu trúc.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q49-o2",
+            "origLetter": "B",
+            "text": "Tính độc lập dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q49-o3",
+            "origLetter": "C",
+            "text": "Tính nhất quán.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). Xung đột trạng thái ghế khi cập nhật đồng thời vi phạm tính nhất quán. Loại A, B, D."
+          },
+          {
+            "id": "dc-tin11-q49-o4",
+            "origLetter": "D",
+            "text": "Tính không dư thừa.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Xung đột trạng thái ghế khi cập nhật đồng thời vi phạm tính nhất quán. Loại A, B, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q50",
+        "origNum": 50,
+        "part": 1,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Quy định hệ thống quản lí học tập không cho phép nhập giá trị điểm bằng -2 hoặc 12 (trên thang điểm 10) thể hiện việc đảm bảo thuộc tính nào của CSDL?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q50-o1",
+            "origLetter": "A",
+            "text": "Tính toàn vẹn.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (A). Kiểm tra ràng buộc miền giá trị [0, 10] là tính toàn vẹn. Loại B, C, D."
+          },
+          {
+            "id": "dc-tin11-q50-o2",
+            "origLetter": "B",
+            "text": "Tính độc lập dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q50-o3",
+            "origLetter": "C",
+            "text": "Tính chia sẻ đồng thời.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q50-o4",
+            "origLetter": "D",
+            "text": "Tính không dư thừa.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Kiểm tra ràng buộc miền giá trị [0, 10] là tính toàn vẹn. Loại B, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q51",
+        "origNum": 51,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trong bảng Ban nhac gồm các trường (Mid, Aid, TenBN), biết mỗi bản nhạc có mã định danh Mid duy nhất, cặp (Aid, TenBN) cũng phân biệt các bản nhạc. Vì sao nên chọn Mid làm khoá chính của bảng thay vì nhóm hai trường (Aid, TenBN)?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q51-o1",
+            "origLetter": "A",
+            "text": "Vì khoá chính bắt buộc phải luôn có tên bắt đầu bằng chữ M.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q51-o2",
+            "origLetter": "B",
+            "text": "Vì nhóm hai trường (Aid, TenBN) không thể dùng làm khoá trong bất kì bảng nào.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q51-o3",
+            "origLetter": "C",
+            "text": "Vì TenBN là kiểu số nguyên còn Mid là kiểu lôgic.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q51-o4",
+            "origLetter": "D",
+            "text": "Vì người ta thường chọn khoá có số trường ít nhất làm khoá chính để đơn giản, gọn nhẹ và thuận tiện khi sắp xếp, truy xuất, liên kết dữ liệu.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Nguyên tắc chọn khoá chính: ưu tiên khoá có ít trường nhất (khoá đơn). Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Nguyên tắc chọn khoá chính: ưu tiên khoá có ít trường nhất (khoá đơn). Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-tin11-q52",
+        "origNum": 52,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Việc tách CSDL âm nhạc thành 4 bảng (Nhac si, Ca si, Ban nhac, Ban thu am) liên kết qua khoá ngoại thay vì gộp chung thành một bảng lớn duy nhất (Bang NBC) mang lại lợi ích gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q52-o1",
+            "origLetter": "A",
+            "text": "Cho phép một bản thu âm có thể không cần liên kết với bất kì bản nhạc nào.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q52-o2",
+            "origLetter": "B",
+            "text": "Làm tăng kích thước lưu trữ của tệp dữ liệu lên mức tối đa.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q52-o3",
+            "origLetter": "C",
+            "text": "Giúp người dùng không cần dùng đến khoá chính trong các bảng.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q52-o4",
+            "origLetter": "D",
+            "text": "Tránh lặp lại tên ca sĩ, nhạc sĩ, bản nhạc nhiều lần gây dư thừa dữ liệu, tiết kiệm không gian lưu trữ và chỉ cần sửa một lần ở bảng gốc khi có thay đổi tên.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Chuẩn hóa/tách bảng giúp giảm dư thừa và đảm bảo nhất quán khi sửa đổi. Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "Chuẩn hóa/tách bảng giúp giảm dư thừa và đảm bảo nhất quán khi sửa đổi. Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-tin11-q53",
+        "origNum": 53,
+        "part": 1,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trong bảng bangdiem, việc xác định kiểu dữ liệu cụ thể cho từng trường (ví dụ sbd kiểu số nguyên, ngaysinh kiểu ngày tháng) có hai mục đích chính nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q53-o1",
+            "origLetter": "A",
+            "text": "Xoá bỏ hoàn toàn nhu cầu sử dụng khoá chính và khoá ngoại.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q53-o2",
+            "origLetter": "B",
+            "text": "Hạn chế việc lãng phí dung lượng lưu trữ dữ liệu và kiểm soát tính đúng đắn về lôgic của dữ liệu được nhập vào bảng.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Tiết kiệm bộ nhớ lưu trữ và kiểm soát tính hợp lệ dữ liệu. Loại A, C, D."
+          },
+          {
+            "id": "dc-tin11-q53-o3",
+            "origLetter": "C",
+            "text": "Cho phép nhập tự do cả chữ cái và ngày tháng vào cùng một trường số nguyên.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q53-o4",
+            "origLetter": "D",
+            "text": "Tự động tạo khoá ngoài liên kết cho mọi bảng khác trong cơ sở dữ liệu.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Tiết kiệm bộ nhớ lưu trữ và kiểm soát tính hợp lệ dữ liệu. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q54",
+        "origNum": 54,
+        "part": 1,
+        "chapter": "Bài 13 - Cơ sở dữ liệu quan hệ",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trường gt (Giới tính) trong bảng điểm chỉ có hai giá trị là Nữ hoặc Nam. Ta có thể chọn kiểu dữ liệu nào để lưu trữ gọn nhẹ nhất thay thế cho hai giá trị này?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q54-o1",
+            "origLetter": "A",
+            "text": "Kiểu ngày tháng (DATE).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q54-o2",
+            "origLetter": "B",
+            "text": "Kiểu xâu kí tự độ dài 255 (VARCHAR(255)).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q54-o3",
+            "origLetter": "C",
+            "text": "Kiểu số thực (REAL).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q54-o4",
+            "origLetter": "D",
+            "text": "Kiểu lôgic (BOOLEAN) với giá trị Đúng (1) hoặc Sai (0).",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Trường nhị phân 2 giá trị nên dùng kiểu lôgic BOOLEAN. Loại A, C (sai kiểu), B (tốn bộ nhớ)."
+          }
+        ],
+        "steps": [
+          "Trường nhị phân 2 giá trị nên dùng kiểu lôgic BOOLEAN. Loại A, C (sai kiểu), B (tốn bộ nhớ)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q55",
+        "origNum": 55,
+        "part": 1,
+        "chapter": "Bài 13 - Cơ sở dữ liệu quan hệ",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trong CSDL học tập gồm Hocsinh(hoten, sothe, ngaysinh) và Diem(sothe, mamon, diem), vai trò của trường sothe trong bảng Diem là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q55-o1",
+            "origLetter": "A",
+            "text": "Là khoá chính duy nhất của toàn bộ bảng Diem.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q55-o2",
+            "origLetter": "B",
+            "text": "Là khoá ngoài tham chiếu đến khoá chính sothe ở bảng Hocsinh để liên kết điểm thi với đúng thông tin học sinh.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). Trường sothe liên kết bảng Diem với khoá chính sothe của bảng Hocsinh. Loại A, C, D."
+          },
+          {
+            "id": "dc-tin11-q55-o3",
+            "origLetter": "C",
+            "text": "Là trường dữ liệu dư thừa cần phải xoá bỏ khỏi bảng Diem.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q55-o4",
+            "origLetter": "D",
+            "text": "Là kiểu dữ liệu dùng để lưu tên môn học.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "Trường sothe liên kết bảng Diem với khoá chính sothe của bảng Hocsinh. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q56",
+        "origNum": 56,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Sự khác biệt cơ bản của việc truy xuất dữ liệu bằng ngôn ngữ truy vấn SQL so với việc viết chương trình theo ngôn ngữ lập trình thông thường là gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q56-o1",
+            "origLetter": "A",
+            "text": "Với SQL, người dùng phải tự mở tệp nhị phân và tính toán vị trí byte của từng bản ghi.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q56-o2",
+            "origLetter": "B",
+            "text": "Ngôn ngữ lập trình thông thường không thể đọc được tệp dữ liệu trên máy tính.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q56-o3",
+            "origLetter": "C",
+            "text": "SQL chỉ chạy được trên máy tính không có hệ quản trị CSDL.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q56-o4",
+            "origLetter": "D",
+            "text": "Với SQL, người dùng chỉ cần nêu yêu cầu muốn làm gì dưới dạng câu truy vấn, không phải lập trình thuật toán hay chỉ ra thủ tục từng bước cách thức thực hiện.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). SQL là ngôn ngữ khai báo: chỉ nêu \"cần làm gì\" chứ không lập trình \"làm như thế nào\". Loại A, B, C."
+          }
+        ],
+        "steps": [
+          "SQL là ngôn ngữ khai báo: chỉ nêu \"cần làm gì\" chứ không lập trình \"làm như thế nào\". Loại A, B, C."
+        ]
+      },
+      {
+        "id": "dc-tin11-q57",
+        "origNum": 57,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Nếu khai báo một trường có kiểu CHAR(4) và nhập vào giá trị 'TK' (gồm 2 kí tự), hệ QTCSDL sẽ lưu trữ chuỗi này như thế nào?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q57-o1",
+            "origLetter": "A",
+            "text": "Hệ thống báo lỗi và từ chối lưu vì chưa đủ 4 kí tự.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q57-o2",
+            "origLetter": "B",
+            "text": "Chuỗi tự động co lại chỉ còn đúng 2 byte lưu trữ giống VARCHAR(4).",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q57-o3",
+            "origLetter": "C",
+            "text": "Hai kí tự 'TK' sẽ bị cắt bỏ hoàn toàn.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q57-o4",
+            "origLetter": "D",
+            "text": "Chuỗi có độ dài cố định 4 kí tự, trong đó 2 kí tự trống (khoảng trắng) sẽ được thêm vào phía bên phải.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). Kiểu CHAR(n) cố định độ dài nên tự đệm khoảng trắng bên phải. Loại A, C, B (đó là VARCHAR)."
+          }
+        ],
+        "steps": [
+          "Kiểu CHAR(n) cố định độ dài nên tự đệm khoảng trắng bên phải. Loại A, C, B (đó là VARCHAR)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q58",
+        "origNum": 58,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Câu lệnh SQL sau đây thực hiện yêu cầu gì trên bảng bannhac?\nSELECT Mid, TenBN FROM bannhac WHERE Aid = 1 ORDER BY TenBN;",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q58-o1",
+            "origLetter": "A",
+            "text": "Lấy ra tất cả các cột của bảng bannhac mà không có điều kiện lọc nào.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q58-o2",
+            "origLetter": "B",
+            "text": "Lấy ra mã (Mid) và tên bản nhạc (TenBN) của các bản nhạc có Aid = 1, kết quả sắp xếp theo thứ tự của TenBN.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (B). SELECT chọn Mid, TenBN; WHERE lọc Aid = 1; ORDER BY sắp xếp theo TenBN. Loại A, C, D."
+          },
+          {
+            "id": "dc-tin11-q58-o3",
+            "origLetter": "C",
+            "text": "Cập nhật trường TenBN thành giá trị 1 cho toàn bộ bảng bannhac.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q58-o4",
+            "origLetter": "D",
+            "text": "Xoá tất cả các bản nhạc có Aid = 1 khỏi bảng bannhac.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "SELECT chọn Mid, TenBN; WHERE lọc Aid = 1; ORDER BY sắp xếp theo TenBN. Loại A, C, D."
+        ]
+      },
+      {
+        "id": "dc-tin11-q59",
+        "origNum": 59,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Câu lệnh SQL dưới đây có tác dụng gì đối với bảng nhacsi?\nUPDATE nhacsi SET TenNS = 'Hoàng Hiệp' WHERE Aid = 6;",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q59-o1",
+            "origLetter": "A",
+            "text": "Thêm một dòng mới có Aid = 6 và TenNS = 'Hoàng Hiệp' vào cuối bảng nhacsi.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q59-o2",
+            "origLetter": "B",
+            "text": "Xoá bỏ dòng có Aid = 6 khỏi bảng nhacsi.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q59-o3",
+            "origLetter": "C",
+            "text": "Thay đổi giá trị cột TenNS thành 'Hoàng Hiệp' tại dòng có Aid = 6 trong bảng nhacsi.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (C). UPDATE ... SET cập nhật giá trị cột TenNS cho bản ghi thoả điều kiện Aid = 6. Loại A (INSERT), B (DELETE), D (ALTER)."
+          },
+          {
+            "id": "dc-tin11-q59-o4",
+            "origLetter": "D",
+            "text": "Đổi tên cột TenNS của bảng nhacsi thành 'Hoàng Hiệp'.",
+            "isCorrect": false,
+            "rationale": ""
+          }
+        ],
+        "steps": [
+          "UPDATE ... SET cập nhật giá trị cột TenNS cho bản ghi thoả điều kiện Aid = 6. Loại A (INSERT), B (DELETE), D (ALTER)."
+        ]
+      },
+      {
+        "id": "dc-tin11-q60",
+        "origNum": 60,
+        "part": 1,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Câu lệnh DCL GRANT select ON music.* TO guest; có ý nghĩa gì?",
+        "hints": [],
+        "options": [
+          {
+            "id": "dc-tin11-q60-o1",
+            "origLetter": "A",
+            "text": "Thu hồi toàn bộ quyền truy cập của người dùng guest đối với CSDL music.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q60-o2",
+            "origLetter": "B",
+            "text": "Cho phép người dùng guest toàn quyền xoá và sửa đổi cấu trúc mọi bảng trong CSDL music.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q60-o3",
+            "origLetter": "C",
+            "text": "Tạo mới một bảng có tên là guest trong CSDL music.",
+            "isCorrect": false,
+            "rationale": ""
+          },
+          {
+            "id": "dc-tin11-q60-o4",
+            "origLetter": "D",
+            "text": "Cấp quyền dùng truy vấn SELECT đối với tất cả các bảng trong CSDL music cho người dùng guest.",
+            "isCorrect": true,
+            "rationale": "Đáp án đúng (D). GRANT select ON music.* cấp quyền truy vấn SELECT trên mọi bảng thuộc CSDL music cho guest. Loại A (REVOKE), B, C."
+          }
+        ],
+        "steps": [
+          "GRANT select ON music.* cấp quyền truy vấn SELECT trên mọi bảng thuộc CSDL music cho guest. Loại A (REVOKE), B, C."
+        ]
+      },
+      {
+        "id": "dc-tin11-q61",
+        "origNum": 61,
+        "part": 2,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Một học sinh nhận được tin nhắn SMS kèm đường link dẫn tới trang web có tên gần giống một sàn thương mại điện tử nổi tiếng, quảng cáo bán điện thoại đời mới với giá \"rẻ bất ngờ\" kèm yêu cầu thanh toán trước bằng thẻ tín dụng. Xét các nhận định sau:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Đây là dạng lừa đảo qua website thương mại điện tử giả mạo. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng nhận diện dạng lừa đảo qua sàn TMĐT giả mạo."
+          },
+          {
+            "label": "b",
+            "text": "Ba nguyên tắc định hướng để phòng tránh lừa đảo trên không gian số là: Hãy chậm lại! Kiểm tra ngay! Dừng lại, không gửi! (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng 3 nguyên tắc phòng tránh lừa đảo."
+          },
+          {
+            "label": "c",
+            "text": "Nội dung các trang web giả mạo thường có dấu hiệu nhận biết như: đường liên kết không tồn tại hoặc sai khác thương hiệu gốc, trình bày sơ sài và mắc nhiều lỗi chính tả. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng các dấu hiệu nhận diện trang web giả mạo."
+          },
+          {
+            "label": "d",
+            "text": "Để nhanh chóng sở hữu món hàng giá rẻ trước khi hết khuyến mại, học sinh nên nhập ngay thông tin thẻ tín dụng và mã OTP vào trang web đó để giữ suất. (Vận dụng)",
+            "answer": false,
+            "explanation": "Tuyệt đối không nhập thẻ tín dụng và mã OTP vào đường link lạ."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng nhận diện dạng lừa đảo qua sàn TMĐT giả mạo.",
+          "b) ĐÚNG. Đúng 3 nguyên tắc phòng tránh lừa đảo.",
+          "c) ĐÚNG. Đúng các dấu hiệu nhận diện trang web giả mạo.",
+          "d) SAI. Tuyệt đối không nhập thẻ tín dụng và mã OTP vào đường link lạ."
+        ]
+      },
+      {
+        "id": "dc-tin11-q62",
+        "origNum": 62,
+        "part": 2,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Khi đang lướt web, màn hình máy tính bất ngờ hiện lên thông báo khẩn cấp màu đỏ cho biết máy tính đã nhiễm virus nặng và yêu cầu gọi ngay vào số điện thoại hỗ trợ để chuyển khoản mua gói sửa lỗi từ xa. Xét các nhận định sau:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tình huống trên thuộc dạng lừa đảo hỗ trợ kĩ thuật. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng dạng lừa đảo hỗ trợ kĩ thuật."
+          },
+          {
+            "label": "b",
+            "text": "Các đơn vị hỗ trợ công nghệ hợp pháp thường yêu cầu khách hàng thanh toán ngay bằng thẻ cào điện thoại khi chưa thực hiện dịch vụ. (Nhận biết)",
+            "answer": false,
+            "explanation": "Đơn vị hợp pháp không yêu cầu trả trước bằng thẻ cào điện thoại."
+          },
+          {
+            "label": "c",
+            "text": "Kẻ lừa đảo cố tạo ra cảm giác cấp bách nhằm khiến nạn nhân hoảng sợ, mất bình tĩnh và không kịp kiểm tra xác minh sự cố có thật hay không. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng thủ đoạn tâm lí thường gặp của kẻ lừa đảo."
+          },
+          {
+            "label": "d",
+            "text": "Khi gặp cảnh báo như trên, người dùng nên đóng thông báo, cập nhật phần mềm bảo mật hợp pháp để tự quét virus hoặc tìm kiếm tên công ti/số điện thoại kèm từ khoá \"lừa đảo\" để kiểm tra trước khi liên hệ. (Vận dụng)",
+            "answer": true,
+            "explanation": "Đúng cách xử lí an toàn và tỉnh táo."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng dạng lừa đảo hỗ trợ kĩ thuật.",
+          "b) SAI. Đơn vị hợp pháp không yêu cầu trả trước bằng thẻ cào điện thoại.",
+          "c) ĐÚNG. Đúng thủ đoạn tâm lí thường gặp của kẻ lừa đảo.",
+          "d) ĐÚNG. Đúng cách xử lí an toàn và tỉnh táo."
+        ]
+      },
+      {
+        "id": "dc-tin11-q63",
+        "origNum": 63,
+        "part": 2,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Một bạn học sinh nhận được cuộc gọi tự xưng là cán bộ cơ quan chức năng thông báo bạn có liên quan đến vụ vi phạm pháp luật nghiêm trọng và yêu cầu chuyển tiền ngay vào tài khoản cá nhân để xác minh. Xét các nhận định sau:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Đây là dạng lừa đảo dưới dạng thông báo tin xấu. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng dạng lừa đảo thông báo tin xấu."
+          },
+          {
+            "label": "b",
+            "text": "Khi gặp tình huống này, cần thực hiện nguyên tắc Kiểm tra ngay! bằng cách gọi lại vào đúng số điện thoại mà người lạ đó vừa cung cấp. (Nhận biết)",
+            "answer": false,
+            "explanation": "Không gọi lại số do người lạ cung cấp; phải tra cứu số chính thức."
+          },
+          {
+            "label": "c",
+            "text": "Việc người liên hệ tỏ ra cáu kỉnh, thúc ép chuyển tiền nhanh bằng phương thức chuyển khoản và không có văn bản chính thức kèm theo là dấu hiệu điển hình của một vụ lừa đảo. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng dấu hiệu nhận diện cuộc gọi giả danh."
+          },
+          {
+            "label": "d",
+            "text": "Trong trường hợp này, học sinh cần bình tĩnh đặt câu hỏi làm rõ, tra cứu số điện thoại chính thức của cơ quan công an trên trang web chính thống hoặc trao đổi ngay với bố mẹ, thầy cô để được tư vấn. (Vận dụng)",
+            "answer": true,
+            "explanation": "Đúng cách xử lí an toàn."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng dạng lừa đảo thông báo tin xấu.",
+          "b) SAI. Không gọi lại số do người lạ cung cấp; phải tra cứu số chính thức.",
+          "c) ĐÚNG. Đúng dấu hiệu nhận diện cuộc gọi giả danh.",
+          "d) ĐÚNG. Đúng cách xử lí an toàn."
+        ]
+      },
+      {
+        "id": "dc-tin11-q64",
+        "origNum": 64,
+        "part": 2,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Xét các quy tắc và thái độ ứng xử khi tham gia mạng xã hội và giao tiếp trong môi trường số:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Quy tắc tôn trọng, tuân thủ pháp luật yêu cầu người dùng phải tuân thủ pháp luật Việt Nam, tôn trọng quyền và lợi ích hợp pháp của tổ chức, cá nhân. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng quy tắc tôn trọng, tuân thủ pháp luật."
+          },
+          {
+            "label": "b",
+            "text": "Mọi tin nhắn, hình ảnh và video đã đăng tải lên mạng xã hội đều có thể thu hồi hoàn toàn mà không để lại bất kì dấu vết nào. (Nhận biết)",
+            "answer": false,
+            "explanation": "Nội dung đã đăng có thể bị chụp lại/chia sẻ lại nên không thể thu hồi hoàn toàn."
+          },
+          {
+            "label": "c",
+            "text": "Mạng xã hội là không gian chung rộng lớn; mỗi bình luận hay hình ảnh đăng lên có thể lan truyền ra toàn thế giới trong chốc lát nên người dùng cần cân nhắc cẩn trọng hậu quả pháp lí và đạo đức trước khi đăng. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng ý nghĩa của việc cân nhắc trước khi đăng tải."
+          },
+          {
+            "label": "d",
+            "text": "Nếu phát hiện tài khoản Facebook của bạn thân bị kẻ xấu chiếm quyền kiểm soát và nhắn tin vay tiền mình gấp, em nên chuyển khoản ngay cho người đó để giúp bạn kịp thời rồi hỏi thăm sau. (Vận dụng)",
+            "answer": false,
+            "explanation": "Phải gọi điện xác minh trực tiếp, tuyệt đối không chuyển tiền ngay."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng quy tắc tôn trọng, tuân thủ pháp luật.",
+          "b) SAI. Nội dung đã đăng có thể bị chụp lại/chia sẻ lại nên không thể thu hồi hoàn toàn.",
+          "c) ĐÚNG. Đúng ý nghĩa của việc cân nhắc trước khi đăng tải.",
+          "d) SAI. Phải gọi điện xác minh trực tiếp, tuyệt đối không chuyển tiền ngay."
+        ]
+      },
+      {
+        "id": "dc-tin11-q65",
+        "origNum": 65,
+        "part": 2,
+        "chapter": "Bài 9 - Giao tiếp an toàn & Ứng xử trên không gian số",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trong một nhóm lớp trên mạng xã hội, các bạn học sinh trao đổi về các nguyên tắc ứng xử an toàn và văn minh:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Quy tắc an toàn, bảo mật thông tin yêu cầu tuân thủ các quy định và hướng dẫn về bảo vệ an toàn, bảo mật thông tin cá nhân và tổ chức. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng quy tắc an toàn, bảo mật thông tin."
+          },
+          {
+            "label": "b",
+            "text": "Trên mạng xã hội, người dùng được phép tự do đăng tải hình ảnh riêng tư của bạn bè mà không cần hỏi ý kiến đồng ý trước. (Nhận biết)",
+            "answer": false,
+            "explanation": "Xâm phạm quyền riêng tư và quyền hình ảnh."
+          },
+          {
+            "label": "c",
+            "text": "Việc tìm hiểu kĩ các điều khoản hướng dẫn sử dụng của nhà cung cấp dịch vụ trước khi đăng kí giúp người dùng bảo vệ quyền lợi hợp pháp và tránh vi phạm quy định cộng đồng. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đọc kĩ điều khoản giúp bảo vệ quyền lợi và tránh vi phạm."
+          },
+          {
+            "label": "d",
+            "text": "Khi có người lạ nhắn tin đề nghị thuê tài khoản ngân hàng hoặc giấy tờ cá nhân của em với mức tiền công cao, em cần kiên quyết từ chối vì hành vi này vi phạm quy định an toàn, tiềm ẩn rủi ro tiếp tay cho hoạt động trái pháp luật. (Vận dụng)",
+            "answer": true,
+            "explanation": "Đúng biện pháp tự bảo vệ pháp lí."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng quy tắc an toàn, bảo mật thông tin.",
+          "b) SAI. Xâm phạm quyền riêng tư và quyền hình ảnh.",
+          "c) ĐÚNG. Đọc kĩ điều khoản giúp bảo vệ quyền lợi và tránh vi phạm.",
+          "d) ĐÚNG. Đúng biện pháp tự bảo vệ pháp lí."
+        ]
+      },
+      {
+        "id": "dc-tin11-q66",
+        "origNum": 66,
+        "part": 2,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Khi tổ chức lưu trữ dữ liệu điểm học tập của học sinh lớp 11A bằng CSDL trên máy tính:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "CSDL là một tập hợp các dữ liệu có liên quan với nhau, được lưu trữ một cách có tổ chức trên hệ thống máy tính. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng định nghĩa CSDL."
+          },
+          {
+            "label": "b",
+            "text": "Hai trong số các thuộc tính cơ bản của CSDL là tính cấu trúc và tính bảo mật, an toàn. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng thuộc tính cơ bản của CSDL."
+          },
+          {
+            "label": "c",
+            "text": "Nếu lưu trữ điểm môn Toán của một học sinh ở cả bảng điểm bộ môn và bảng điểm tổng hợp lớp một cách độc lập, khi giáo viên sửa điểm ở bảng bộ môn mà quên sửa ở bảng lớp sẽ làm mất tính nhất quán của dữ liệu. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Cùng một thông tin nhưng hai giá trị khác nhau → mất tính nhất quán."
+          },
+          {
+            "label": "d",
+            "text": "Để thiết kế CSDL quản lí điểm hiệu quả, nhà trường nên tạo một cột cố định lưu sẵn \"Điểm trung bình cả năm\" nhập bằng tay để tránh phải viết công thức tính toán mỗi khi in học bạ. (Vận dụng)",
+            "answer": false,
+            "explanation": "Lưu tay gây dư thừa dữ liệu và dễ sai lệch."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng định nghĩa CSDL.",
+          "b) ĐÚNG. Đúng thuộc tính cơ bản của CSDL.",
+          "c) ĐÚNG. Cùng một thông tin nhưng hai giá trị khác nhau → mất tính nhất quán.",
+          "d) SAI. Lưu tay gây dư thừa dữ liệu và dễ sai lệch."
+        ]
+      },
+      {
+        "id": "dc-tin11-q67",
+        "origNum": 67,
+        "part": 2,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Xét bài toán lưu trữ dữ liệu kết hợp với phần mềm khai thác thông tin trong nhà trường:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tính độc lập dữ liệu là khả năng nâng các mô đun phần mềm ứng dụng không cần phải cập nhật khi thay đổi cách thức tổ chức hoặc lưu trữ dữ liệu. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng khái niệm tính độc lập dữ liệu."
+          },
+          {
+            "label": "b",
+            "text": "Khi lưu trữ dữ liệu bằng các tệp văn bản (text) thô ngăn cách bởi dấu phẩy (,), phần mềm và dữ liệu hoàn toàn độc lập với nhau. (Nhận biết)",
+            "answer": false,
+            "explanation": "Tệp văn bản thô khiến phần mềm phụ thuộc chặt chẽ vào định dạng."
+          },
+          {
+            "label": "c",
+            "text": "Nếu quy định điểm số thay đổi sang dùng dấu phẩy (,) làm dấu ngăn cách phần thập phân thì lập trình viên buộc phải sửa lại câu lệnh tách dữ liệu trong các mô đun phần mềm đọc tệp văn bản thô. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Trùng dấu phân cách buộc phải sửa code đọc tệp."
+          },
+          {
+            "label": "d",
+            "text": "Khi một trường học nâng cấp phần mềm điểm danh sang giao diện web mới nhưng vẫn giữ nguyên CSDL hồ sơ học sinh đã tổ chức từ trước, tính độc lập dữ liệu của CSDL sẽ giúp việc chuyển đổi phần mềm thuận lợi mà không làm xáo trộn dữ liệu cũ. (Vận dụng)",
+            "answer": true,
+            "explanation": "Đúng lợi ích thực tiễn của tính độc lập dữ liệu."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng khái niệm tính độc lập dữ liệu.",
+          "b) SAI. Tệp văn bản thô khiến phần mềm phụ thuộc chặt chẽ vào định dạng.",
+          "c) ĐÚNG. Trùng dấu phân cách buộc phải sửa code đọc tệp.",
+          "d) ĐÚNG. Đúng lợi ích thực tiễn của tính độc lập dữ liệu."
+        ]
+      },
+      {
+        "id": "dc-tin11-q68",
+        "origNum": 68,
+        "part": 2,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Trong hệ thống CSDL quản lí tài khoản giao dịch tại một ngân hàng thương mại:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tính nhất quán đòi hỏi dữ liệu trong CSDL phải được đảm bảo đúng đắn sau các thao tác cập nhật dữ liệu, kể cả khi xảy ra sự cố trong quá trình cập nhật. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng định nghĩa tính nhất quán."
+          },
+          {
+            "label": "b",
+            "text": "Trong CSDL ngân hàng, bất kì người dùng nào cũng có quyền truy xuất để xem số dư tài khoản của khách hàng khác. (Nhận biết)",
+            "answer": false,
+            "explanation": "Vi phạm tính bảo mật và phân quyền."
+          },
+          {
+            "label": "c",
+            "text": "Nếu hệ thống không kiểm soát tính nhất quán khi chuyển khoản, có thể xảy ra lỗi số tiền đã bị trừ ở tài khoản người gửi nhưng lại chưa được cộng vào tài khoản người nhận khi mất kết nối giữa chừng. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Ví dụ điển hình của lỗi mất tính nhất quán giao dịch."
+          },
+          {
+            "label": "d",
+            "text": "Khi xây dựng hệ thống quản lí điểm trực tuyến của trường THPT, việc phân quyền chỉ cho phép giáo viên bộ môn nhập/sửa điểm môn mình phụ trách, còn học sinh chỉ được xem điểm là biện pháp nhằm đảm bảo tính bảo mật và an toàn dữ liệu. (Vận dụng)",
+            "answer": true,
+            "explanation": "Phân quyền đúng vai trò bảo vệ dữ liệu."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng định nghĩa tính nhất quán.",
+          "b) SAI. Vi phạm tính bảo mật và phân quyền.",
+          "c) ĐÚNG. Ví dụ điển hình của lỗi mất tính nhất quán giao dịch.",
+          "d) ĐÚNG. Phân quyền đúng vai trò bảo vệ dữ liệu."
+        ]
+      },
+      {
+        "id": "dc-tin11-q69",
+        "origNum": 69,
+        "part": 2,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Một trung tâm ngoại ngữ xây dựng CSDL quản lí học viên đăng kí thi chứng chỉ tiếng Anh:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Tính cấu trúc của CSDL thường được thể hiện qua việc tổ chức lưu trữ dữ liệu dưới dạng bảng gồm các hàng và các cột. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng biểu hiện tính cấu trúc."
+          },
+          {
+            "label": "b",
+            "text": "Tính toàn vẹn của CSDL là khả năng hệ thống tự động sao chép dữ liệu thành nhiều bản trùng lặp ở cùng một bảng. (Nhận biết)",
+            "answer": false,
+            "explanation": "Sai định nghĩa; tính toàn vẹn là tuân thủ các ràng buộc xác định."
+          },
+          {
+            "label": "c",
+            "text": "Việc hệ thống quy định trường Điểm thi chỉ nhận giá trị số không âm và không vượt quá 10 giúp ngăn chặn sai sót khi nhập liệu, bảo đảm tính toàn vẹn dữ liệu. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Ràng buộc miền giá trị [0, 10] bảo đảm tính toàn vẹn."
+          },
+          {
+            "label": "d",
+            "text": "Nếu một nhân viên nhập nhầm ngày sinh của thí sinh là 30/02/2008 mà phần mềm không có cơ chế kiểm tra ràng buộc kiểu ngày tháng, dữ liệu sai lệch này sẽ vi phạm tính toàn vẹn của CSDL. (Vận dụng)",
+            "answer": true,
+            "explanation": "Ngày không hợp lệ vi phạm tính toàn vẹn."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng biểu hiện tính cấu trúc.",
+          "b) SAI. Sai định nghĩa; tính toàn vẹn là tuân thủ các ràng buộc xác định.",
+          "c) ĐÚNG. Ràng buộc miền giá trị [0, 10] bảo đảm tính toàn vẹn.",
+          "d) ĐÚNG. Ngày không hợp lệ vi phạm tính toàn vẹn."
+        ]
+      },
+      {
+        "id": "dc-tin11-q70",
+        "origNum": 70,
+        "part": 2,
+        "chapter": "Bài 11 - Cơ sở dữ liệu",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Một thư viện trường học muốn chuyển đổi từ sổ sách giấy sang quản lí mượn – trả sách bằng CSDL trên máy tính:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Dữ liệu cần quản lí của thư viện bao gồm thông tin về sách, thông tin bạn đọc và thông tin mượn trả sách. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng 3 nhóm dữ liệu cơ bản."
+          },
+          {
+            "label": "b",
+            "text": "Tính bảo mật và an toàn dữ liệu chỉ quan tâm đến việc ngăn chặn truy cập trái phép, không liên quan đến khả năng khôi phục dữ liệu khi hỏng phần cứng. (Nhận biết)",
+            "answer": false,
+            "explanation": "An toàn dữ liệu còn gồm sao lưu và khôi phục."
+          },
+          {
+            "label": "c",
+            "text": "Lưu trữ dữ liệu thư viện dưới dạng CSDL có cấu trúc giúp thủ thư tìm kiếm đầu sách còn trong kho và thống kê sách quá hạn nhanh chóng, chính xác hơn nhiều so với tra cứu sổ giấy. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Ưu điểm nổi bật của CSDL so với sổ giấy."
+          },
+          {
+            "label": "d",
+            "text": "Nếu trong bảng PhieuMuon, mỗi lần học sinh mượn sách thủ thư đều nhập lại đầy đủ Họ tên, Ngày sinh, Địa chỉ của học sinh đó thay vì chỉ lưu Mã bạn đọc, cách làm này sẽ giúp CSDL đạt tính không dư thừa cao nhất. (Vận dụng)",
+            "answer": false,
+            "explanation": "Lặp lại thông tin gây dư thừa dữ liệu."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng 3 nhóm dữ liệu cơ bản.",
+          "b) SAI. An toàn dữ liệu còn gồm sao lưu và khôi phục.",
+          "c) ĐÚNG. Ưu điểm nổi bật của CSDL so với sổ giấy.",
+          "d) SAI. Lặp lại thông tin gây dư thừa dữ liệu."
+        ]
+      },
+      {
+        "id": "dc-tin11-q71",
+        "origNum": 71,
+        "part": 2,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Khi tìm hiểu về vai trò của Hệ quản trị cơ sở dữ liệu (Hệ QTCSDL) trong quản lí hệ thống thông tin:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Ba nhóm chức năng chính của Hệ QTCSDL gồm: định nghĩa dữ liệu; cập nhật và truy xuất dữ liệu; bảo mật, an toàn CSDL. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng 3 nhóm chức năng chính."
+          },
+          {
+            "label": "b",
+            "text": "Chức năng sao lưu dự phòng (backup) thuộc nhóm chức năng định nghĩa dữ liệu. (Nhận biết)",
+            "answer": false,
+            "explanation": "Backup thuộc nhóm bảo mật và an toàn CSDL."
+          },
+          {
+            "label": "c",
+            "text": "Khi nhiều nhân viên cùng truy cập sửa đổi một bản ghi dữ liệu tại cùng một thời điểm, chức năng kiểm soát giao dịch của Hệ QTCSDL sẽ ngăn chặn tranh chấp để bảo toàn tính nhất quán dữ liệu. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng vai trò kiểm soát giao dịch đồng thời."
+          },
+          {
+            "label": "d",
+            "text": "Một ngân hàng lớn xây dựng ứng dụng giao dịch trực tuyến phục vụ hàng triệu người dùng; ngân hàng có thể dùng Microsoft Access để vận hành toàn bộ hệ thống này với hiệu suất cao nhất. (Vận dụng)",
+            "answer": false,
+            "explanation": "Microsoft Access không phù hợp hệ thống lớn hàng triệu người dùng."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng 3 nhóm chức năng chính.",
+          "b) SAI. Backup thuộc nhóm bảo mật và an toàn CSDL.",
+          "c) ĐÚNG. Đúng vai trò kiểm soát giao dịch đồng thời.",
+          "d) SAI. Microsoft Access không phù hợp hệ thống lớn hàng triệu người dùng."
+        ]
+      },
+      {
+        "id": "dc-tin11-q72",
+        "origNum": 72,
+        "part": 2,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Xét hệ thống tra cứu điểm thi tuyển sinh vào lớp 10 trực tuyến trên cổng thông tin của Sở Giáo dục và Đào tạo:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Một Hệ CSDL bao gồm ba thành phần: CSDL, Hệ QTCSDL và các phần mềm ứng dụng CSDL. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng 3 thành phần."
+          },
+          {
+            "label": "b",
+            "text": "Phần mềm ứng dụng CSDL là phần mềm tương tác trực tiếp với phần cứng máy tính mà không cần thông qua Hệ QTCSDL. (Nhận biết)",
+            "answer": false,
+            "explanation": "Phải thông qua Hệ QTCSDL."
+          },
+          {
+            "label": "c",
+            "text": "Từ cùng một CSDL điểm thi, Sở GD&ĐT có thể phát triển nhiều phần mềm ứng dụng CSDL khác nhau (như phần mềm tra cứu điểm cho thí sinh, phần mềm xét tuyển, phần mềm thống kê) cùng khai thác qua Hệ QTCSDL. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Nhiều ứng dụng dùng chung một CSDL."
+          },
+          {
+            "label": "d",
+            "text": "Khi thí sinh nhập số báo danh trên trang web tra cứu điểm, giao diện trang web đóng vai trò là phần mềm ứng dụng CSDL gửi yêu cầu tới Hệ QTCSDL để lấy ra đúng thông tin điểm của thí sinh đó. (Vận dụng)",
+            "answer": true,
+            "explanation": "Đúng vai trò giao diện ứng dụng CSDL."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng 3 thành phần.",
+          "b) SAI. Phải thông qua Hệ QTCSDL.",
+          "c) ĐÚNG. Nhiều ứng dụng dùng chung một CSDL.",
+          "d) ĐÚNG. Đúng vai trò giao diện ứng dụng CSDL."
+        ]
+      },
+      {
+        "id": "dc-tin11-q73",
+        "origNum": 73,
+        "part": 2,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Một doanh nghiệp bán lẻ có trụ sở chính tại Hà Nội và các chi nhánh tại Đà Nẵng, TP. Hồ Chí Minh, Cần Thơ dự định triển khai Hệ CSDL phân tán:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Hệ CSDL phân tán cho phép người dùng truy cập dữ liệu được lưu trữ ở nhiều máy tính khác nhau trên mạng máy tính. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng đặc điểm CSDL phân tán."
+          },
+          {
+            "label": "b",
+            "text": "So với Hệ CSDL tập trung, việc thiết kế và triển khai Hệ CSDL phân tán luôn đơn giản hơn và chi phí duy trì thấp hơn. (Nhận biết)",
+            "answer": false,
+            "explanation": "CSDL phân tán phức tạp hơn và chi phí thường cao hơn."
+          },
+          {
+            "label": "c",
+            "text": "Hệ CSDL phân tán có tính sẵn sàng và độ tin cậy cao vì nếu một trạm dữ liệu gặp sự cố, hệ thống vẫn hoạt động ổn định nhờ dữ liệu có thể được sao lưu ở các trạm khác. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Tránh điểm lỗi đơn lẻ nhờ phân tán/sao lưu."
+          },
+          {
+            "label": "d",
+            "text": "Khi chi nhánh tại Đà Nẵng muốn kiểm tra nhanh số lượng hàng tồn kho tại chính kho hàng Đà Nẵng mà không ảnh hưởng đến đường truyền liên tỉnh, việc chạy ứng dụng cục bộ trên CSDL cục bộ tại trạm Đà Nẵng là giải pháp tối ưu. (Vận dụng)",
+            "answer": true,
+            "explanation": "Giảm tải đường truyền và tăng tốc độ truy xuất."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng đặc điểm CSDL phân tán.",
+          "b) SAI. CSDL phân tán phức tạp hơn và chi phí thường cao hơn.",
+          "c) ĐÚNG. Tránh điểm lỗi đơn lẻ nhờ phân tán/sao lưu.",
+          "d) ĐÚNG. Giảm tải đường truyền và tăng tốc độ truy xuất."
+        ]
+      },
+      {
+        "id": "dc-tin11-q74",
+        "origNum": 74,
+        "part": 2,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Phân biệt giữa Hệ CSDL phân tán và Hệ CSDL tập trung (bao gồm mô hình máy chủ tệp):",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Hệ CSDL tập trung bao gồm cả những CSDL một người dùng trên một máy (như CSDL của Microsoft Access). (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng phân loại."
+          },
+          {
+            "label": "b",
+            "text": "Trong mô hình máy chủ tệp (Hệ CSDL tập trung xử lí phân tán), dữ liệu được chia nhỏ lưu rải rác tại tất cả các máy trạm. (Nhận biết)",
+            "answer": false,
+            "explanation": "Toàn bộ CSDL vẫn lưu tập trung trên máy chủ tệp."
+          },
+          {
+            "label": "c",
+            "text": "Điểm khác biệt của mô hình máy chủ tệp so với Hệ CSDL phân tán là toàn bộ CSDL đặt trên máy chủ tệp; khi máy trạm thao tác, toàn bộ CSDL được truyền qua mạng về bộ nhớ RAM của máy trạm để xử lí rồi lưu lại. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng cơ chế mô hình máy chủ tệp."
+          },
+          {
+            "label": "d",
+            "text": "Các mạng xã hội toàn cầu có hàng tỉ người dùng (như Facebook) thường lựa chọn tổ chức Hệ CSDL phân tán trên nhiều máy chủ ở nhiều quốc gia để tối ưu tốc độ truy xuất và giảm tải đường truyền. (Vận dụng)",
+            "answer": true,
+            "explanation": "Đúng ứng dụng thực tế quy mô lớn."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng phân loại.",
+          "b) SAI. Toàn bộ CSDL vẫn lưu tập trung trên máy chủ tệp.",
+          "c) ĐÚNG. Đúng cơ chế mô hình máy chủ tệp.",
+          "d) ĐÚNG. Đúng ứng dụng thực tế quy mô lớn."
+        ]
+      },
+      {
+        "id": "dc-tin11-q75",
+        "origNum": 75,
+        "part": 2,
+        "chapter": "Bài 12 - Hệ quản trị CSDL & Hệ CSDL",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Một cửa hàng tạp hoá nhỏ gia đình chỉ sử dụng một máy tính tại quầy thu ngân để quản lí hàng hoá và bán hàng hằng ngày:",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Cửa hàng này có thể lựa chọn mô hình Hệ CSDL tập trung trên một máy tính duy nhất. (Nhận biết)",
+            "answer": true,
+            "explanation": "Phù hợp quy mô nhỏ."
+          },
+          {
+            "label": "b",
+            "text": "MySQL và PostgreSQL là các ví dụ về Hệ QTCSDL mã nguồn đóng bắt buộc trả phí bản quyền đắt đỏ. (Nhận biết)",
+            "answer": false,
+            "explanation": "Cả hai đều là mã nguồn mở phổ biến."
+          },
+          {
+            "label": "c",
+            "text": "Với quy mô một máy tính tại quầy, dùng Hệ CSDL tập trung giúp chủ cửa hàng dễ thiết kế, bảo trì dữ liệu, đảm bảo tính nhất quán cao và tiết kiệm chi phí vận hành. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng ưu điểm cho quy mô nhỏ."
+          },
+          {
+            "label": "d",
+            "text": "Nếu sau này cửa hàng mở rộng thành chuỗi 20 siêu thị ở nhiều tỉnh thành với nhu cầu bổ sung trạm dữ liệu linh hoạt mà không làm gián đoạn các trạm đang chạy, chủ cửa hàng nên chuyển sang kiến trúc Hệ CSDL phân tán. (Vận dụng)",
+            "answer": true,
+            "explanation": "Phù hợp nhu cầu mở rộng đa chi nhánh."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Phù hợp quy mô nhỏ.",
+          "b) SAI. Cả hai đều là mã nguồn mở phổ biến.",
+          "c) ĐÚNG. Đúng ưu điểm cho quy mô nhỏ.",
+          "d) ĐÚNG. Phù hợp nhu cầu mở rộng đa chi nhánh."
+        ]
+      },
+      {
+        "id": "dc-tin11-q76",
+        "origNum": 76,
+        "part": 2,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Cho đoạn lệnh SQL khởi tạo bảng bannhac trong CSDL music như sau:\nCREATE DATABASE music;\nCREATE TABLE bannhac (\n    Mid CHAR(4),\n    Aid INT,\n    TenBN VARCHAR(128)\n);\nALTER TABLE bannhac ADD PRIMARY KEY (Mid);",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Các câu lệnh trên thuộc thành phần DDL (Ngôn ngữ định nghĩa dữ liệu) của SQL. (Nhận biết)",
+            "answer": true,
+            "explanation": "CREATE, ALTER thuộc DDL."
+          },
+          {
+            "label": "b",
+            "text": "Dấu chấm phẩy (;) ở cuối mỗi lệnh dùng để kết thúc câu truy vấn SQL. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng cú pháp SQL."
+          },
+          {
+            "label": "c",
+            "text": "Sau khi thực thi đoạn lệnh trên, bảng bannhac có 3 trường dữ liệu với trường Mid kiểu xâu kí tự cố định 4 kí tự được chỉ định làm khoá chính. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng cấu trúc bảng và khoá chính."
+          },
+          {
+            "label": "d",
+            "text": "Nếu người dùng thực hiện thêm một dòng dữ liệu có Aid = 'VanCao' vào bảng bannhac, hệ QTCSDL sẽ chấp nhận lưu thành công vì Aid tự động chuyển đổi sang kiểu chữ. (Vận dụng)",
+            "answer": false,
+            "explanation": "Aid có kiểu INT nên không nhận chuỗi 'VanCao'."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. CREATE, ALTER thuộc DDL.",
+          "b) ĐÚNG. Đúng cú pháp SQL.",
+          "c) ĐÚNG. Đúng cấu trúc bảng và khoá chính.",
+          "d) SAI. Aid có kiểu INT nên không nhận chuỗi 'VanCao'."
+        ]
+      },
+      {
+        "id": "dc-tin11-q77",
+        "origNum": 77,
+        "part": 2,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Cho bảng nhacsi(Aid, TenNS) đang có 4 dòng dữ liệu với Aid từ 1 đến 4. Xét đoạn lệnh SQL sau:\nINSERT INTO nhacsi VALUES (5, 'Phú Quang'), (6, 'Phan Huỳnh Điểu');\nUPDATE nhacsi SET TenNS = 'Hoàng Hiệp' WHERE Aid = 6;",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Từ khoá INSERT INTO ... VALUES ... dùng để thêm dữ liệu mới vào bảng. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng chức năng INSERT INTO."
+          },
+          {
+            "label": "b",
+            "text": "Từ khoá UPDATE ... SET ... dùng để xoá toàn bộ các dòng trong bảng. (Nhận biết)",
+            "answer": false,
+            "explanation": "UPDATE dùng để sửa dữ liệu, xoá dùng DELETE."
+          },
+          {
+            "label": "c",
+            "text": "Sau khi thực thi cả hai câu lệnh trên theo thứ tự, bảng nhacsi có tổng cộng 6 dòng và dòng có Aid = 6 mang tên 'Hoàng Hiệp'. (Thông hiểu)",
+            "answer": true,
+            "explanation": "4 + 2 = 6 dòng; dòng 6 đổi tên thành 'Hoàng Hiệp'."
+          },
+          {
+            "label": "d",
+            "text": "Nếu người dùng viết câu lệnh UPDATE nhacsi SET TenNS = 'Vân Cao', mà quên mệnh đề WHERE, toàn bộ giá trị ở cột TenNS của tất cả các dòng trong bảng nhacsi sẽ bị đổi thành 'Vân Cao'. (Vận dụng)",
+            "answer": true,
+            "explanation": "Thiếu WHERE sẽ cập nhật mọi dòng."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng chức năng INSERT INTO.",
+          "b) SAI. UPDATE dùng để sửa dữ liệu, xoá dùng DELETE.",
+          "c) ĐÚNG. 4 + 2 = 6 dòng; dòng 6 đổi tên thành 'Hoàng Hiệp'.",
+          "d) ĐÚNG. Thiếu WHERE sẽ cập nhật mọi dòng."
+        ]
+      },
+      {
+        "id": "dc-tin11-q78",
+        "origNum": 78,
+        "part": 2,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Cho lược đồ hai bảng: nhacsi(Aid, TenNS) và bannhac(Mid, Aid, TenBN). Xét câu truy vấn SQL:\nSELECT bannhac.TenBN, nhacsi.TenNS\nFROM bannhac INNER JOIN nhacsi\nON bannhac.Aid = nhacsi.Aid;",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Mệnh đề INNER JOIN dùng để liên kết các bảng theo điều kiện kết nối xác định. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng chức năng INNER JOIN."
+          },
+          {
+            "label": "b",
+            "text": "Mệnh đề SELECT dùng để khai báo tên bảng cần xoá khỏi CSDL. (Nhận biết)",
+            "answer": false,
+            "explanation": "SELECT dùng để truy xuất dữ liệu."
+          },
+          {
+            "label": "c",
+            "text": "Câu truy vấn trên ghép nối từng dòng của bảng bannhac với dòng tương ứng trong bảng nhacsi có cùng mã Aid, kết quả hiển thị tên bản nhạc kèm tên nhạc sĩ sáng tác. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng kết quả phép nối."
+          },
+          {
+            "label": "d",
+            "text": "Để danh sách kết quả chỉ hiển thị các bản nhạc của nhạc sĩ có Aid = 2 và sắp xếp tên bản nhạc theo thứ tự bảng chữ cái, có thể bổ sung thêm WHERE bannhac.Aid = 2 ORDER BY bannhac.TenBN; vào trước dấu ;. (Vận dụng)",
+            "answer": true,
+            "explanation": "Cú pháp đúng để lọc và sắp xếp tăng dần."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng chức năng INNER JOIN.",
+          "b) SAI. SELECT dùng để truy xuất dữ liệu.",
+          "c) ĐÚNG. Đúng kết quả phép nối.",
+          "d) ĐÚNG. Cú pháp đúng để lọc và sắp xếp tăng dần."
+        ]
+      },
+      {
+        "id": "dc-tin11-q79",
+        "origNum": 79,
+        "part": 2,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Cho bảng bannhac(Mid, Aid, TenBN) và bảng diemtoan_11A(SBD, Hoten, tb). Xét các câu truy vấn SQL:\nDELETE FROM bannhac WHERE Mid = '0005';\nSELECT AVG(tb) FROM diemtoan_11A;",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Câu lệnh DELETE FROM ... WHERE ... dùng để xoá các dòng trong bảng thoả mãn điều kiện. (Nhận biết)",
+            "answer": true,
+            "explanation": "Đúng chức năng DELETE."
+          },
+          {
+            "label": "b",
+            "text": "Hàm AVG(tb) trong câu lệnh SELECT tính điểm trung bình cộng của cột tb trong bảng diemtoan_11A. (Nhận biết)",
+            "answer": true,
+            "explanation": "AVG tính trung bình cộng."
+          },
+          {
+            "label": "c",
+            "text": "Câu lệnh DELETE ở trên sẽ chỉ xoá duy nhất dòng có mã Mid = '0005' mà không làm mất cấu trúc bảng bannhac. (Thông hiểu)",
+            "answer": true,
+            "explanation": "DELETE chỉ xoá bản ghi, giữ nguyên cấu trúc bảng."
+          },
+          {
+            "label": "d",
+            "text": "Nếu trong CSDL có bảng banthuam(Mid, Sid) có khoá ngoại Mid tham chiếu đến khoá chính Mid của bảng bannhac, việc xoá dòng Mid = '0005' ở bảng bannhac khi Mid = '0005' vẫn đang tồn tại bên bảng banthuam có thể bị hệ QTCSDL ngăn chặn để bảo toàn tính tham chiếu. (Vận dụng)",
+            "answer": true,
+            "explanation": "Đúng ràng buộc toàn vẹn tham chiếu."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. Đúng chức năng DELETE.",
+          "b) ĐÚNG. AVG tính trung bình cộng.",
+          "c) ĐÚNG. DELETE chỉ xoá bản ghi, giữ nguyên cấu trúc bảng.",
+          "d) ĐÚNG. Đúng ràng buộc toàn vẹn tham chiếu."
+        ]
+      },
+      {
+        "id": "dc-tin11-q80",
+        "origNum": 80,
+        "part": 2,
+        "chapter": "Bài 14 - SQL - Ngôn ngữ truy vấn có cấu trúc",
+        "level": "Thông hiểu",
+        "hasAnswerKey": true,
+        "stem": "Xét các câu lệnh kiểm soát quyền truy cập trong CSDL music gồm 4 bảng (nhacsi, casi, bannhac, banthuam):\nGRANT select ON music.* TO guest;\nREVOKE create, alter ON music.bannhac FROM mod;",
+        "hints": [],
+        "subItems": [
+          {
+            "label": "a",
+            "text": "Hai câu lệnh trên thuộc thành phần DCL (Ngôn ngữ kiểm soát dữ liệu) của SQL. (Nhận biết)",
+            "answer": true,
+            "explanation": "GRANT/REVOKE thuộc DCL."
+          },
+          {
+            "label": "b",
+            "text": "Từ khoá REVOKE dùng để cấp thêm quyền mới cho người dùng. (Nhận biết)",
+            "answer": false,
+            "explanation": "REVOKE dùng để thu hồi quyền."
+          },
+          {
+            "label": "c",
+            "text": "Sau khi chạy câu lệnh thứ hai, người dùng mod bị thu hồi quyền tạo (CREATE) và thay đổi cấu trúc (ALTER) đối với bảng bannhac trong CSDL music. (Thông hiểu)",
+            "answer": true,
+            "explanation": "Đúng tác dụng của lệnh REVOKE."
+          },
+          {
+            "label": "d",
+            "text": "Để cho phép tài khoản guest có toàn quyền xoá dữ liệu mọi bảng trong CSDL music, quản trị viên chỉ cần giữ nguyên câu lệnh GRANT select ON music.* TO guest; là đủ. (Vận dụng)",
+            "answer": false,
+            "explanation": "SELECT chỉ cấp quyền đọc, không cấp quyền xoá (DELETE)."
+          }
+        ],
+        "steps": [
+          "a) ĐÚNG. GRANT/REVOKE thuộc DCL.",
+          "b) SAI. REVOKE dùng để thu hồi quyền.",
+          "c) ĐÚNG. Đúng tác dụng của lệnh REVOKE.",
+          "d) SAI. SELECT chỉ cấp quyền đọc, không cấp quyền xoá (DELETE)."
+        ]
+      }
+    ],
+    "essays": []
   }
 ];
