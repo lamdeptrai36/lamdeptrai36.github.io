@@ -21,8 +21,13 @@
     tailwind.config = { darkMode: 'class' };
     (function() {
       try {
+        const savedColorTheme = localStorage.getItem('quizlab_color_theme_v1');
         const savedTheme = localStorage.getItem('quizlab_theme_v2');
-        if (savedTheme === 'dark') document.documentElement.classList.add('dark');
+        const activeTheme = savedColorTheme || (savedTheme === 'dark' ? 'amoled' : 'indigo');
+        document.documentElement.setAttribute('data-theme', activeTheme);
+        if (activeTheme === 'amoled' || activeTheme === 'cyber' || (!savedColorTheme && savedTheme === 'dark')) {
+          document.documentElement.classList.add('dark');
+        }
         const savedScale = localStorage.getItem('quizlab_font_scale_v2');
         if (savedScale) document.documentElement.style.setProperty('--quiz-scale', savedScale);
       } catch (_) {}
@@ -430,6 +435,112 @@
       border: 3px solid #4f46e5;
       box-shadow: 0 3px 10px rgba(79, 70, 229, 0.38);
     }
+    /* ==================== #5 THEME STUDIO (5 PRESETS) ==================== */
+    /* 1. AMOLED Pure Black (OLED battery saver) */
+    html[data-theme="amoled"] body {
+      background-color: #000000 !important;
+      background-image: none !important;
+      color: #f1f5f9 !important;
+    }
+    html[data-theme="amoled"] header,
+    html[data-theme="amoled"] nav[aria-label="Điều hướng di động"] {
+      background-color: rgba(0, 0, 0, 0.94) !important;
+      border-color: #1e293b !important;
+    }
+    html[data-theme="amoled"] .bg-white {
+      background-color: #090d16 !important;
+    }
+    html[data-theme="amoled"] .border-slate-200,
+    html[data-theme="amoled"] .border-slate-200\/80 {
+      border-color: #1e293b !important;
+    }
+
+    /* 2. Matcha Calm Green (dịu mắt học ban đêm) */
+    html[data-theme="matcha"] body {
+      background-color: #eef6f0 !important;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(20, 184, 166, 0.10) 0px, transparent 50%) !important;
+      color: #132a1e !important;
+    }
+    html[data-theme="matcha"] header,
+    html[data-theme="matcha"] nav[aria-label="Điều hướng di động"] {
+      background-color: rgba(244, 250, 246, 0.95) !important;
+      border-color: #bbf7d0 !important;
+    }
+    html[data-theme="matcha"] .bg-indigo-600 {
+      background-color: #059669 !important;
+    }
+    html[data-theme="matcha"] .bg-indigo-600:hover {
+      background-color: #047857 !important;
+    }
+    html[data-theme="matcha"] .text-indigo-700,
+    html[data-theme="matcha"] .text-indigo-600 {
+      color: #047857 !important;
+    }
+
+    /* 3. Cyber Neon (Tím - Hồng Neon tối) */
+    html[data-theme="cyber"] body {
+      background-color: #090517 !important;
+      background-image:
+        radial-gradient(at 10% 0%, rgba(168, 85, 247, 0.22) 0px, transparent 50%),
+        radial-gradient(at 90% 10%, rgba(236, 72, 153, 0.18) 0px, transparent 50%) !important;
+      color: #f5f3ff !important;
+    }
+    html[data-theme="cyber"] header,
+    html[data-theme="cyber"] nav[aria-label="Điều hướng di động"] {
+      background-color: rgba(15, 10, 34, 0.94) !important;
+      border-color: rgba(168, 85, 247, 0.35) !important;
+    }
+    html[data-theme="cyber"] .bg-white {
+      background-color: #130d29 !important;
+    }
+    html[data-theme="cyber"] .border-slate-200,
+    html[data-theme="cyber"] .border-slate-200\/80 {
+      border-color: rgba(168, 85, 247, 0.28) !important;
+    }
+    html[data-theme="cyber"] .bg-indigo-600 {
+      background-image: linear-gradient(90deg, #9333ea, #ec4899) !important;
+    }
+
+    /* 4. Hồng Pastel (nhẹ nhàng, xinh xắn) */
+    html[data-theme="pastel"] body {
+      background-color: #fff4f8 !important;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(244, 114, 182, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(251, 146, 60, 0.10) 0px, transparent 50%) !important;
+      color: #3b1224 !important;
+    }
+    html[data-theme="pastel"] header,
+    html[data-theme="pastel"] nav[aria-label="Điều hướng di động"] {
+      background-color: rgba(255, 248, 251, 0.95) !important;
+      border-color: #fbcfe8 !important;
+    }
+    html[data-theme="pastel"] .bg-indigo-600 {
+      background-color: #e11d48 !important;
+    }
+    html[data-theme="pastel"] .bg-indigo-600:hover {
+      background-color: #be123c !important;
+    }
+    html[data-theme="pastel"] .text-indigo-700,
+    html[data-theme="pastel"] .text-indigo-600 {
+      color: #be123c !important;
+    }
+
+    /* ==================== #7 ZEN MODE (CHẾ ĐỘ TẬP TRUNG PHÒNG THI) ==================== */
+    body.zen-mode header,
+    body.zen-mode nav[aria-label="Điều hướng di động"] {
+      display: none !important;
+    }
+    body.zen-mode {
+      padding-bottom: 2rem !important;
+    }
+    body.zen-mode main {
+      padding-top: 0.75rem !important;
+    }
+    body.zen-mode #viewExam .sticky {
+      top: 0.5rem !important;
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col pb-20 sm:pb-6">
@@ -526,6 +637,43 @@
       </div>
     </div>
   </header>
+
+  <!-- #5 Theme Studio Popover (5 color themes, opens from #btnToggleTheme) -->
+  <div id="themeStudioPopover" class="hidden fixed top-15 right-3 sm:right-6 z-50 w-64 bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-700 p-3 space-y-2 animate-fade">
+    <div class="flex items-center justify-between px-1">
+      <span class="text-xs font-extrabold text-slate-900 dark:text-white">🎨 Chọn chủ đề giao diện</span>
+      <button id="btnCloseThemePopover" type="button" class="text-xs text-slate-400 hover:text-slate-600 font-bold px-1">✕</button>
+    </div>
+    <div id="themePresetList" class="space-y-1.5">
+      <button type="button" data-theme-pick="indigo" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between text-xs font-bold transition">
+        <span class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-gradient-to-br from-indigo-500 to-sky-400 border border-white shadow-xs"></span><span>Xanh Indigo (Mặc định)</span></span>
+        <span class="theme-check hidden text-indigo-600 font-extrabold">✓</span>
+      </button>
+      <button type="button" data-theme-pick="amoled" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between text-xs font-bold transition">
+        <span class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-black border border-slate-500 shadow-xs"></span><span>Đen AMOLED (Tiết kiệm pin)</span></span>
+        <span class="theme-check hidden text-emerald-400 font-extrabold">✓</span>
+      </button>
+      <button type="button" data-theme-pick="matcha" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between text-xs font-bold transition">
+        <span class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-gradient-to-br from-emerald-500 to-teal-300 border border-white shadow-xs"></span><span>Xanh Matcha dịu mắt</span></span>
+        <span class="theme-check hidden text-emerald-600 font-extrabold">✓</span>
+      </button>
+      <button type="button" data-theme-pick="cyber" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between text-xs font-bold transition">
+        <span class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-gradient-to-br from-purple-600 to-pink-500 border border-purple-300 shadow-xs"></span><span>Tím Cyber Neon</span></span>
+        <span class="theme-check hidden text-fuchsia-400 font-extrabold">✓</span>
+      </button>
+      <button type="button" data-theme-pick="pastel" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between text-xs font-bold transition">
+        <span class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-gradient-to-br from-rose-400 to-pink-200 border border-white shadow-xs"></span><span>Hồng Pastel</span></span>
+        <span class="theme-check hidden text-rose-500 font-extrabold">✓</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- #7 Floating Exit Zen Mode Pill (visible only while Zen Mode is active) -->
+  <button id="btnExitZenFloat" type="button"
+    class="hidden fixed bottom-4 right-4 z-50 px-3.5 py-2 rounded-full bg-slate-900/90 hover:bg-slate-900 text-white text-xs font-extrabold shadow-xl border border-white/15 backdrop-blur-md flex items-center gap-1.5 transition">
+    <span>🧘</span>
+    <span>Thoát Tập trung</span>
+  </button>
 
   <!-- Toast Container -->
   <div id="toastContainer" class="fixed bottom-20 sm:bottom-4 right-3 sm:right-4 z-50 flex flex-col gap-2 max-w-xs sm:max-w-sm pointer-events-none"></div>
@@ -812,6 +960,12 @@
                 <i data-lucide="pause" class="w-3.5 h-3.5"></i>
               </button>
             </div>
+
+            <button id="btnToggleZenMode" type="button" title="Chế độ Tập trung — ẩn thanh thừa để làm bài rộng rãi"
+              class="px-2.5 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold flex items-center gap-1 transition">
+              <span>🧘</span>
+              <span class="hidden md:inline" id="zenBtnLabel">Tập trung</span>
+            </button>
 
             <button id="btnOpenNav" type="button" class="px-2.5 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold flex items-center gap-1.5">
               <i data-lucide="layout-grid" class="w-4 h-4"></i>
@@ -7541,13 +7695,50 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
     // ==================== THEME (LIGHT/DARK) & FONT SCALE ====================
     const FONT_SCALES = [0.9, 1, 1.12, 1.25];
 
+    const THEME_META = {
+      indigo: { label: 'Xanh Indigo (Mặc định)', dark: false },
+      amoled: { label: 'Đen AMOLED (Tiết kiệm pin)', dark: true },
+      matcha: { label: 'Xanh Matcha dịu mắt', dark: false },
+      cyber:  { label: 'Tím Cyber Neon', dark: true },
+      pastel: { label: 'Hồng Pastel', dark: false }
+    };
+
+    function getActiveColorTheme() {
+      const cur = document.documentElement.getAttribute('data-theme');
+      if (cur && THEME_META[cur]) return cur;
+      return document.documentElement.classList.contains('dark') ? 'amoled' : 'indigo';
+    }
+
+    function applyColorTheme(themeKey, silent = false) {
+      const key = THEME_META[themeKey] ? themeKey : 'indigo';
+      const meta = THEME_META[key];
+      document.documentElement.setAttribute('data-theme', key);
+      document.documentElement.classList.toggle('dark', !!meta.dark);
+      try {
+        localStorage.setItem('quizlab_color_theme_v1', key);
+        localStorage.setItem('quizlab_theme_v2', meta.dark ? 'dark' : 'light');
+      } catch (_) {}
+      applyThemeUI();
+      if (!silent) showToast(`🎨 Đã chuyển giao diện: ${meta.label}`, 'info');
+    }
+
     function applyThemeUI() {
+      const activeKey = getActiveColorTheme();
       const isDark = document.documentElement.classList.contains('dark');
       const btn = document.getElementById('btnToggleTheme');
       if (btn) {
-        btn.innerHTML = `<i data-lucide="${isDark ? 'sun' : 'moon'}" class="w-4 h-4 ${isDark ? 'text-amber-300' : ''}"></i>`;
+        btn.title = `Chọn chủ đề giao diện (đang dùng: ${THEME_META[activeKey]?.label || activeKey})`;
+        btn.innerHTML = `<i data-lucide="${isDark ? 'sun' : 'palette'}" class="w-3.5 h-3.5 sm:w-4 sm:h-4 ${isDark ? 'text-amber-300' : 'text-indigo-600'}"></i>`;
         if (typeof window.lucide !== 'undefined') window.lucide.createIcons();
       }
+      document.querySelectorAll('#themePresetList button[data-theme-pick]').forEach((el) => {
+        const k = el.getAttribute('data-theme-pick');
+        const isCur = k === activeKey;
+        const chk = el.querySelector('.theme-check');
+        if (chk) chk.classList.toggle('hidden', !isCur);
+        el.classList.toggle('ring-2', isCur);
+        el.classList.toggle('ring-indigo-500', isCur);
+      });
     }
 
     function applyFontScale(scaleVal, silent = false) {
@@ -7594,15 +7785,66 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       applyFontScale(currentScale, true);
 
       const btnTheme = document.getElementById('btnToggleTheme');
-      if (btnTheme) {
-        btnTheme.addEventListener('click', () => {
-          const nextDark = !document.documentElement.classList.contains('dark');
-          document.documentElement.classList.toggle('dark', nextDark);
-          try { localStorage.setItem('quizlab_theme_v2', nextDark ? 'dark' : 'light'); } catch (_) {}
+      const themePopover = document.getElementById('themeStudioPopover');
+      const btnCloseThemePopover = document.getElementById('btnCloseThemePopover');
+      if (btnTheme && themePopover) {
+        btnTheme.addEventListener('click', (e) => {
+          e.stopPropagation();
+          themePopover.classList.toggle('hidden');
           applyThemeUI();
-          showToast(nextDark ? 'Đã bật Chế độ Tối (Dark Mode)' : 'Đã bật Chế độ Sáng (Light Mode)', 'info');
+        });
+        if (btnCloseThemePopover) {
+          btnCloseThemePopover.addEventListener('click', () => themePopover.classList.add('hidden'));
+        }
+        themePopover.addEventListener('click', (e) => {
+          const pick = e.target.closest('button[data-theme-pick]');
+          if (pick) {
+            applyColorTheme(pick.getAttribute('data-theme-pick'), false);
+            themePopover.classList.add('hidden');
+          }
+        });
+        document.addEventListener('click', (e) => {
+          if (!themePopover.classList.contains('hidden') && !themePopover.contains(e.target) && !btnTheme.contains(e.target)) {
+            themePopover.classList.add('hidden');
+          }
         });
       }
+
+      // ==================== #7 ZEN MODE (CHẾ ĐỘ TẬP TRUNG PHÒNG THI) ====================
+      const btnToggleZenMode = document.getElementById('btnToggleZenMode');
+      const btnExitZenFloat = document.getElementById('btnExitZenFloat');
+      const zenBtnLabel = document.getElementById('zenBtnLabel');
+
+      function setZenMode(enabled) {
+        document.body.classList.toggle('zen-mode', !!enabled);
+        if (btnExitZenFloat) btnExitZenFloat.classList.toggle('hidden', !enabled);
+        if (zenBtnLabel) zenBtnLabel.textContent = enabled ? 'Thoát Zen' : 'Tập trung';
+        if (btnToggleZenMode) {
+          btnToggleZenMode.classList.toggle('bg-indigo-600', !!enabled);
+          btnToggleZenMode.classList.toggle('text-white', !!enabled);
+          btnToggleZenMode.classList.toggle('border-indigo-600', !!enabled);
+        }
+      }
+      window._quizlabSetZenMode = setZenMode;
+
+      if (btnToggleZenMode) {
+        btnToggleZenMode.addEventListener('click', () => {
+          const next = !document.body.classList.contains('zen-mode');
+          setZenMode(next);
+          showToast(next ? '🧘 Đã bật Chế độ Tập trung (bấm Esc hoặc nút góc dưới để thoát)' : 'Đã thoát Chế độ Tập trung', 'info');
+        });
+      }
+      if (btnExitZenFloat) {
+        btnExitZenFloat.addEventListener('click', () => {
+          setZenMode(false);
+          showToast('Đã thoát Chế độ Tập trung', 'info');
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.body.classList.contains('zen-mode')) {
+          setZenMode(false);
+        }
+      });
 
       const btnFontDec = document.getElementById('btnFontDec');
       const btnFontInc = document.getElementById('btnFontInc');
