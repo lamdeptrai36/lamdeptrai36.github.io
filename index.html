@@ -1522,7 +1522,7 @@
               <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-xs border inline-block" style="background-color: var(--bg-subtle); border-color: var(--border-strong);"></span> Chưa</span>
               <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-xs inline-block" style="background-color: var(--warn);"></span> Cờ</span>
             </div>
-            <div id="desktopNavGrid" class="grid grid-cols-5 gap-1 max-h-[230px] overflow-y-auto pr-0.5"></div>
+            <div id="desktopNavGrid" class="grid grid-cols-5 gap-1.5 max-h-[240px] overflow-y-auto p-1.5 -m-1.5"></div>
           </div>
 
           <!-- Card 3: Exam Tools (.ui-icon-btn grid) + Primary Submit CTA -->
@@ -1883,7 +1883,9 @@
         <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded border inline-block" style="background-color: var(--bg-subtle); border-color: var(--border-strong);"></span> Chưa làm</span>
         <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded inline-block" style="background-color: var(--warn);"></span> Cắm cờ</span>
       </div>
-      <div id="navGrid" class="grid grid-cols-6 gap-2 overflow-y-auto px-5 pb-5 pt-2"></div>
+      <div class="px-3.5 pb-3.5 pt-0.5 flex-1 min-h-0 flex flex-col">
+        <div id="navGrid" class="grid grid-cols-6 gap-2 overflow-y-auto p-1.5"></div>
+      </div>
     </div>
   </div>
 
@@ -8502,7 +8504,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         } else if (answered) {
           styleStr = 'background-color: var(--accent); color: var(--text-on-accent); border-color: var(--accent);';
         }
-        const ringCls = isCurrent ? 'ring-2 ring-[var(--accent)] ring-offset-1' : '';
+        const ringCls = isCurrent ? 'is-current ring-2 ring-[var(--accent)] ring-offset-1 ring-offset-[var(--bg-surface)]' : '';
         return `<button type="button" data-jump-qid="${q.id}" style="${styleStr}" class="h-9 rounded-lg border text-xs font-bold transition hover:opacity-90 ${ringCls}">${idx + 1}</button>`;
       }).join('');
       const grid = document.getElementById('navGrid');
