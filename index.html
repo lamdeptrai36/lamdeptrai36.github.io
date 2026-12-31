@@ -6872,6 +6872,10 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         ? opts.shuffleQuestions
         : document.getElementById('chkShuffleQuestions').checked;
 
+      if (opts && typeof opts.instantCheck === 'boolean' && typeof window._quizlabSetInstantCheck === 'function') {
+        window._quizlabSetInstantCheck(opts.instantCheck, true);
+      }
+
       resetAndShuffleAttempt(false);
       renderAuditBanner(audit);
       switchTab('exam');
@@ -6899,9 +6903,6 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       state.hintStep = {};
       state.submitted = false;
       state.instantChecked = {};
-      if (opts && typeof opts.instantCheck === 'boolean' && typeof window._quizlabSetInstantCheck === 'function') {
-        window._quizlabSetInstantCheck(opts.instantCheck, true);
-      }
       state.activeFilter = 'all';
       state.secondsLeft = state.durationMinutes > 0 ? state.durationMinutes * 60 : 0;
 
