@@ -961,6 +961,12 @@
               </button>
             </div>
 
+            <button id="btnToggleInstantCheck" type="button" title="Bật/tắt Chấm ngay — chọn đáp án câu nào hiện Đúng/Sai & đáp án ngay câu đó"
+              class="px-2.5 py-2 rounded-xl border border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-extrabold flex items-center gap-1 transition">
+              <span>⚡</span>
+              <span class="hidden md:inline" id="instantCheckLabel">Chấm ngay</span>
+            </button>
+
             <button id="btnToggleZenMode" type="button" title="Chế độ Tập trung — ẩn thanh thừa để làm bài rộng rãi"
               class="px-2.5 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold flex items-center gap-1 transition">
               <span>🧘</span>
@@ -1418,7 +1424,7 @@
     </div>
   </div>
 
-  <!-- Modal: Bank QR Paywall & 6-Digit Code Unlock (+40 exams / 5.000đ) -->
+  <!-- Modal: Bank QR Paywall & 6-Digit Code Unlock (+40 exams / 2.000đ) -->
   <div id="modalQrPaywall" class="hidden fixed inset-0 z-[95] bg-slate-950/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
     <div id="qrPaywallCard" class="bg-white dark:bg-slate-900 w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border border-amber-200/90 dark:border-slate-700 animate-fade my-auto">
       <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 px-5 py-4 text-white relative">
@@ -1427,20 +1433,20 @@
         </button>
         <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-extrabold mb-1.5">
           <span>🎫</span>
-          <span>5.000Đ = MỞ KHÓA THÊM +40 ĐỀ</span>
+          <span>2.000Đ = MỞ KHÓA THÊM +40 ĐỀ</span>
         </div>
         <h3 id="qrPaywallHeading" class="text-base sm:text-lg font-extrabold leading-snug">Hết lượt miễn phí — Mở khóa +40 đề!</h3>
-        <p id="qrPaywallStatusText" class="text-xs text-white/95 mt-0.5">Đã dùng 20/20 đề · Quét QR chuyển 5.000đ để nhận mã 6 số.</p>
+        <p id="qrPaywallStatusText" class="text-xs text-white/95 mt-0.5">Đã dùng 20/20 đề · Quét QR chuyển 2.000đ để nhận mã 6 số.</p>
       </div>
 
       <div class="p-4 sm:p-5 space-y-4">
         <!-- Clean Bank QR Code ONLY (Dynamic VietQR + fallback qr-pay.png) -->
         <div class="flex flex-col items-center justify-center p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2">
           <div class="p-2.5 rounded-2xl bg-white shadow-md border border-slate-200">
-            <img id="qrPayImg" src="qr-pay.png" onerror="this.onerror=null;this.src='qr-pay.png';" alt="Mã QR chuyển khoản 5.000đ" class="w-44 h-44 sm:w-48 sm:h-48 object-contain rounded-lg" />
+            <img id="qrPayImg" src="qr-pay.png" onerror="this.onerror=null;this.src='qr-pay.png';" alt="Mã QR chuyển khoản 2.000đ" class="w-44 h-44 sm:w-48 sm:h-48 object-contain rounded-lg" />
           </div>
           <div class="text-center space-y-1.5 w-full">
-            <div class="text-xs font-extrabold text-slate-900 dark:text-slate-100">Quét QR chuyển đúng <span class="text-rose-600 dark:text-rose-400">5.000đ</span> → Tự động mở <span class="text-emerald-600 dark:text-emerald-400">+40 đề</span></div>
+            <div class="text-xs font-extrabold text-slate-900 dark:text-slate-100">Quét QR chuyển đúng <span class="text-rose-600 dark:text-rose-400">2.000đ</span> → Tự động mở <span class="text-emerald-600 dark:text-emerald-400">+40 đề</span></div>
             <div id="qrAutoOrderBox" class="hidden inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-700 text-[11px]">
               <span class="text-slate-600 dark:text-slate-300 font-semibold">Nội dung CK:</span>
               <code id="qrOrderCodeText" class="font-extrabold text-indigo-700 dark:text-indigo-300 tracking-wider select-all">...</code>
@@ -1473,7 +1479,7 @@
         <!-- Notify Lâm after transferring 5k -->
         <details class="rounded-2xl bg-indigo-50/70 dark:bg-slate-800/80 border border-indigo-200/80 dark:border-slate-700 p-3">
           <summary class="cursor-pointer text-xs font-extrabold text-indigo-700 dark:text-indigo-300 select-none flex items-center justify-between">
-            <span>📩 Đã chuyển 5.000đ? Báo Lâm gửi mã 6 số ngay</span>
+            <span>📩 Đã chuyển 2.000đ? Báo Lâm gửi mã 6 số ngay</span>
             <span class="text-[10px] font-bold text-indigo-500">Mở form</span>
           </summary>
           <form id="qrPaidNotifyForm" class="mt-2.5 space-y-2">
@@ -1483,7 +1489,7 @@
               class="w-full px-3 py-2 rounded-xl border border-indigo-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500" />
             <button id="btnSendPaidNotify" type="submit"
               class="w-full py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-xs transition">
-              Gửi xác nhận đã chuyển 5.000đ cho Lâm
+              Gửi xác nhận đã chuyển 2.000đ cho Lâm
             </button>
             <p id="qrPaidFeedback" class="hidden text-[11px] font-bold text-emerald-700 dark:text-emerald-400"></p>
           </form>
@@ -1650,7 +1656,7 @@
           <span>👑</span>
           <span>BẢNG QUẢN TRỊ BÍ MẬT — CHỈ DÀNH CHO LÂM</span>
         </div>
-        <h3 class="text-base sm:text-lg font-extrabold leading-snug">Doanh Thu 5.000đ &amp; Tạo Mã Tặng Bạn</h3>
+        <h3 class="text-base sm:text-lg font-extrabold leading-snug">Doanh Thu 2.000đ &amp; Tạo Mã Tặng Bạn</h3>
       </div>
 
       <div class="p-4 sm:p-5 space-y-4 max-h-[78vh] overflow-y-auto">
@@ -1683,7 +1689,7 @@
           <div class="text-xs font-extrabold text-rose-900 dark:text-rose-300">🎁 Tạo nhanh mã 6 số tặng bạn bè (dùng 1 lần toàn hệ thống)</div>
           <div class="flex flex-wrap gap-2">
             <select id="admGiftBonusSelect" class="px-3 py-2 rounded-xl border border-rose-200 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold text-slate-800 dark:text-white">
-              <option value="40">+40 đề (Gói 5k)</option>
+              <option value="40">+40 đề (Gói 2k)</option>
               <option value="100">+100 đề (Gói VIP bạn thân)</option>
               <option value="999">+999 đề (Cày thả ga)</option>
             </select>
@@ -6892,6 +6898,10 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       state.flagged = {};
       state.hintStep = {};
       state.submitted = false;
+      state.instantChecked = {};
+      if (opts && typeof opts.instantCheck === 'boolean' && typeof window._quizlabSetInstantCheck === 'function') {
+        window._quizlabSetInstantCheck(opts.instantCheck, true);
+      }
       state.activeFilter = 'all';
       state.secondsLeft = state.durationMinutes > 0 ? state.durationMinutes * 60 : 0;
 
@@ -7252,7 +7262,11 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         const partLabel = q.part === 1 ? 'Phần I • 4 chọn 1' : (q.part === 2 ? 'Phần II • Đúng / Sai' : 'Phần III • Trả lời ngắn');
         const isFlagged = Boolean(state.flagged[q.id]);
         const hintLevel = state.hintStep[q.id] || 0;
-        const ev = state.submitted ? evaluateQuestion(q) : null;
+        const isInstantP1 = Boolean(state.instantCheck) && q.part === 1 && Boolean(state.answers[q.id]);
+        const isInstantP2All = Boolean(state.instantCheck) && q.part === 2 && Array.isArray(q.subItems) && q.subItems.length > 0 && q.subItems.every((_, i) => (state.answers[q.id] || {})[i] !== undefined);
+        const isInstantP3 = Boolean(state.instantCheck) && q.part === 3 && Boolean(state.instantChecked && state.instantChecked[q.id]);
+        const showCheck = state.submitted || isInstantP1 || isInstantP2All || isInstantP3;
+        const ev = showCheck ? evaluateQuestion(q) : null;
 
         // Helper to render q.images array (base64 data URLs or { dataUrl, alt } objects)
         const embeddedImagesHtml = (Array.isArray(q.images) && q.images.length > 0)
@@ -7338,6 +7352,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         let bodyHtml = '';
         if (q.part === 1) {
           const chosenId = state.answers[q.id];
+          const lockOpt = state.submitted || isInstantP1;
           bodyHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-3.5">` +
             q.options.map((opt, oIdx) => {
               const letter = letters[oIdx] || String(oIdx + 1);
@@ -7345,10 +7360,10 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
               let cardClass = 'border-slate-200 bg-white hover:border-indigo-300 hover:bg-indigo-50/30';
               let badgeClass = 'bg-slate-100 text-slate-700';
 
-              if (!state.submitted && isSelected) {
+              if (!showCheck && isSelected) {
                 cardClass = 'border-indigo-600 bg-indigo-50 ring-1 ring-indigo-600';
                 badgeClass = 'bg-indigo-600 text-white';
-              } else if (state.submitted) {
+              } else if (showCheck) {
                 if (q.hasAnswerKey === false) {
                   if (isSelected) {
                     cardClass = 'border-indigo-500 bg-indigo-50/80 ring-1 ring-indigo-500';
@@ -7368,7 +7383,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
               }
 
               return `
-                <button type="button" data-q-id="${q.id}" data-opt-id="${opt.id}" ${state.submitted ? 'disabled' : ''}
+                <button type="button" data-q-id="${q.id}" data-opt-id="${opt.id}" ${lockOpt ? 'disabled' : ''}
                   class="option-card text-left p-3.5 rounded-2xl border ${cardClass} flex items-start gap-2.5">
                   <span class="w-7 h-7 rounded-xl ${badgeClass} text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">${letter}</span>
                   <span class="q-opt-text text-slate-800 leading-snug">${formatMath(opt.text)}</span>
@@ -7380,13 +7395,17 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             q.subItems.map((item, sIdx) => {
               const val = userMap[sIdx];
               const itemHasKey = item.answer !== null && item.answer !== undefined;
-              const isRight = state.submitted && itemHasKey && val === item.answer;
-              const rowBg = (state.submitted && itemHasKey)
+              const subRevealed = state.submitted || (Boolean(state.instantCheck) && val !== undefined);
+              const isRight = subRevealed && itemHasKey && val === item.answer;
+              const rowBg = (subRevealed && itemHasKey)
                 ? (isRight ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/70 border-rose-200')
                 : 'bg-slate-50/70 border-slate-200';
+              const subBadge = (subRevealed && itemHasKey)
+                ? `<span class="inline-block ml-1.5 text-[11px] font-extrabold px-1.5 py-0.5 rounded-md ${isRight ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700'}">${isRight ? '✓ Đúng' : `✕ Sai (ĐA: ${item.answer ? 'Đúng' : 'Sai'})`}</span>`
+                : '';
               return `
                 <div class="p-3.5 rounded-2xl border ${rowBg} flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-                  <p class="q-opt-text text-slate-800 leading-snug"><strong class="text-indigo-700 mr-1">${item.label})</strong> ${formatMath(item.text)}</p>
+                  <p class="q-opt-text text-slate-800 leading-snug"><strong class="text-indigo-700 mr-1">${item.label})</strong> ${formatMath(item.text)}${subBadge}</p>
                   <div class="flex items-center gap-2 shrink-0">
                     <button type="button" data-tf-qid="${q.id}" data-tf-idx="${sIdx}" data-tf-val="true" ${state.submitted ? 'disabled' : ''}
                       class="flex-1 sm:flex-none px-4 py-2 rounded-xl text-xs font-bold border transition ${
@@ -7401,19 +7420,21 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             }).join('') + `</div>`;
         } else if (q.part === 3) {
           const val = state.answers[q.id] || '';
+          const lockShort = state.submitted || isInstantP3;
           bodyHtml = `
-            <div class="mt-3.5 flex flex-col sm:flex-row sm:items-center gap-2.5">
-              <input type="text" maxlength="16" inputmode="decimal" data-short-qid="${q.id}" value="${escapeHtml(val)}" ${state.submitted ? 'disabled' : ''}
+            <div class="mt-3.5 flex flex-wrap items-center gap-2">
+              <input type="text" maxlength="16" inputmode="decimal" data-short-qid="${q.id}" value="${escapeHtml(val)}" ${lockShort ? 'disabled' : ''}
                 placeholder="Nhập đáp số ngắn (VD: 0,5 hoặc 0.5)..."
                 class="w-full sm:w-64 rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-bold text-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none disabled:bg-slate-100" />
-              ${state.submitted ? (ev.hasKey ? `<span class="text-xs font-bold px-3 py-1.5 rounded-lg ${ev.isFullyCorrect ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">Đáp số chuẩn: ${escapeHtml(q.shortAnswer)}</span>` : `<span class="text-xs font-bold px-3 py-1.5 rounded-lg bg-amber-100 text-amber-800">Chưa có đáp án gốc</span>`) : ''}
+              ${(state.instantCheck && !lockShort) ? `<button type="button" data-short-check="${q.id}" class="px-3.5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold shadow-xs transition shrink-0">⚡ Kiểm tra</button>` : ''}
+              ${showCheck ? (ev.hasKey ? `<span class="text-xs font-bold px-3 py-1.5 rounded-lg ${ev.isFullyCorrect ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">${ev.isFullyCorrect ? '✓ Chính xác · ' : '✕ Sai · '}Đáp số chuẩn: ${escapeHtml(q.shortAnswer)}</span>` : `<span class="text-xs font-bold px-3 py-1.5 rounded-lg bg-amber-100 text-amber-800">Chưa có đáp án gốc</span>`) : ''}
             </div>`;
         }
 
         // Progressive Hints + 1-Tap AI Hint + AI Tutor bar (available before & after submission)
         const hintsArr = q.hints || [];
         let hintHtml = '';
-        if (!state.submitted) {
+        if (!showCheck) {
           hintHtml = `
             <div class="mt-3 pt-2.5 border-t border-slate-100">
               <div class="flex flex-wrap items-center justify-between gap-2">
@@ -7452,10 +7473,11 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             </div>`;
         }
 
-        // Post-submission Detailed Solution & Distractor Analysis (Rules 2 & 3)
+        // Post-submission OR Instant-Check Result Bar + Collapsible Solution (only opens when clicked!)
         let solutionHtml = '';
-        if (state.submitted) {
+        if (showCheck) {
           let rationaleList = '';
+          let quickAnswerSummary = '';
           if (!ev.hasKey) {
             rationaleList = `
               <div class="mt-2.5 text-xs bg-amber-50 border border-amber-200 rounded-lg px-3 py-2.5 text-amber-900 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
@@ -7468,6 +7490,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           } else if (q.part === 1) {
             const correctIdx = q.options.findIndex(o => o.isCorrect);
             const correctLetter = letters[correctIdx] || 'A';
+            quickAnswerSummary = ` · Đáp án đúng: ${correctLetter}`;
             const correctOpt = q.options[correctIdx];
             const wrongOpts = q.options
               .map((o, i) => ({ o, letter: letters[i] }))
@@ -7489,6 +7512,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                 <p class="font-bold text-slate-800 mb-1">Giải thích chi tiết từng ý a, b, c, d:</p>
                 ${q.subItems.map(it => `<p>• <strong>Ý ${it.label}) [${it.answer === null ? 'Chưa có đáp án' : (it.answer ? 'Đúng' : 'Sai')}]:</strong> ${formatMath(it.explanation)}</p>`).join('')}
               </div>`;
+          } else if (q.part === 3 && q.shortAnswer) {
+            quickAnswerSummary = ` · Đáp số: ${escapeHtml(q.shortAnswer)}`;
           }
 
           const statusPillClass = !ev.hasKey
@@ -7496,9 +7521,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             : (ev.isFullyCorrect ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700');
           const statusPillText = !ev.hasKey
             ? 'Chưa có đáp án gốc'
-            : `${ev.isFullyCorrect ? 'Chính xác' : 'Cần xem lại'} (+${ev.earnedRaw.toFixed(2)}đ)`;
+            : `${ev.isFullyCorrect ? '✅ Chính xác' : '❌ Sai rồi'}${quickAnswerSummary} (+${ev.earnedRaw.toFixed(2)}đ)`;
 
-          // Support both `q.steps` (array) and `q.explanation` (string/array)
           const stepLines = (Array.isArray(q.steps) && q.steps.length > 0)
             ? q.steps
             : (q.explanation ? String(q.explanation).split(/\n+/).filter(Boolean) : []);
@@ -7516,21 +7540,27 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             : '';
 
           solutionHtml = `
-            <div class="mt-4 pt-3 border-t border-slate-200 animate-fade">
-              <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 flex items-center gap-1.5">
-                  <i data-lucide="book-open-check" class="w-4 h-4"></i>
-                  Hướng dẫn giải từng bước (Chuẩn GDPT 2018)
-                </span>
-                <span class="text-xs font-bold px-2 py-0.5 rounded-md ${statusPillClass}">
-                  ${statusPillText}
-                </span>
-              </div>
-              ${aiTrustNotice}
-              <div class="space-y-1 q-opt-text text-slate-700 bg-indigo-50/50 border border-indigo-100 rounded-xl p-3">
-                ${stepLines.map(st => `<p class="leading-relaxed">${formatMath(st)}</p>`).join('')}
-              </div>
-              ${rationaleList}
+            <div class="mt-3.5 pt-2.5 border-t border-slate-200 animate-fade">
+              <details class="group rounded-xl border border-slate-200/90 bg-slate-50/70 open:bg-white transition">
+                <summary class="cursor-pointer select-none list-none px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-lg ${statusPillClass}">
+                    ${statusPillText}
+                  </span>
+                  <span class="text-xs font-extrabold text-indigo-700 flex items-center gap-1">
+                    <i data-lucide="book-open-check" class="w-3.5 h-3.5"></i>
+                    <span class="group-open:hidden">Xem hướng dẫn giải ▾</span>
+                    <span class="hidden group-open:inline">Thu gọn hướng dẫn ▴</span>
+                  </span>
+                </summary>
+                <div class="px-3 pb-3 pt-1 border-t border-slate-100 space-y-2">
+                  ${aiTrustNotice}
+                  ${stepLines.length > 0 ? `
+                    <div class="space-y-1 q-opt-text text-slate-700 bg-indigo-50/50 border border-indigo-100 rounded-xl p-3">
+                      ${stepLines.map(st => `<p class="leading-relaxed">${formatMath(st)}</p>`).join('')}
+                    </div>` : ''}
+                  ${rationaleList}
+                </div>
+              </details>
             </div>`;
         }
 
@@ -7845,6 +7875,32 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           setZenMode(false);
         }
       });
+
+      // ==================== ⚡ INSTANT CHECK MODE (CHẤM NGAY TỪNG CÂU) ====================
+      const btnToggleInstantCheck = document.getElementById('btnToggleInstantCheck');
+      const instantCheckLabel = document.getElementById('instantCheckLabel');
+      function setInstantCheckMode(enabled, silent = false) {
+        state.instantCheck = !!enabled;
+        if (!state.instantChecked) state.instantChecked = {};
+        if (btnToggleInstantCheck) {
+          btnToggleInstantCheck.className = state.instantCheck
+            ? 'px-2.5 py-2 rounded-xl border border-amber-500 bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold shadow-xs flex items-center gap-1 transition'
+            : 'px-2.5 py-2 rounded-xl border border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-extrabold flex items-center gap-1 transition';
+        }
+        if (instantCheckLabel) {
+          instantCheckLabel.textContent = state.instantCheck ? 'Đang chấm ngay' : 'Chấm ngay';
+        }
+        if (state.questions && state.questions.length > 0) renderQuestions();
+        if (!silent) {
+          showToast(state.instantCheck ? '⚡ Đã bật Chấm ngay: Chọn đáp án câu nào hiện Đúng/Sai ngay câu đó!' : 'Đã tắt Chấm ngay (chấm khi bấm Nộp bài)', 'info');
+        }
+      }
+      window._quizlabSetInstantCheck = setInstantCheckMode;
+      if (btnToggleInstantCheck) {
+        btnToggleInstantCheck.addEventListener('click', () => {
+          setInstantCheckMode(!state.instantCheck, false);
+        });
+      }
 
       const btnFontDec = document.getElementById('btnFontDec');
       const btnFontInc = document.getElementById('btnFontInc');
@@ -8436,7 +8492,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         });
       }
 
-      // ==================== 20-EXAM QUOTA & 5.000Đ QR PAYWALL (+40 EXAMS / 6-DIGIT HASHED CODE) ====================
+      // ==================== 20-EXAM QUOTA & 2.000Đ QR PAYWALL (+40 EXAMS / 6-DIGIT HASHED CODE) ====================
       const QUOTA_STORAGE_KEY = 'quizlab_exam_quota_v1';
       const FREE_EXAM_LIMIT = 20;
       const PACK_BONUS_EXAMS = 40;
@@ -8480,7 +8536,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
       }
 
       const PAY_API_BASE = 'https://quizlab-pay-api-1085241346213.asia-east1.run.app';
-      const PENDING_ORDER_KEY = 'quizlab_pending_order_v1';
+      const PENDING_ORDER_KEY = 'quizlab_pending_order_v2';
       const qrPaywallModal = document.getElementById('modalQrPaywall');
       const qrPaywallCard = document.getElementById('qrPaywallCard');
       const qrPaywallHeading = document.getElementById('qrPaywallHeading');
@@ -8563,7 +8619,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             applyBonusExamsAndProceed(
               bonus,
               `auto:${orderCode}`,
-              `🎉 Đã nhận 5.000đ tự động! Mã ${data.unlockCode} · Đã cộng +${bonus} đề!`
+              `🎉 Đã nhận 2.000đ tự động! Mã ${data.unlockCode} · Đã cộng +${bonus} đề!`
             );
             autoUnlockInProgress = false;
           } else if (data.status === 'expired') {
@@ -8623,7 +8679,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         } else {
           if (qrPayImg) qrPayImg.src = 'qr-pay.png';
           if (qrAutoOrderBox) qrAutoOrderBox.classList.add('hidden');
-          setPollStatus('Quét QR chuyển 5.000đ rồi nhập mã 6 số từ Lâm', false);
+          setPollStatus('Quét QR chuyển 2.000đ rồi nhập mã 6 số từ Lâm', false);
         }
       }
 
@@ -8666,8 +8722,8 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
         }
         if (qrPaywallStatusText) {
           qrPaywallStatusText.textContent = isLimitReached
-            ? `Bạn đã dùng hết ${q.used}/${q.limit} đề · Quét QR chuyển 5.000đ để tự động mở +40 đề.`
-            : `Đã dùng ${q.used}/${q.limit} đề · Chuyển 5.000đ (tự động mở) hoặc nhập mã 6 số để cộng +40 đề.`;
+            ? `Bạn đã dùng hết ${q.used}/${q.limit} đề · Quét QR chuyển 2.000đ để tự động mở +40 đề.`
+            : `Đã dùng ${q.used}/${q.limit} đề · Chuyển 2.000đ (tự động mở) hoặc nhập mã 6 số để cộng +40 đề.`;
         }
         if (qrUnlockCodeInput) qrUnlockCodeInput.value = '';
         if (qrCodeFeedback) { qrCodeFeedback.textContent = ''; qrCodeFeedback.classList.add('hidden'); }
@@ -8759,7 +8815,7 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             }
           } catch (_) {}
 
-          showErr('❌ Mã 6 số không đúng! Kiểm tra lại hoặc quét QR 5.000đ để tự động mở +40 đề.');
+          showErr('❌ Mã 6 số không đúng! Kiểm tra lại hoặc quét QR 2.000đ để tự động mở +40 đề.');
         });
       }
 
@@ -8776,21 +8832,21 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
             body: JSON.stringify({
-              _subject: `💳 [MUA MÃ 6 SỐ · 5.000Đ] ${buyerName} vừa báo chuyển khoản!`,
+              _subject: `💳 [MUA MÃ 6 SỐ · 2.000Đ] ${buyerName} vừa báo chuyển khoản!`,
               _captcha: 'false',
               _template: 'table',
               Nguoi_mua: buyerName,
               Lien_he_gui_ma: buyerContact,
-              Goi_mua: '5.000đ -> +40 đề (cần gửi 1 mã 6 số)',
+              Goi_mua: '2.000đ -> +40 đề (cần gửi 1 mã 6 số)',
               Thoi_gian: nowStr
             })
           }).catch(() => {});
 
           if (qrPaidFeedback) {
-            qrPaidFeedback.textContent = '✅ Đã báo cho anh Lâm! Lâm kiểm tra giao dịch 5.000đ xong sẽ gửi mã 6 số qua liên hệ của bạn ngay.';
+            qrPaidFeedback.textContent = '✅ Đã báo cho anh Lâm! Lâm kiểm tra giao dịch 2.000đ xong sẽ gửi mã 6 số qua liên hệ của bạn ngay.';
             qrPaidFeedback.classList.remove('hidden');
           }
-          showToast('Đã gửi thông báo chuyển khoản 5.000đ cho Lâm!', 'success');
+          showToast('Đã gửi thông báo chuyển khoản 2.000đ cho Lâm!', 'success');
           setTimeout(() => { if (btnSend) btnSend.disabled = false; }, 4000);
         });
       }
@@ -9625,16 +9681,17 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           return;
         }
         const isExam = outlineQuizMode === 'exam';
+        const isInstant = outlineQuizMode === 'instant';
         const duration = isExam
           ? Math.max(15, Math.min(90, Math.round(questionsSubset.length * 1.1)))
           : 0;
-        const modeTag = isExam ? 'Thi thử' : 'Ôn kỹ';
+        const modeTag = isExam ? 'Thi thử' : (isInstant ? '⚡ Chấm ngay' : 'Ôn kỹ');
         const launched = loadExamData(
           `[${modeTag}] ${subj.subject} — ${subsetLabel}`,
           subj.subject,
           duration,
           questionsSubset,
-          { shuffleQuestions: outlineShuffleQuestions, shuffleOptions: outlineShuffleOptions }
+          { shuffleQuestions: outlineShuffleQuestions, shuffleOptions: outlineShuffleOptions, instantCheck: isInstant }
         );
         if (!launched) return;
         const shuffleNotes = [];
@@ -9777,16 +9834,21 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
                     <div class="text-xs font-extrabold uppercase tracking-wide text-indigo-600">Chế độ làm Trắc nghiệm (chỉ Phần I · II · III)</div>
                     <p class="text-xs text-slate-500 mt-0.5">Phần IV Tự luận tách riêng; mặc định bật <strong>Tráo đáp án A–D</strong> để tránh học vẹt vị trí.</p>
                   </div>
-                  <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200 self-start sm:self-auto shrink-0">
+                  <div class="inline-flex flex-wrap bg-slate-100 p-1 rounded-xl border border-slate-200 self-start sm:self-auto shrink-0 gap-0.5">
+                    <button type="button" data-outline-mode="instant"
+                      class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1 ${outlineQuizMode === 'instant' ? 'bg-amber-500 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
+                      <span>⚡</span>
+                      <span>Chấm ngay</span>
+                    </button>
                     <button type="button" data-outline-mode="practice"
-                      class="px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1.5 ${!isExam ? 'bg-white text-emerald-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
+                      class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1 ${outlineQuizMode === 'practice' ? 'bg-white text-emerald-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
                       <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
                       <span>Ôn kỹ (∞ giờ)</span>
                     </button>
                     <button type="button" data-outline-mode="exam"
-                      class="px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1.5 ${isExam ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
+                      class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1 ${outlineQuizMode === 'exam' ? 'bg-white text-indigo-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
                       <i data-lucide="timer" class="w-3.5 h-3.5"></i>
-                      <span>Thi thử (tính giờ)</span>
+                      <span>Thi thử</span>
                     </button>
                   </div>
                 </div>
@@ -11109,15 +11171,35 @@ Lời giải: Bước 1: Trong tam giác SAB, M và N là trung điểm của SA
           state.answers[qid][idx] = val;
           updateProgress();
           renderQuestions();
+          return;
+        }
+        // Part III Instant Check button
+        const shortCheckBtn = e.target.closest('[data-short-check]');
+        if (shortCheckBtn) {
+          const qid = shortCheckBtn.dataset.shortCheck;
+          if (!state.instantChecked) state.instantChecked = {};
+          state.instantChecked[qid] = true;
+          updateProgress();
+          renderQuestions();
         }
       });
 
-      // Part III Short answer input
+      // Part III Short answer input + Enter to check immediately in Instant Check mode
       qContainer.addEventListener('input', (e) => {
         const inp = e.target.closest('[data-short-qid]');
         if (!inp || state.submitted) return;
         state.answers[inp.dataset.shortQid] = inp.value;
         updateProgress();
+      });
+      qContainer.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter') return;
+        const inp = e.target.closest('[data-short-qid]');
+        if (!inp || state.submitted || !state.instantCheck) return;
+        e.preventDefault();
+        if (!state.instantChecked) state.instantChecked = {};
+        state.instantChecked[inp.dataset.shortQid] = true;
+        updateProgress();
+        renderQuestions();
       });
 
       // Submit modal triggers
