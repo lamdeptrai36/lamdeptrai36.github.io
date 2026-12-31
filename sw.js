@@ -1,9 +1,14 @@
 'use strict';
 
-const CACHE_NAME = 'quizlab-pwa-v1';
+const CACHE_NAME = 'quizlab-pwa-v4.0';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './outline11-data.js',
+  './data-math.js',
+  './data-physics.js',
+  './data-chem.js',
+  './data-study.js',
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png',
@@ -34,16 +39,13 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  // Never intercept cross-origin live APIs (Cloud Run pay API, FormSubmit, VietQR)
+  // Never intercept cross-origin live APIs (Cloud Run pay API, FormSubmit, VietQR, Gemini)
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML & JS data files so updates always load immediately when online
-  if (
-    req.mode === 'navigate' ||
-    url.pathname.endsWith('.html') ||
-    url.pathname.endsWith('.js') ||
-    url.pathname.endsWith('/')
-  ) {
+  // Network-first for HTML & JS data files (fallback Cache with ignoreSearch for ?v=4.0 queries)
+  const isJs = url.pathname.endsWith('.js');
+  const isHtml = req.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
+  if (isHtml || isJs) {
     event.respondWith(
       fetch(req)
         .then((resp) => {
@@ -53,14 +55,17 @@ self.addEventListener('fetch', (event) => {
           }
           return resp;
         })
-        .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+        .catch(() => caches.match(req, { ignoreSearch: true }).then((cached) => {
+          if (cached) return cached;
+          return isHtml ? caches.match('./index.html', { ignoreSearch: true }) : Response.error();
+        }))
     );
     return;
   }
 
   // Cache-first for static images & icons
   event.respondWith(
-    caches.match(req).then((cached) => {
+    caches.match(req, { ignoreSearch: true }).then((cached) => {
       if (cached) return cached;
       return fetch(req).then((resp) => {
         if (resp && resp.ok) {
